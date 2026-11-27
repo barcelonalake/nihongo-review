@@ -33,7 +33,8 @@
     { date: '2026-11-18', title: '4～8課 聴解テスト・漢字・第9課 〜ができます／ことができます（概念解剖＋Kahoot）', desc: '聴解の題型（位置・より〜のほうが・どうして〜から・何と言いますか・〔人〕にもらいました）、漢字 子・学・字・休・名・昼・間、N＋ができます、辞書形＋ことができます、あまり〜ません、入ります・申し込みます・参加します；明日 作文「私の趣味」；漫畫12頁' },
     { date: '2026-11-19', title: '第9課 テ形、テ形、〜ます・〜方・どうやって（概念解剖＋Kahoot）', desc: 'て形で動作をつなぐ（1・2・3組、行って特例）、ます形＋方（〜の〜方がわかりません、を→の）、どうやって〜ますか、で（方法・手段）、に／へ、動詞の木、漢字 半・分、新大久保；明日 健康診断（Tシャツ）；作文「私の趣味」来週200字；跟讀・排句子・爆笑影片' },
     { date: '2026-11-20', title: '第10課 来ます・まだ〜ていません・〜てきます・〜が見えます（概念解剖＋Kahoot）', desc: '来ます／来る／来ない（き・く・こ）、今月・先月・来月・今年・去年・毎年、もう〜ましたか→まだ〜ていません、ちょっと〜てきます、もしもし・〜が見えます／聞こえます、道案内（まっすぐ・角を左に曲がります・橋を渡ります）；次回 p.34、単語を読んで書く；跟讀・排句子・爆笑影片' },
-    { date: '2026-11-24', title: '第15課 〜てもいいですか／〜ないでください（概念解剖＋Kahoot）', desc: '請求許可て形＋もいいですか（座って／もらって）、禁止ない形＋でください、ない形1・2・3組（使わない・吸わない・来ない こない）、委婉拒絕、を換成は、貸します／借ります；復習 信号を渡ります、〜が見えます／聞こえます；文法筆記 282／177 頁、12/7–12/9 確認測試；跟讀・排句子・爆笑影片' }
+    { date: '2026-11-24', title: '第15課 〜てもいいですか／〜ないでください（概念解剖＋Kahoot）', desc: '請求許可て形＋もいいですか（座って／もらって）、禁止ない形＋でください、ない形1・2・3組（使わない・吸わない・来ない こない）、委婉拒絕、を換成は、貸します／借ります；復習 信号を渡ります、〜が見えます／聞こえます；文法筆記 282／177 頁、12/7–12/9 確認測試；跟讀・排句子・爆笑影片' },
+    { date: '2026-11-27', title: '第11課 〜時・〜た時・〜たり（概念解剖＋Kahoot）', desc: '辭書形＋時＝之前／當下、た形＋時＝之後、名詞の時・な形容詞な時・い形容詞＋時、来る時／来た時、時管順序句尾管時態、〜たり〜たりします、切手／切符／小切手' }
   ];
   window.SITE = { PAGES: PAGES, DAYS: DAYS, BASE: BASE };
 
@@ -51,7 +52,17 @@
   var hasTTS = 'speechSynthesis' in window;
   function voices() { return hasTTS ? speechSynthesis.getVoices() : []; }
   if (hasTTS) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = function () { speechSynthesis.getVoices(); }; }
+  /* 真人語音（ElevenLabs）：頁面若提供 window.AUDIO_MAP[文字]=mp3 路徑，就優先播放 mp3，否則用瀏覽器語音 */
+  var curAudio = null;
+  function amap(t) { var m = window.AUDIO_MAP; return (m && t && m[t]) ? m[t] : null; }
+  function playMp3(url, rate) {
+    try { if (curAudio) { curAudio.pause(); } if (hasTTS) speechSynthesis.cancel(); } catch (e) {}
+    var a = new Audio(url); a.playbackRate = (rate && rate < 0.85) ? 0.8 : 1.0; curAudio = a;
+    var p = a.play(); if (p && p.catch) p.catch(function () {});
+    return a;
+  }
   function say(t, rate) {
+    var mu = amap(t); if (mu) { playMp3(mu, rate || RATE); return; }
     if (!hasTTS) { toast('這個瀏覽器不支援語音'); return; }
     var u = new SpeechSynthesisUtterance(t); u.lang = 'ja-JP'; u.rate = rate || 0.9;
     var v = speechSynthesis.getVoices().find(function (x) { return x.lang.startsWith('ja'); }); if (v) u.voice = v;
@@ -61,6 +72,13 @@
   /* 回傳 Promise：念完才繼續（跟讀模式用） */
   function speakP(t, lang) {
     return new Promise(function (res) {
+      var mu = lang === 'ja-JP' ? amap(t) : null;
+      if (mu) {
+        var a = playMp3(mu, RATE), d2 = false;
+        function f2() { if (!d2) { d2 = true; clearTimeout(t2); res(); } }
+        var t2 = setTimeout(f2, 4000 + t.length * 500);
+        a.onended = f2; a.onerror = f2; return;
+      }
       if (!hasTTS || !t) { setTimeout(res, 300); return; }
       var u = new SpeechSynthesisUtterance(t); u.lang = lang; u.rate = lang === 'ja-JP' ? RATE : 1.0;
       var vs = voices(), v;
@@ -124,7 +142,7 @@
       hd.appendChild(bp); hd.appendChild(bc); box.appendChild(hd);
       bc.onclick = function () { copy(data.map(function (d) { var o = opts(d[3]); return (o.sp ? o.sp + '：' : '') + d[0]; }).join('\n')); };
       bp.onclick = function () {
-        if (!hasTTS) return; speechSynthesis.cancel();
+        if (!hasTTS && !window.AUDIO_MAP) return; if (hasTTS) speechSynthesis.cancel();
         var seq = $$('.row', box), i = 0;
         (function nx() { if (i >= seq.length) return; var r = seq[i++]; mark(r); speakP(r.dataset.say, 'ja-JP').then(function () { setTimeout(nx, 400); }); })();
       };
@@ -195,7 +213,7 @@
 
   /* ===== 跟讀模式 ===== */
   var RUN = 0;
-  function stopAll() { RUN++; if (hasTTS) speechSynthesis.cancel(); mark(null); var p = $('#shadowP'); if (p) $('.st', p).textContent = '已停止'; }
+  function stopAll() { RUN++; if (hasTTS) speechSynthesis.cancel(); if (curAudio) { try { curAudio.pause(); } catch (e) {} } mark(null); var p = $('#shadowP'); if (p) $('.st', p).textContent = '已停止'; }
   function wait(ms, id) { return new Promise(function (res, rej) { setTimeout(function () { id === RUN ? res() : rej('stop'); }, ms); }); }
   function guard(id) { return function (x) { if (id !== RUN) throw 'stop'; return x; }; }
   function groups() {

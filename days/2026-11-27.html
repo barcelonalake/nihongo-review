@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>11/27 概念解剖：〜時・〜た時・〜たり｜ljg-learn 複習頁＋Kahoot</title>
+<meta name="description" content="用 ljg-learn 概念解剖法（定錨→八刀→內觀→壓縮）整理 2026/11/27 課堂：第11課 辭書形＋時（之前）、た形＋時（之後）、名詞の時、な形容詞な時、い形容詞＋時、〜たり〜たりします；切手／切符、来る時／来た時。真人感語音、假名格子、跟讀、小遊戲、頁內 Kahoot 20 題。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%94%AA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+TC:wght@400;700;800&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+/* ljg-learn：紙本筆記風（淺色背景） */
+.fm{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f6f4ee;border:1px dashed #cfc8b6;border-radius:10px;padding:10px 14px;font-size:.88rem;color:#5b6370;margin:14px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.hero{border-left:6px solid #1f2328;padding:6px 0 6px 14px;margin:14px 0}
+.hero h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.75rem;line-height:1.3;margin:0 0 6px}
+.hero p{margin:0;color:#5b6370}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.steps a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-decoration:none;color:var(--ink);font-weight:700;font-size:.92rem}
+.steps a.kh{background:#46178f;color:#fff;border-color:#46178f}
+h2.part{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.5rem;border-bottom:3px solid #1f2328;padding-bottom:4px;margin-top:34px}
+h2.part small{font-family:"Noto Sans TC",sans-serif;font-weight:400;font-size:.85rem;color:var(--mute);margin-left:8px}
+.knife{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px 8px;margin:14px 0;position:relative}
+.knife h3{margin:0 0 6px;font-size:1.12rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.knife h3 .no{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#1f2328;color:#fff;font-size:.9rem;font-weight:800;flex:none}
+.knife h3 .en{font-weight:400;color:var(--mute);font-size:.85rem}
+.knife p{margin:.35em 0}
+.arrow{color:#c0392b;font-weight:800}
+.mis{background:#fdecea;border-left:4px solid #c0392b;border-radius:8px;padding:8px 12px;margin:8px 0}
+.good{background:#e6f6ea;border-left:4px solid #1a7f37;border-radius:8px;padding:8px 12px;margin:8px 0}
+.gl{background:#eef6ff;border-radius:8px;padding:6px 10px;margin:6px 0;font-size:.92rem;color:#334155}
+.morph{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0}
+.morph div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.morph b.k{font-size:1.4rem;font-family:"Noto Sans JP",sans-serif}
+.morph .ro{color:var(--ro)}
+.inner{background:#fffaf0;border:2px solid #e0a100;border-radius:14px;padding:12px 16px;margin:12px 0}
+.inner p{margin:.4em 0}
+.formula{font-family:ui-monospace,Menlo,Consolas,monospace;background:#1f2328;color:#fff;border-radius:12px;padding:14px 16px;font-size:1rem;line-height:1.6;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.one{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.35rem;line-height:1.5;text-align:center;background:#fff;border:2px solid #1f2328;border-radius:14px;padding:16px 14px;margin:12px 0}
+.ascii{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f6f4ee;border:1px solid #cfc8b6;border-radius:12px;padding:12px;font-size:.82rem;line-height:1.35;overflow-x:auto;white-space:pre;margin:10px 0}
+.compare{width:100%;border-collapse:collapse;margin:8px 0;font-size:.93rem}
+.compare th,.compare td{border:1px solid #d8dee8;padding:6px 8px;text-align:left;vertical-align:top}
+.compare th{background:#f4f7fb}
+.tblwrap{overflow-x:auto}
+.notice{background:#fff4f4;border:2px solid #e74c3c;border-radius:14px;padding:12px 16px;margin:10px 0}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0}
+.links a{display:block;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.links a b{display:block;font-size:1.08rem}
+.links a span{display:block;color:var(--mute);font-size:.9rem}
+.links a.m{border-color:#c0392b}.links a.h{border-color:#1368ce}.links a.d{border-color:#5b6370}
+/* Kahoot（頁內） */
+#kahoot-sec{background:#f3effa;border-radius:18px;padding:6px 12px 14px;margin-top:30px}
+.kh-hero{background:linear-gradient(135deg,#46178f,#7b3fe4);color:#fff;border-radius:16px;padding:16px;margin:12px 0}
+.kh-hero h3{margin:0 0 6px;font-size:1.4rem}
+.kh-hero p{margin:0 0 4px}
+.kh-stats{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin:8px 0 12px}
+.kh-chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.92rem;font-weight:700}
+.kh-chip .n{color:#46178f}
+.kh-timer{height:10px;background:#e2dcef;border-radius:999px;overflow:hidden;margin:0 0 14px}
+.kh-timer i{display:block;height:100%;width:100%;background:#1a7f37;transition:width .1s linear,background .2s}
+.kh-timer.warn i{background:#e0a100}.kh-timer.hot i{background:#c0392b}
+.kh-q{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 14px;margin:0 0 14px;min-height:88px}
+.kh-q .tag{font-size:.78rem;color:var(--mute);margin:0 0 6px}
+.kh-q .qt{font-size:1.25rem;line-height:1.45;font-weight:700}
+.kh-play{display:inline-flex;align-items:center;gap:6px;margin-top:10px;border:none;background:#1f6feb;color:#fff;border-radius:999px;padding:8px 14px;font-size:1rem;font-weight:700;cursor:pointer;font-family:inherit}
+.kh-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kh-opt{position:relative;border:none;color:#fff;border-radius:14px;padding:18px 12px 18px 46px;min-height:84px;font-size:1.08rem;font-weight:700;line-height:1.35;text-align:left;cursor:pointer;font-family:"Noto Sans JP","Noto Sans TC",sans-serif;overflow-wrap:anywhere}
+.kh-opt .shape{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:1.35rem;line-height:1}
+.kh-opt.red{background:#e21b3c}.kh-opt.blue{background:#1368ce}.kh-opt.yellow{background:#c88800}.kh-opt.green{background:#26890c}
+.kh-opt:disabled{cursor:default}
+.kh-opt.pick-bad{box-shadow:inset 0 0 0 4px #fff,0 0 0 3px #7a1010;filter:brightness(.85)}
+.kh-opt.pick-ok{box-shadow:inset 0 0 0 4px #fff,0 0 0 3px #0b4a04}
+.kh-opt.dim{opacity:.45}
+.kh-fb{margin:14px 0 0;padding:12px 14px;border-radius:14px;background:#fff;border:2px solid var(--line)}
+.kh-fb.ok{border-color:var(--ok);background:#e6f6ea}.kh-fb.bad{border-color:var(--bad);background:#fdecea}
+.kh-fb .result{font-size:1.15rem;font-weight:800;margin:0 0 6px}
+.kh-fb .pts{font-weight:700;color:#8a5a00;margin:0 0 8px}
+.kh-ex{font-size:.97rem}.kh-ex p{margin:.3em 0}.kh-ex .en{color:#334155;font-size:.92rem}.kh-ex .ro{color:var(--ro)}
+.kh-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.kh-btn{border:none;background:var(--ink);color:#fff;border-radius:10px;padding:10px 16px;font-size:1rem;font-weight:700;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block}
+.kh-btn.alt{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.kh-btn.hot{background:#46178f}
+.kh-end{text-align:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 14px;margin:12px 0}
+.kh-end .score{font-size:3rem;font-weight:800;line-height:1.1;color:#46178f}
+.kh-end .rank{display:inline-block;margin:8px 0 12px;background:#fff6e5;border-radius:999px;padding:4px 14px;font-weight:800}
+.kh-podium{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin:16px auto;max-width:420px}
+.kh-podium .p{flex:1;border-radius:12px 12px 0 0;padding:10px 6px;color:#fff;font-weight:800}
+.kh-podium .p b{display:block;font-size:1.4rem}.kh-podium .p span{display:block;font-size:.78rem;opacity:.9}
+.kh-podium .p1{background:#c88800;min-height:110px;order:2}.kh-podium .p2{background:#5b6370;min-height:86px;order:1}.kh-podium .p3{background:#8a5a2b;min-height:70px;order:3}
+.kh-board{width:100%;border-collapse:collapse;margin:12px 0;text-align:left}
+.kh-board th,.kh-board td{border-bottom:1px solid var(--line);padding:8px 6px;font-size:.92rem}
+.kh-board tr.me{background:#fff6e5;font-weight:700}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;text-align:left}
+@media (max-width:420px){.hero h1{font-size:1.45rem}.kh-q .qt{font-size:1.08rem}.kh-opt{min-height:74px;padding:14px 10px 14px 40px;font-size:1rem}.kh-end .score{font-size:2.4rem}.one{font-size:1.15rem}}
+.gcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:14px 0}
+.gcard h3{margin:0 0 6px;font-size:1.12rem}
+.gcard .pt{font-family:"Noto Sans JP",sans-serif;background:#1f2328;color:#fff;border-radius:8px;padding:2px 10px;margin-right:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips span{background:#f6f4ee;border:1px solid #cfc8b6;border-radius:10px;padding:4px 10px;font-size:.9rem}
+.chips span b{font-family:"Noto Sans JP",sans-serif;display:block;font-size:1.05rem}
+</style>
+</head>
+<body>
+<main>
+<p class="lead" style="margin-top:14px"><a href="../index.html">← 首頁</a>　·　<a href="2026-11-27-video.html">🎬 11/27 爆笑影片</a>　·　<a href="#kahoot">🎯 Kahoot</a></p>
+
+<div class="fm">---
+title: 概念解剖：「時」——食べる時・食べた時・〜たり〜たり
+tags: concept
+date: 2026-11-27
+method: ljg-learn（定錨 → 八刀 → 內觀 → 壓縮）＋ ljg-word／ljg-is／ljg-teach
+lesson: 第11課 〜時・〜た時・〜たり
+---</div>
+
+<div class="hero">
+<h1>🔪 概念解剖：「時」<br><span lang="ja">食べる時？食べた時？〜たり〜たり</span></h1>
+<p>今天第 11 課：用 <b>時（とき）</b> 說「……的時候」。動詞<b>辭書形＋時＝之前／當下</b>，<b>た形＋時＝之後</b>；名詞加<b>の</b>、な形容詞加<b>な</b>、い形容詞<b>直接接</b>。後半學 <b>〜たり〜たりします</b>（舉幾個例子）。另外整理了課上問到的：切手／切符／小切手、この本は先生にもらいました、来る時 vs 来た時、和英文的 before／after 對照。</p>
+</div>
+
+<div class="notice">
+<b>📢 作業和通知</b>
+<ul style="margin:6px 0 8px;padding-left:20px">
+<li>📝 <b>作業</b>：練習冊（ドリル）<b>第 60 頁</b>。</li>
+<li>📗 <b>下次課</b>：繼續講「雨が降る時／降っている時」的差別。</li>
+<li>💬 老師提醒：「お疲れ様」英文沒有一個字能對應，是一整句打招呼。</li>
+</ul>
+<div class="rows">
+お疲れ様です。 | otsukaresama desu. | 辛苦了。（見面、道別、下班都能用） | say=おつかれさまです。
+</div>
+</div>
+
+<div class="steps">
+<a href="#anchor">① 定錨</a><a href="#knives">② 八刀</a><a href="#inner">③ 內觀</a><a href="#compress">④ 壓縮</a><a href="#grammar">⑤ 句型</a><a href="#dialogue">⑥ 會話</a><a href="#vocab">⑦ 單字</a><a href="#shadow">⑧ 跟讀</a><a href="#games">🎮 遊戲</a><a href="#kanji">⑨ 會讀會寫</a><a href="#review">⑩ 課上問到的</a><a class="kh" href="#kahoot">🎯 Kahoot</a>
+</div>
+<div class="toc"></div>
+
+<section>
+<h2 class="part" id="anchor" data-short="① 定錨">一、定錨<small>最通行的定義・常見誤解・核心詞素</small></h2>
+<p><b>最通行的定義：</b>「〜時」＝<b>……的時候</b>，把一個時間點掛在主句前面。真正要判斷的是<b>前面那個詞的形</b>：動詞看是「還沒做／正在做」（辭書形）還是「做完了」（た形）；名詞、形容詞看要不要加の／な。</p>
+<p><b>常見誤解：</b></p>
+<ul>
+<li>✗ 以為「時」前面用た形，整句就是過去。其實 <b>家へ帰った時、手を洗います</b> 是現在的習慣：た只表示「先回到家」。整句時態看<b>句尾</b>。</li>
+<li>✗ 名詞和な形容詞混用：<b>雨な時</b>、<b>暇の時</b> 都錯。名詞＋の（雨の時），な形容詞＋な（暇な時）。</li>
+<li>✗ い形容詞加の：<b>痛いの時</b>、<b>頭がいた時</b> 都錯，要 <b>頭が痛い時</b>。</li>
+<li>✗ <b>時間がいない</b>：時間是物，用 <b>ない</b>（ありません的辭書形）。</li>
+</ul>
+<p><b>核心詞素：</b></p>
+<ul>
+<li><b>時（とき）</b>：名詞「時候」。它前面像名詞的修飾語一樣接：動詞普通形、い形容詞、な形容詞＋な、名詞＋の。</li>
+<li><b>る／た</b>：在「時」前面不是現在／過去，而是<b>之前／之後</b>的順序。</li>
+<li><b>たり</b>：た形＋り，「……啦、……啦」，只舉例、不列完。</li>
+</ul>
+<div class="rows">
+ご飯を食べる時、「いただきます」と言います。 | gohan o taberu toki, "itadakimasu" to iimasu. | 吃飯之前（要吃的時候）說「いただきます」。 | say=ごはんをたべるとき、いただきますといいます。
+ご飯を食べた時、「ごちそうさま」と言います。 | gohan o tabeta toki, "gochisousama" to iimasu. | 吃完飯的時候說「ごちそうさま」。 | say=ごはんをたべたとき、ごちそうさまといいます。
+</div>
+</section>
+
+<section>
+<h2 class="part" id="knives" data-short="② 八刀">二、八刀<small>八個方向各切一刀，每刀只留筋骨</small></h2>
+
+<div class="knife"><h3><span class="no">1</span>歷史 <span class="en">History</span></h3>
+<p>第 11 課先從「天気がいい時」「雨の時」這種名詞、形容詞的「時」開始，再進到動詞：「食べた時」「帰った時」。最後問「〜時どうしますか」（眠い時どうしますか？），再接到第 11 課第二部分的 〜たり〜たり。</p>
+<div class="rows">
+私は天気がいい時、散歩します。 | watashi wa tenki ga ii toki, sanpo shimasu. | 我天氣好的時候去散步。 | say=わたしはてんきがいいとき、さんぽします。
+雨の時、私は家でインターネットを見ます。 | ame no toki, watashi wa ie de intaanetto o mimasu. | 下雨的時候，我在家上網。 | say=あめのとき、わたしはいえでインターネットをみます。
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">2</span>辯證 <span class="en">Dialectics</span></h3>
+<p><b>正：</b>食べる時＝還沒吃。<b>反：</b>食べた時＝已經吃了。<b>合：</b>同一個「時」，換一個動詞形，前後就反過來；所以 <b>いただきます</b> 在食べる時說、<b>ごちそうさま</b> 在食べた時說。来る時／来た時也是一樣：出發前拿到的東西是「来る時」，到了以後的第一次是「来た時」。</p>
+<div class="rows">
+この本は、日本へ来る時、友達がくれました。 | kono hon wa, nihon e kuru toki, tomodachi ga kuremashita. | 這本書是來日本之前，朋友送我的。（来る時＝還沒到） | say=このほんは、にほんへくるとき、ともだちがくれました。
+日本へ来た時、初めて桜を見ました。 | nihon e kita toki, hajimete sakura o mimashita. | 來到日本的時候，第一次看到櫻花。（来た時＝已經到了） | say=にほんへきたとき、はじめてさくらをみました。
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">3</span>現象 <span class="en">Phenomenology</span></h3>
+<p>回到教室：先數車和人數、聊生日和派對、日期，再看漢字 花・本・紙・手紙（花火、山本、手紙、折り紙）。接著造「天気がいい時」「雨の時」，再練「食べた時 ごちそうさま」「帰った時 手を洗う」，最後互問「眠い時どうしますか」。</p>
+<div class="rows">
+眠い時、コーヒーを飲みます。 | nemui toki, koohii o nomimasu. | 想睡的時候喝咖啡。 | say=ねむいとき、コーヒーをのみます。
+疲れた時、お風呂に入ります。 | tsukareta toki, ofuro ni hairimasu. | 累了的時候泡澡。 | say=つかれたとき、おふろにはいります。
+アルバイトを休む時、店長に電話をします。 | arubaito o yasumu toki, tenchou ni denwa o shimasu. | 打工要請假的時候（請假之前），打電話給店長。 | say=アルバイトをやすむとき、てんちょうにでんわをします。
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">4</span>語言 <span class="en">Linguistics</span></h3>
+<p>「時」是名詞，所以前面的東西都要變成「能修飾名詞」的樣子：動詞用普通形（辭書形／た形／ない形），い形容詞原樣，な形容詞留著な，名詞加の。這和「きれいな花」「本の名前」是同一條規則。</p>
+<div class="morph">
+<div><b class="k">雨の時</b><div class="ro">ame no toki</div>名詞＋の</div>
+<div><b class="k">暇な時</b><div class="ro">hima na toki</div>な形容詞＋な</div>
+<div><b class="k">眠い時</b><div class="ro">nemui toki</div>い形容詞直接接</div>
+<div><b class="k">時間がない時</b><div class="ro">jikan ga nai toki</div>ない也是い形，直接接</div>
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">5</span>形式 <span class="en">Formalization</span></h3>
+<div class="formula">V辭書形 ＋ 時　→　之前／當下（食べる時・休む時・来る時）
+Vた形 ＋ 時　 →　之後（食べた時・帰った時・来た時）
+N ＋ の ＋ 時／なA ＋ な ＋ 時／いA ＋ 時
+V1たり ＋ V2たり ＋ します／しています　→　舉例</div>
+<p>た形按分組：1組 帰る→帰った、休む→休んだ、作る→作った；2組 食べる→食べた、忘れる→忘れた；3組 する→した、来る→来た（きた）。</p>
+</div>
+
+<div class="knife"><h3><span class="no">6</span>存在 <span class="en">Existential</span></h3>
+<p>「時」是生活的開關：天氣好就散步、下雨就待在家、想睡就喝咖啡、回家就洗手。每個人都有自己的一套「……的時候，我會……」。用這個句型說的其實是你的習慣和你的人生片段——例如「日本へ来た時、初めて桜を見ました」。</p>
+<div class="rows">
+日本へ来た時、初めて桜を見ました。 | nihon e kita toki, hajimete sakura o mimashita. | 來到日本的時候，第一次看到櫻花。（来た時＝已經到了） | say=にほんへきたとき、はじめてさくらをみました。
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">7</span>美感 <span class="en">Aesthetics</span></h3>
+<p>日語不靠 before／after 這種單字，而是靠動詞尾巴的一個音：<b>る</b> 還沒、<b>た</b> 已經。一拍之差，畫面就從「拿起筷子」跳到「放下碗」。〜たり〜たり 則是一種留白：只說兩件，聽的人自己補上「還有其他」。</p>
+<div class="rows">
+休みの日は料理を作ったりインターネットをしたりします。 | yasumi no hi wa ryouri o tsukuttari intaanetto o shitari shimasu. | 休假日做做菜、上上網。 | say=やすみのひはりょうりをつくったりインターネットをしたりします。
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">8</span>元反思 <span class="en">Meta</span></h3>
+<p>造句先問三件事：① 時前面是什麼詞性？（名詞→の、な形→な、い形→直接）② 如果是動詞，主句的動作發生在它<b>之前</b>還是<b>之後</b>？③ 整句是習慣還是過去？看句尾。</p>
+<div class="mis">✗ 雨な時　／　暇の時　／　時間がいない時　／　頭がいた時　／　休みのお時　／　映画を飲みます</div>
+<div class="good">✓ 雨の時　／　暇な時　／　時間がない時　／　頭が痛い時　／　休む時・休みの時　／　映画を見ます</div>
+</div>
+</section>
+
+<section>
+<h2 class="part" id="inner" data-short="③ 內觀">三、內觀<small>變成這個概念本身</small></h2>
+<div class="inner">
+<p>想像你就是「時」這個時鐘。每句話都會在你的面前停下來，問你：「我可以掛在這裡嗎？」名詞要先戴上「の」這頂帽子，な形容詞要繫上「な」這條領帶，い形容詞和動詞可以直接走進來。</p>
+<p>動詞進來時，你只看它的尾巴：尾巴是「る」，你把指針往<b>前</b>撥——事情還沒發生（食べる時、いただきます）；尾巴是「た」，你把指針往<b>後</b>撥——事情已經完成（食べた時、ごちそうさま）。至於整句是今天還是去年，那不歸你管，句尾的「ます／ました」會決定。</p>
+<p>有時候，一次走進來兩三個動詞，手牽手都變成「たり」：掃除したり、洗濯したり……它們不是排隊的順序，只是「舉幾個例子」，最後一起說「しています」。</p>
+</div>
+</section>
+
+<section>
+<h2 class="part" id="compress" data-short="④ 壓縮">四、壓縮<small>公式・一句話・結構圖</small></h2>
+<div class="formula">る＋時＝之前／當下　　た＋時＝之後
+名詞の時　な形な時　い形い時
+時管順序，句尾管時態
+V1たり V2たり します＝舉例</div>
+<div class="one">「時」前面：る 還沒、た 已經；名詞加の、な形加な、い形直接接；整句時態看句尾。</div>
+<pre class="ascii">時間軸 ─────[ 動作 X ]─────────→
+          ↑            ↑
+      Xる時         Xた時
+   （之前／當下）    （之後）
+  食べる時 いただきます   食べた時 ごちそうさま
+  来る時 友達がくれた     来た時 初めて桜を見た
+
+EN 對照：when I come → before arriving（来る時）
+         when I came / arrived → after arriving（来た時）</pre>
+</section>
+
+<section>
+<h2 class="part" id="grammar" data-short="⑤ 句型">五、今天的句型<small>ljg-is：是什麼・怎麼運作・要改什麼想法</small></h2>
+
+<div class="gcard"><h3><span class="pt">〜時</span>……的時候（名詞・形容詞）</h3>
+<p><b>它是什麼：</b>把一個時間點、狀況掛在主句前面。</p>
+<p><b>怎麼運作：</b>名詞＋の＋時；な形容詞＋な＋時；い形容詞＋時（ない也算い形）。</p>
+<p><b>EN:</b> “when / while …” — <i>ame no toki</i> = when it rains; <i>hima na toki</i> = when I'm free; <i>nemui toki</i> = when I'm sleepy.</p>
+<p><b>TH:</b> ตอนที่… ＝ คำนาม＋の＋時 ／ な＋時 ／ い＋時</p>
+<p><b>要改的想法：</b>別讓「の」和「な」互換：雨な時、暇の時都不行。</p>
+<div class="tblwrap"><table class="compare">
+<tr><th>詞性</th><th>接法</th><th>例子</th></tr>
+<tr><td>名詞</td><td>＋の＋時</td><td lang="ja">雨の時・テストの時・子供の時・休みの時</td></tr>
+<tr><td>な形容詞</td><td>＋な＋時</td><td lang="ja">暇な時・元気な時</td></tr>
+<tr><td>い形容詞</td><td>直接＋時</td><td lang="ja">眠い時・頭が痛い時・荷物が多い時・時間がない時</td></tr>
+</table></div>
+<div class="rows">
+雨の時、私は家でインターネットを見ます。 | ame no toki, watashi wa ie de intaanetto o mimasu. | 下雨的時候，我在家上網。 | say=あめのとき、わたしはいえでインターネットをみます。
+テストの時、スマホはカバンに入れます。 | tesuto no toki, sumaho wa kaban ni iremasu. | 考試的時候，手機放進包包裡。 | say=テストのとき、スマホはカバンにいれます。
+暇な時、ゲームをします。 | hima na toki, geemu o shimasu. | 有空的時候打電動。 | say=ひまなとき、ゲームをします。
+眠い時、コーヒーを飲みます。 | nemui toki, koohii o nomimasu. | 想睡的時候喝咖啡。 | say=ねむいとき、コーヒーをのみます。
+頭が痛い時、薬を飲みます。 | atama ga itai toki, kusuri o nomimasu. | 頭痛的時候吃藥。 | say=あたまがいたいとき、くすりをのみます。
+荷物が多い時、タクシーに乗ります。 | nimotsu ga ooi toki, takushii ni norimasu. | 行李多的時候搭計程車。 | say=にもつがおおいとき、タクシーにのります。
+時間がない時、朝ごはんを食べません。 | jikan ga nai toki, asagohan o tabemasen. | 沒時間的時候，不吃早餐。 | say=じかんがないとき、あさごはんをたべません。
+道がわからない時、地図を見ます。 | michi ga wakaranai toki, chizu o mimasu. | 不知道路的時候看地圖。 | say=みちがわからないとき、ちずをみます。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">辭書形＋時 ／ た形＋時</span>之前 vs 之後</h3>
+<p><b>它是什麼：</b>動詞接時，用辭書形還是た形，決定主句動作發生在它的前面還是後面。</p>
+<p><b>怎麼運作：</b>主句動作在 X 之前或 X 進行中 → X 用辭書形；主句動作在 X 完成之後 → X 用た形。</p>
+<p><b>EN:</b> dictionary form + toki ≈ <i>before / when (about to)</i>; ta-form + toki ≈ <i>after / when (already done)</i>. 英文靠 before／after 或時態（when I come vs when I came），日語靠 る／た。</p>
+<p><b>TH:</b> 辭書形＋時 ＝ ตอนที่จะ…（ก่อน）／ た形＋時 ＝ ตอนที่…แล้ว（หลัง）</p>
+<p><b>要改的想法：</b>「時」前的た不是過去式，是「已經完成」。家へ帰った時、手を洗います 是每天的習慣。</p>
+<div class="tblwrap"><table class="compare">
+<tr><th>句子</th><th>主句動作在哪</th></tr>
+<tr><td lang="ja">ご飯を食べる時、いただきます</td><td>吃之前</td></tr>
+<tr><td lang="ja">ご飯を食べた時、ごちそうさま</td><td>吃完之後</td></tr>
+<tr><td lang="ja">アルバイトを休む時、店長に電話</td><td>請假之前</td></tr>
+<tr><td lang="ja">家へ帰った時、手を洗う</td><td>到家之後</td></tr>
+<tr><td lang="ja">日本へ来る時、友達がくれた</td><td>來日本之前（還在自己國家）</td></tr>
+<tr><td lang="ja">日本へ来た時、初めて桜を見た</td><td>到了日本之後</td></tr>
+</table></div>
+<div class="rows">
+ご飯を食べる時、「いただきます」と言います。 | gohan o taberu toki, "itadakimasu" to iimasu. | 吃飯之前（要吃的時候）說「いただきます」。 | say=ごはんをたべるとき、いただきますといいます。
+ご飯を食べた時、「ごちそうさま」と言います。 | gohan o tabeta toki, "gochisousama" to iimasu. | 吃完飯的時候說「ごちそうさま」。 | say=ごはんをたべたとき、ごちそうさまといいます。
+アルバイトを休む時、店長に電話をします。 | arubaito o yasumu toki, tenchou ni denwa o shimasu. | 打工要請假的時候（請假之前），打電話給店長。 | say=アルバイトをやすむとき、てんちょうにでんわをします。
+家へ帰った時、手を洗います。 | ie e kaetta toki, te o araimasu. | 回到家的時候（到家之後）洗手。 | say=いえへかえったとき、てをあらいます。
+消しゴムを忘れた時、友達に借ります。 | keshigomu o wasureta toki, tomodachi ni karimasu. | 忘了帶橡皮擦的時候，跟朋友借。 | say=けしゴムをわすれたとき、ともだちにかります。
+疲れた時、お風呂に入ります。 | tsukareta toki, ofuro ni hairimasu. | 累了的時候泡澡。 | say=つかれたとき、おふろにはいります。
+この本は、日本へ来る時、友達がくれました。 | kono hon wa, nihon e kuru toki, tomodachi ga kuremashita. | 這本書是來日本之前，朋友送我的。（来る時＝還沒到） | say=このほんは、にほんへくるとき、ともだちがくれました。
+日本へ来た時、初めて桜を見ました。 | nihon e kita toki, hajimete sakura o mimashita. | 來到日本的時候，第一次看到櫻花。（来た時＝已經到了） | say=にほんへきたとき、はじめてさくらをみました。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">時管順序，句尾管時態</span>兩件事分開看</h3>
+<p><b>它是什麼：</b>「時」前的る／た只管前後關係；整句是現在還是過去，看句尾的ます／ました。</p>
+<p><b>EN:</b> In English the tense spreads through the sentence (when I <i>was</i> a child, I <i>didn't</i> like…). In Japanese only the end carries tense; 子供の時 itself has no tense.</p>
+<p><b>TH:</b> กาลของประโยคดูที่ท้ายประโยค（ます／ました）</p>
+<div class="rows">
+子供の時、スポーツがあまり好きじゃありませんでした。 | kodomo no toki, supootsu ga amari suki ja arimasen deshita. | 小時候不太喜歡運動。 | say=こどものとき、スポーツがあまりすきじゃありませんでした。
+小学生の時、サッカーを始めました。 | shougakusei no toki, sakkaa o hajimemashita. | 小學的時候開始踢足球。 | say=しょうがくせいのとき、サッカーをはじめました。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">〜たり〜たりします／しています</span>做……啦、……啦</h3>
+<p><b>它是什麼：</b>從很多動作裡舉兩個當例子，暗示還有別的。</p>
+<p><b>怎麼運作：</b>動詞た形＋り，兩個都要變，最後接します（一次的安排）或しています（平常的習慣）。</p>
+<p><b>EN:</b> “I do things like A and B.”　<b>TH:</b> ทำ A บ้าง B บ้าง</p>
+<p><b>要改的想法：</b>不是「掃除して洗濯したり」，兩個都要「たり」；也別漏了最後的します。</p>
+<div class="tblwrap"><table class="compare">
+<tr><th>塊</th><th>作用</th></tr>
+<tr><td lang="ja">部屋を掃除したり</td><td>例子①</td></tr>
+<tr><td lang="ja">洗濯したり</td><td>例子②</td></tr>
+<tr><td lang="ja">しています</td><td>平常的習慣</td></tr>
+</table></div>
+<div class="rows">
+私は部屋を掃除したり洗濯したりしています。 | watashi wa heya o souji shitari sentaku shitari shite imasu. | 我（平常）打掃房間啦、洗衣服啦。 | say=わたしはへやをそうじしたりせんたくしたりしています。
+休みの日は料理を作ったりインターネットをしたりします。 | yasumi no hi wa ryouri o tsukuttari intaanetto o shitari shimasu. | 休假日做做菜、上上網。 | say=やすみのひはりょうりをつくったりインターネットをしたりします。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">文化：お疲れ様</span>英文沒有一個字對得上</h3>
+<p>老師說「お疲れ様」在英文裡找不到一個對應的字。它不太傳遞資訊，主要是確認「我們都辛苦了」這層關係：上課結束、下班、在走廊遇到同事都能說。</p>
+<p class="gl">判斷（中）：課上只有老師這一句說明；「用來維持關係」是推論，還需要更多場景觀察。</p>
+</div>
+</section>
+
+<section>
+<h2 class="part" id="dialogue" data-short="⑥ 會話">六、會話：休みの日、何をしていますか<small>分角色播放（A＝パクさん、B＝アンナさん）</small></h2>
+<div class="rows dlg">
+アンナさんは休みの日、何をしていますか。 | anna san wa yasumi no hi, nani o shite imasu ka. | 安娜，休假日你都在做什麼？ | sp=A;say=アンナさんはやすみのひ、なにをしていますか。
+私は部屋を掃除したり洗濯したりしています。月曜日から金曜日までは忙しいですから。 | watashi wa heya o souji shitari sentaku shitari shite imasu. getsuyoubi kara kin'youbi made wa isogashii desu kara. | 我打掃房間啦、洗衣服啦。因為星期一到星期五很忙。 | sp=B;say=わたしはへやをそうじしたりせんたくしたりしています。げつようびからきんようびまではいそがしいですから。
+そうですか。 | sou desu ka. | 這樣啊。 | sp=A;say=そうですか。
+パクさんは？ | paku san wa? | パクさん你呢？ | sp=B;say=パクさんは？
+私は大抵料理を作ったりインターネットをしたりしています。 | watashi wa taitei ryouri o tsukuttari intaanetto o shitari shite imasu. | 我大多是做做菜、上上網。 | sp=A;say=わたしはたいていりょうりをつくったりインターネットをしたりしています。
+国では全然料理をしませんでしたが、今日本ではよく作っています。 | kuni de wa zenzen ryouri o shimasen deshita ga, ima nihon de wa yoku tsukutte imasu. | 在自己國家完全不做菜，現在在日本常常做。 | sp=A;say=くにではぜんぜんりょうりをしませんでしたが、いまにほんではよくつくっています。
+どんな料理を作りますか。 | donna ryouri o tsukurimasu ka. | 你做什麼菜？ | sp=B;say=どんなりょうりをつくりますか。
+タイ料理です。 | tai ryouri desu. | 泰國菜。 | sp=A;say=タイりょうりです。
+タイ料理、私も作りたいです。今度作り方を教えてください。 | tai ryouri, watashi mo tsukuritai desu. kondo tsukurikata o oshiete kudasai. | 泰國菜，我也想做。下次請教我做法。 | sp=B;say=タイりょうり、わたしもつくりたいです。こんどつくりかたをおしえてください。
+いいですよ。 | ii desu yo. | 好啊。 | sp=A;say=いいですよ。
+</div>
+</section>
+
+<section>
+<h2 class="part" id="vocab" data-short="⑦ 單字">七、今天的單字<small>假名格子一格一拍・點一下聽</small></h2>
+<div class="vocab">
+とき | 時 | toki | ……的時候 | 前面用辭書形＝之前／當下；用た形＝之後。英 when
+じてんしゃ | 自転車 | jitensha | 腳踏車 | 自己「轉」的車；転＝てん
+たんじょうび | 誕生日 | tanjoubi | 生日 | たん・じょう・び 長音佔一拍；誕＝蛋（蛋糕）
+らいしゅう | 来週 | raishuu | 下週 | 来＝coming；先週・今週・来週 排隊記
+ともだち | 友達 | tomodachi | 朋友 | 友達に借ります＝跟朋友借（に＝對象）
+はなび | 花火 | hanabi | 煙火 | 天上開的「花」；は・な・び 三拍
+きって | 切手 | kitte | 郵票 | っ 停一拍；≠ 切符（車票）、小切手（支票）
+きっぷ | 切符 | kippu | 車票 | き・っ・ぷ；駅で切符を買います
+こぎって | 小切手 | kogitte | 支票 | 小＋切手，て 前面的 き 變濁音 ぎ
+てがみ | 手紙 | tegami | 信 | 手寫的紙＝信（中文的「手紙」是衛生紙，別混）
+おりがみ | 折り紙 | origami | 摺紙 | 英文也直接說 origami
+さんぽ | 散歩 | sanpo | 散步 | 散歩します；ん 佔一拍
+てんき | 天気 | tenki | 天氣 | 天気がいい時＝天氣好的時候
+にもつ | 荷物 | nimotsu | 行李 | 荷物が多い時、タクシーに乗ります
+ひま | 暇 | hima | 空閒 | な形容詞：暇な時
+あたま | 頭 | atama | 頭 | 頭が痛い時＝頭痛的時候
+くすり | 薬 | kusuri | 藥 | 吃藥用「飲みます」：薬を飲みます
+ちず | 地図 | chizu | 地圖 | ち・ず 兩拍
+ねむい | 眠い | nemui | 想睡的 | い形容詞：眠い時（直接接）
+つかれます | 疲れます | tsukaremasu | 累 | た形：疲れた時＝累了的時候
+やすみます | 休みます | yasumimasu | 請假；休息 | 休む時（動詞）／休みの時（名詞）
+せんたく | 洗濯 | sentaku | 洗衣服 | 洗濯したり＝洗衣服啦
+</div>
+<ul>
+<li><b>切手／切符／小切手</b>：郵票／車票／支票。三個都有「切」，差在後面：手（郵票）、符（車票），前面加「小」變支票（こぎって）。</li>
+<li><b>手紙</b>：日語是「信」，不是衛生紙。</li>
+<li><b>飲みます</b>：喝飲料、吃藥都用飲みます；看電影用見ます。</li>
+</ul>
+<div class="rows">
+手紙に切手を貼ります。 | tegami ni kitte o harimasu. | 在信上貼郵票。 | say=てがみにきってをはります。
+駅で切符を買います。 | eki de kippu o kaimasu. | 在車站買車票。 | say=えきできっぷをかいます。
+今日、初めて花火を見ました。 | kyou, hajimete hanabi o mimashita. | 今天第一次看了煙火。 | say=きょう、はじめてはなびをみました。
+</div>
+</section>
+
+<section>
+<h2 class="part" id="shadow" data-short="⑧ 跟讀">八、今天最該會說的句子＋跟讀<small>▶ 播放・⧉ 複製・跟讀模式</small></h2>
+<p>先關掉拼音，把下面的句子念一遍；念不出來再打開。按「🎧 開始跟讀」：中文提示 → 日語 → 停 3 秒換你念 → 日語再一次。🔊 本頁句子是真人感語音（ElevenLabs）。</p>
+<p><button class="kh-btn hot" type="button" id="openShadow">🎧 開始跟讀</button></p>
+<div class="rows">
+私は天気がいい時、散歩します。 | watashi wa tenki ga ii toki, sanpo shimasu. | 我天氣好的時候去散步。 | say=わたしはてんきがいいとき、さんぽします。
+雨の時、私は家でインターネットを見ます。 | ame no toki, watashi wa ie de intaanetto o mimasu. | 下雨的時候，我在家上網。 | say=あめのとき、わたしはいえでインターネットをみます。
+テストの時、スマホはカバンに入れます。 | tesuto no toki, sumaho wa kaban ni iremasu. | 考試的時候，手機放進包包裡。 | say=テストのとき、スマホはカバンにいれます。
+荷物が多い時、タクシーに乗ります。 | nimotsu ga ooi toki, takushii ni norimasu. | 行李多的時候搭計程車。 | say=にもつがおおいとき、タクシーにのります。
+時間がない時、朝ごはんを食べません。 | jikan ga nai toki, asagohan o tabemasen. | 沒時間的時候，不吃早餐。 | say=じかんがないとき、あさごはんをたべません。
+暇な時、ゲームをします。 | hima na toki, geemu o shimasu. | 有空的時候打電動。 | say=ひまなとき、ゲームをします。
+ご飯を食べる時、「いただきます」と言います。 | gohan o taberu toki, "itadakimasu" to iimasu. | 吃飯之前（要吃的時候）說「いただきます」。 | say=ごはんをたべるとき、いただきますといいます。
+ご飯を食べた時、「ごちそうさま」と言います。 | gohan o tabeta toki, "gochisousama" to iimasu. | 吃完飯的時候說「ごちそうさま」。 | say=ごはんをたべたとき、ごちそうさまといいます。
+家へ帰った時、手を洗います。 | ie e kaetta toki, te o araimasu. | 回到家的時候（到家之後）洗手。 | say=いえへかえったとき、てをあらいます。
+消しゴムを忘れた時、友達に借ります。 | keshigomu o wasureta toki, tomodachi ni karimasu. | 忘了帶橡皮擦的時候，跟朋友借。 | say=けしゴムをわすれたとき、ともだちにかります。
+アルバイトを休む時、店長に電話をします。 | arubaito o yasumu toki, tenchou ni denwa o shimasu. | 打工要請假的時候（請假之前），打電話給店長。 | say=アルバイトをやすむとき、てんちょうにでんわをします。
+眠い時、コーヒーを飲みます。 | nemui toki, koohii o nomimasu. | 想睡的時候喝咖啡。 | say=ねむいとき、コーヒーをのみます。
+疲れた時、お風呂に入ります。 | tsukareta toki, ofuro ni hairimasu. | 累了的時候泡澡。 | say=つかれたとき、おふろにはいります。
+私は部屋を掃除したり洗濯したりしています。 | watashi wa heya o souji shitari sentaku shitari shite imasu. | 我（平常）打掃房間啦、洗衣服啦。 | say=わたしはへやをそうじしたりせんたくしたりしています。
+この本は、日本へ来る時、友達がくれました。 | kono hon wa, nihon e kuru toki, tomodachi ga kuremashita. | 這本書是來日本之前，朋友送我的。（来る時＝還沒到） | say=このほんは、にほんへくるとき、ともだちがくれました。
+日本へ来た時、初めて桜を見ました。 | nihon e kita toki, hajimete sakura o mimashita. | 來到日本的時候，第一次看到櫻花。（来た時＝已經到了） | say=にほんへきたとき、はじめてさくらをみました。
+</div>
+</section>
+
+<section>
+<h2 class="part" id="games" data-short="🎮 遊戲">🎮 小遊戲<small>排句子・の／な／直接・翻牌・る還是た・數拍・情境題</small></h2>
+<div id="g1"></div>
+<div id="g2"></div>
+<div id="g3"></div>
+<div id="g4"></div>
+<div id="g5"></div>
+<div id="g6"></div>
+</section>
+
+<section>
+<h2 class="part" id="kanji" data-short="⑨ 會讀會寫">九、今天的單字要會讀會寫<small>看漢字念讀音・看讀音寫漢字</small></h2>
+<p>方法：① 先點一下聽讀音 ② 遮住右邊，看漢字說讀音 ③ 再遮住左邊，看讀音在紙上寫漢字（每個寫 3 次）。課上看的漢字：花・本・紙・手紙。</p>
+<div class="vocab">
+とき | 時 | toki | 時候 | 時間（じかん）的時
+はなび | 花火 | hanabi | 煙火 | 花＝はな
+てがみ | 手紙 | tegami | 信 | 紙＝かみ→がみ
+おりがみ | 折り紙 | origami | 摺紙 | 紙＝がみ
+やまもと | 山本 | yamamoto | 山本（姓） | 本＝もと
+きって | 切手 | kitte | 郵票 | っ 停一拍
+きっぷ | 切符 | kippu | 車票 | 符＝ぷ
+たんじょうび | 誕生日 | tanjoubi | 生日 | 誕生＋日
+じてんしゃ | 自転車 | jitensha | 腳踏車 | 自＋転＋車
+さんぽ | 散歩 | sanpo | 散步 | 歩＝ぽ
+てんき | 天気 | tenki | 天氣 | 天＋気
+にもつ | 荷物 | nimotsu | 行李 | 物＝もつ
+ひま | 暇 | hima | 空閒 | 暇な時
+あたま | 頭 | atama | 頭 | 頭が痛い
+くすり | 薬 | kusuri | 藥 | 薬を飲みます
+ちず | 地図 | chizu | 地圖 | 図＝ず
+</div>
+</section>
+
+<section>
+<h2 class="part" id="review" data-short="⑩ 課上問到的">十、課上問到的幾個點<small>もらいます・切手・来る時／来た時・英文對照</small></h2>
+<div class="gcard"><h3><span class="pt">この本は先生にもらいました</span>に＝東西從誰那裡來</h3>
+<p>もらいます（收到）的「給我的人」用 <b>に</b>（也可以用から）。は 把「這本書」提出來當話題。EN: I got this book <i>from</i> my teacher.</p>
+<div class="rows">
+この本は先生にもらいました。 | kono hon wa sensei ni moraimashita. | 這本書是從老師那裡拿到的。（に＝給我的人） | say=このほんはせんせいにもらいました。
+</div>
+</div>
+<div class="gcard"><h3><span class="pt">眠い時／アルバイトを休む時／疲れた時</span>三種接法放一起看</h3>
+<p>眠い（い形容詞，直接接）、休む（辭書形：請假之前）、疲れた（た形：已經累了）。</p>
+<div class="rows">
+眠い時、コーヒーを飲みます。 | nemui toki, koohii o nomimasu. | 想睡的時候喝咖啡。 | say=ねむいとき、コーヒーをのみます。
+アルバイトを休む時、店長に電話をします。 | arubaito o yasumu toki, tenchou ni denwa o shimasu. | 打工要請假的時候（請假之前），打電話給店長。 | say=アルバイトをやすむとき、てんちょうにでんわをします。
+疲れた時、お風呂に入ります。 | tsukareta toki, ofuro ni hairimasu. | 累了的時候泡澡。 | say=つかれたとき、おふろにはいります。
+</div>
+</div>
+<div class="gcard"><h3><span class="pt">英文對照</span>before／after＋時態</h3>
+<div class="tblwrap"><table class="compare">
+<tr><th>日語</th><th>English</th><th>時間關係</th></tr>
+<tr><td lang="ja">日本へ来る時</td><td>when I come / was coming to Japan (before arriving)</td><td>到之前</td></tr>
+<tr><td lang="ja">日本へ来た時</td><td>when I came / arrived in Japan (after arriving)</td><td>到之後</td></tr>
+<tr><td lang="ja">ご飯を食べる時</td><td>before eating / when I'm about to eat</td><td>吃之前</td></tr>
+<tr><td lang="ja">ご飯を食べた時</td><td>after eating / when I've eaten</td><td>吃之後</td></tr>
+</table></div>
+<p>英文靠 before／after 和整句時態一起變；日語「時」前只看る／た，句尾ます／ました另外決定現在或過去。</p>
+</div>
+</section>
+
+<section id="kahoot-sec">
+<h2 class="part" id="kahoot" data-short="🎯 Kahoot">🎯 Kahoot 20 題<small>四色選項・20 秒・速度計分・連對加分</small></h2>
+<div id="khApp"></div>
+</section>
+
+<section>
+<h2 class="part" id="more" data-short="更多">更多玩法</h2>
+<div class="links">
+<a class="m" href="2026-11-27-video.html"><b>🎬 爆笑影片版（約 87 秒）</b><span>ハルト × ミキ先生：眠い時、食べる時／食べた時、帰った時、雨の時、来る時／来た時、時間がない、切手、たり〜たり</span></a>
+<a class="d" href="2026-11-24.html"><b>🔪 上一篇概念解剖</b><span>11/24 〜てもいいですか・〜ないでください・ない形</span></a>
+</div>
+</section>
+
+<section>
+<h2 class="part" id="today" data-short="今天的重點">今天的重點・提醒・15 分鐘</h2>
+<div class="wrap3">
+<div class="box"><h3>📌 今天的重點</h3>
+<ul>
+<li><b>辭書形＋時＝之前／當下</b>（食べる時 いただきます・休む時 電話）</li>
+<li><b>た形＋時＝之後</b>（食べた時 ごちそうさま・帰った時 手を洗う）</li>
+<li>名詞＋<b>の</b>＋時（雨の時）；な形＋<b>な</b>＋時（暇な時）；い形<b>直接</b>＋時（眠い時・時間がない時）</li>
+<li>来る時＝還沒到；来た時＝已經到了</li>
+<li>時管順序，<b>句尾管時態</b></li>
+<li>〜たり〜たりします／しています＝舉例（兩個都要たり）</li>
+<li>切手＝郵票、切符＝車票、小切手＝支票；先生にもらいました（に＝從誰）</li>
+</ul></div>
+<div class="box"><h3>⏰ 作業和提醒</h3>
+<ul>
+<li>練習冊（ドリル）<b>第 60 頁</b>。</li>
+<li>下次課：雨が降る時／降っている時 的差別。</li>
+<li>易錯：時間が<b>ない</b>（不是いない）、頭が<b>痛い</b>時、映画を<b>見ます</b>。</li>
+</ul></div>
+<div class="box method"><h3>⏱ 15 分鐘複習法</h3>
+<ol>
+<li>0–5 分：打開這頁，<b>先關掉拼音</b>，把「⑧ 跟讀」的句子念一遍；念不出來再打開拼音。</li>
+<li>5–10 分：按「🎧 開始跟讀」；再用自己的生活造 3 句「〜時、〜ます」（一句る、一句た、一句名詞の）。</li>
+<li>10–15 分：玩小遊戲或下面的 Kahoot；錯的回到「④ 壓縮」和「⑤ 句型」再看一次。</li>
+</ol></div>
+</div>
+</section>
+</main>
+<script>
+window.pageInit = function () {
+  G.order('#g1', '① 排句子（詞塊）', '點詞塊排成正確順序，有干擾詞塊。答完會念出整句。', [{"zh": "想睡的時候喝咖啡。", "t": ["眠い", "時、", "コーヒーを", "飲みます。"], "x": ["眠いの"], "ro": "nemui toki, koohii o nomimasu.", "say": "ねむいとき、コーヒーをのみます。"}, {"zh": "回到家的時候洗手。", "t": ["家へ", "帰った", "時、", "手を", "洗います。"], "x": ["帰る"], "ro": "ie e kaetta toki, te o araimasu.", "say": "いえへかえったとき、てをあらいます。"}, {"zh": "下雨的時候，在家上網。", "t": ["雨の", "時、", "家で", "インターネットを", "見ます。"], "x": ["雨な"], "ro": "ame no toki, ie de intaanetto o mimasu.", "say": "あめのとき、いえでインターネットをみます。"}, {"zh": "有空的時候打電動。", "t": ["暇な", "時、", "ゲームを", "します。"], "x": ["暇の"], "ro": "hima na toki, geemu o shimasu.", "say": "ひまなとき、ゲームをします。"}, {"zh": "我打掃房間啦、洗衣服啦。", "t": ["部屋を", "掃除したり", "洗濯したり", "しています。"], "x": ["掃除して"], "ro": "heya o souji shitari sentaku shitari shite imasu.", "say": "へやをそうじしたりせんたくしたりしています。"}, {"zh": "來到日本的時候，第一次看到櫻花。", "t": ["日本へ", "来た", "時、", "初めて", "桜を", "見ました。"], "x": ["来る"], "ro": "nihon e kita toki, hajimete sakura o mimashita.", "say": "にほんへきたとき、はじめてさくらをみました。"}]);
+  G.mcq('#g2', '② の・な・直接接', '先判斷「時」前面是名詞、な形容詞、い形容詞還是動詞。', [{"q": "テスト＿＿時、スマホはカバンに入れます。", "o": ["の", "な", "（直接接）"], "a": "の", "ex": "テスト是名詞→名詞＋の＋時。", "sa": "テストのとき"}, {"q": "暇＿＿時、ゲームをします。", "o": ["の", "な", "（直接接）"], "a": "な", "ex": "暇是な形容詞→暇な時。", "sa": "ひまなとき"}, {"q": "眠い＿＿時、コーヒーを飲みます。", "o": ["の", "な", "（直接接）"], "a": "（直接接）", "ex": "眠い是い形容詞→直接接時：眠い時。", "sa": "ねむいとき"}, {"q": "雨＿＿時、家にいます。", "o": ["の", "な", "（直接接）"], "a": "の", "ex": "雨是名詞→雨の時，不是雨な時。", "sa": "あめのとき"}, {"q": "時間が＿＿時、朝ごはんを食べません。", "o": ["ない", "いない", "ありません"], "a": "ない", "ex": "時間（無生命）→ない；ありません的辭書形就是ない。不是いない。", "sa": "じかんがないとき"}, {"q": "頭が＿＿時、薬を飲みます。", "o": ["痛い", "痛の", "痛な"], "a": "痛い", "ex": "痛い是い形容詞→頭が痛い時。", "sa": "あたまがいたいとき"}, {"q": "アルバイトを＿＿時、店長に電話をします。", "o": ["休む", "休みな", "休みの"], "a": "休む", "ex": "動詞直接接時：休む時；名詞才是「休みの時」。", "sa": "アルバイトをやすむとき"}]);
+  G.flip('#g3', '③ 成對翻牌', '點卡片看反面：之前／之後、郵票／車票、の／な、たり。', [["食べる時", "taberu toki", "食べた時", "tabeta toki", "要吃之前", "吃完之後"], ["来る時", "kuru toki", "来た時", "kita toki", "來之前（還沒到）", "來了之後（到了）"], ["いただきます", "itadakimasu", "ごちそうさま", "gochisousama", "吃之前說", "吃完說"], ["切手", "kitte", "切符", "kippu", "郵票", "車票"], ["雨の時", "ame no toki", "暇な時", "hima na toki", "名詞＋の", "な形容詞＋な"], ["掃除したり", "souji shitari", "洗濯したり", "sentaku shitari", "打掃啦", "洗衣服啦"]]);
+  G.mcq('#g4', '④ る還是た？', '主句動作在之前還是之後？', [{"q": "吃飯之前說いただきます：ご飯を＿＿時、いただきますと言います。", "o": ["食べる", "食べた"], "a": "食べる", "ex": "說的時候還沒吃→辭書形。", "sa": "ごはんをたべるとき、いただきますといいます。"}, {"q": "吃完說ごちそうさま：ご飯を＿＿時、ごちそうさまと言います。", "o": ["食べる", "食べた"], "a": "食べた", "ex": "已經吃完→た形。", "sa": "ごはんをたべたとき、ごちそうさまといいます。"}, {"q": "到家之後洗手：家へ＿＿時、手を洗います。", "o": ["帰る", "帰った"], "a": "帰った", "ex": "先到家，再洗手→た形。", "sa": "いえへかえったとき、てをあらいます。"}, {"q": "出門之前：家を＿＿時、「いってきます」と言います。", "o": ["出る", "出た"], "a": "出る", "ex": "還在家裡、要出門→辭書形。", "sa": "いえをでるとき、いってきますといいます。"}, {"q": "還在自己國家時，朋友送我的：日本へ＿＿時、友達がくれました。", "o": ["来る", "来た"], "a": "来る", "ex": "東西是出發前拿到的→来る時（還沒到日本）。", "sa": "にほんへくるとき、ともだちがくれました。"}, {"q": "到了日本才看到櫻花：日本へ＿＿時、初めて桜を見ました。", "o": ["来る", "来た"], "a": "来た", "ex": "已經到日本→来た時。句尾見ました管過去時態。", "sa": "にほんへきたとき、はじめてさくらをみました。"}, {"q": "忘了帶之後才借：消しゴムを＿＿時、友達に借ります。", "o": ["忘れる", "忘れた"], "a": "忘れた", "ex": "已經發生「忘了」→た形。", "sa": "けしゴムをわすれたとき、ともだちにかります。"}]);
+  G.count('#g5', '⑤ 數拍子', '一個假名一拍：小ゃゅょ併入前一格；ん、っ、長音各佔一拍。', [{"k": "きって", "ro": "kitte", "zh": "郵票", "ex": "き・っ・て，3 拍；っ 單獨一拍。"}, {"k": "きっぷ", "ro": "kippu", "zh": "車票", "ex": "き・っ・ぷ，3 拍。"}, {"k": "こぎって", "ro": "kogitte", "zh": "支票", "ex": "こ・ぎ・っ・て，4 拍。"}, {"k": "たんじょうび", "ro": "tanjoubi", "zh": "生日", "ex": "た・ん・じょ・う・び，5 拍；じょ 合一拍，う 是長音一拍。"}, {"k": "じてんしゃ", "ro": "jitensha", "zh": "腳踏車", "ex": "じ・て・ん・しゃ，4 拍；しゃ 合一拍。"}, {"k": "ごちそうさま", "ro": "gochisousama", "zh": "我吃飽了（吃完說）", "ex": "ご・ち・そ・う・さ・ま，6 拍。"}, {"k": "かえったとき", "ro": "kaetta toki", "zh": "回到家的時候", "ex": "か・え・っ・た・と・き，6 拍。"}, {"k": "せんたく", "ro": "sentaku", "zh": "洗衣服", "ex": "せ・ん・た・く，4 拍。"}]);
+  G.mcq('#g6', '⑥ 情境題（ljg-teach）', '先進入局面再選。選完會說明為什麼另外兩句走不通。', [{"q": "在超商打工，想跟店長請明天的假。打電話時說的是哪一句的情況？", "o": ["アルバイトを休む時、店長に電話をします。", "アルバイトを休んだ時、店長に電話をします。", "アルバイトの休む時、店長に電話をします。"], "a": "アルバイトを休む時、店長に電話をします。", "ex": "還沒請假、請假之前先打電話→辭書形 休む時。休んだ時＝已經沒去了才打，太晚。", "sa": "アルバイトをやすむとき、てんちょうにでんわをします。"}, {"q": "你朋友問：「この本、どうしたの？」書是老師給你的。", "o": ["この本は先生にもらいました。", "この本は先生をもらいました。", "この本は先生でもらいました。"], "a": "この本は先生にもらいました。", "ex": "もらいます：給你東西的人用「に」（也可用から）。", "sa": "このほんはせんせいにもらいました。"}, {"q": "要寄信到台灣，在郵局要買什麼？", "o": ["切手をください。", "切符をください。", "小切手をください。"], "a": "切手をください。", "ex": "切手＝郵票；切符＝車票；小切手＝支票。", "sa": "きってをください。"}, {"q": "老師問你：「休みの日、何をしていますか。」你平常會打掃、洗衣服。", "o": ["掃除したり洗濯したりしています。", "掃除して洗濯したりしています。", "掃除したり洗濯しています。"], "a": "掃除したり洗濯したりしています。", "ex": "兩個動作都要變たり，最後接します／しています。", "sa": "そうじしたりせんたくしたりしています。"}]);
+  var b = document.getElementById('openShadow');
+  if (b) b.onclick = function () { var t = document.querySelector('.toolbar .tb.hot'); if (t) t.click(); setTimeout(function () { var s = document.querySelector('#shadowP select'); if (!s) return; for (var i = 0; i < s.options.length; i++) if (s.options[i].text.indexOf('八、') === 0) { s.selectedIndex = i; break; } }, 60); };
+};
+</script>
+<script>window.AUDIO_MAP = {"ねむいとき、コーヒーをのみます。": "audio/2026-11-27/15e2c23328ca.mp3", "いえへかえったとき、てをあらいます。": "audio/2026-11-27/f9ad388c5e03.mp3", "あめのとき、いえでインターネットをみます。": "audio/2026-11-27/3a8a20f1845f.mp3", "ひまなとき、ゲームをします。": "audio/2026-11-27/41491f9b6740.mp3", "へやをそうじしたりせんたくしたりしています。": "audio/2026-11-27/facaaa1b245a.mp3", "にほんへきたとき、はじめてさくらをみました。": "audio/2026-11-27/15320ce5a810.mp3", "テストのとき": "audio/2026-11-27/7f38bf2dbf51.mp3", "ひまなとき": "audio/2026-11-27/06a73d475291.mp3", "ねむいとき": "audio/2026-11-27/7ab7693bd3d9.mp3", "あめのとき": "audio/2026-11-27/ba04f43355a9.mp3", "じかんがないとき": "audio/2026-11-27/098c71dd1da4.mp3", "あたまがいたいとき": "audio/2026-11-27/06ed70992867.mp3", "アルバイトをやすむとき": "audio/2026-11-27/29a724f12d25.mp3", "ごはんをたべるとき、いただきますといいます。": "audio/2026-11-27/4377d826a57c.mp3", "ごはんをたべたとき、ごちそうさまといいます。": "audio/2026-11-27/73c8e8d57f10.mp3", "いえをでるとき、いってきますといいます。": "audio/2026-11-27/cf2354a1c632.mp3", "にほんへくるとき、ともだちがくれました。": "audio/2026-11-27/6e04e0db1d86.mp3", "けしゴムをわすれたとき、ともだちにかります。": "audio/2026-11-27/1dd5afa38029.mp3", "アルバイトをやすむとき、てんちょうにでんわをします。": "audio/2026-11-27/860a07d19903.mp3", "このほんはせんせいにもらいました。": "audio/2026-11-27/2e7491a6131a.mp3", "きってをください。": "audio/2026-11-27/0de98404933f.mp3", "そうじしたりせんたくしたりしています。": "audio/2026-11-27/2c3273caab0e.mp3", "食べる時": "audio/2026-11-27/0bf4c179f4e6.mp3", "食べた時": "audio/2026-11-27/8e78040ef02b.mp3", "来る時": "audio/2026-11-27/edf8e6a36954.mp3", "来た時": "audio/2026-11-27/60f3dd15d472.mp3", "いただきます": "audio/2026-11-27/25567f8581d3.mp3", "ごちそうさま": "audio/2026-11-27/dbfaca1e30f8.mp3", "切手": "audio/2026-11-27/e72b7d7266eb.mp3", "切符": "audio/2026-11-27/635a52a3cb17.mp3", "雨の時": "audio/2026-11-27/ba04f43355a9.mp3", "暇な時": "audio/2026-11-27/06a73d475291.mp3", "掃除したり": "audio/2026-11-27/6b8573097a8e.mp3", "洗濯したり": "audio/2026-11-27/e06cae899af6.mp3", "きって": "audio/2026-11-27/e72b7d7266eb.mp3", "きっぷ": "audio/2026-11-27/635a52a3cb17.mp3", "こぎって": "audio/2026-11-27/4380c86e35bd.mp3", "たんじょうび": "audio/2026-11-27/099732e9eb0c.mp3", "じてんしゃ": "audio/2026-11-27/211dddf921a2.mp3", "かえったとき": "audio/2026-11-27/643b2cb7aa5d.mp3", "せんたく": "audio/2026-11-27/131cca8a7a63.mp3", "たべるとき": "audio/2026-11-27/0bf4c179f4e6.mp3", "にほんへくるとき、にほんへきたとき": "audio/2026-11-27/45dd6f5eb612.mp3", "じかんがない": "audio/2026-11-27/5ae932baee51.mp3", "やすむとき、やすみのとき": "audio/2026-11-27/15873a08172e.mp3", "えいがをみます": "audio/2026-11-27/fffcb3cf5154.mp3", "こどものとき、スポーツがあまりすきじゃありませんでした。": "audio/2026-11-27/168be5278f6c.mp3", "わたしはてんきがいいとき、さんぽします。": "audio/2026-11-27/6d1a1d5d8439.mp3", "あめのとき、わたしはいえでインターネットをみます。": "audio/2026-11-27/f06880066413.mp3", "テストのとき、スマホはカバンにいれます。": "audio/2026-11-27/98b6f7817934.mp3", "おつかれさまです。": "audio/2026-11-27/fd42e364f59f.mp3", "このほんは、にほんへくるとき、ともだちがくれました。": "audio/2026-11-27/536264146c6e.mp3", "つかれたとき、おふろにはいります。": "audio/2026-11-27/c72f20c3889c.mp3", "やすみのひはりょうりをつくったりインターネットをしたりします。": "audio/2026-11-27/915dd074ed8c.mp3", "あたまがいたいとき、くすりをのみます。": "audio/2026-11-27/02eaee8eea02.mp3", "にもつがおおいとき、タクシーにのります。": "audio/2026-11-27/ee17b229a96f.mp3", "じかんがないとき、あさごはんをたべません。": "audio/2026-11-27/919c67d56ae2.mp3", "みちがわからないとき、ちずをみます。": "audio/2026-11-27/ce2523e47d8e.mp3", "しょうがくせいのとき、サッカーをはじめました。": "audio/2026-11-27/ea337488575c.mp3", "わたしはへやをそうじしたりせんたくしたりしています。": "audio/2026-11-27/f4964b4c9c54.mp3", "アンナさんはやすみのひ、なにをしていますか。": "audio/2026-11-27/78c9502c70da.mp3", "わたしはへやをそうじしたりせんたくしたりしています。げつようびからきんようびまではいそがしいですから。": "audio/2026-11-27/d29286bc44d9.mp3", "そうですか。": "audio/2026-11-27/a83577aa2b7f.mp3", "パクさんは？": "audio/2026-11-27/427bfa737e7c.mp3", "わたしはたいていりょうりをつくったりインターネットをしたりしています。": "audio/2026-11-27/172c4b9e8992.mp3", "くにではぜんぜんりょうりをしませんでしたが、いまにほんではよくつくっています。": "audio/2026-11-27/b0fcaa00bcfa.mp3", "どんなりょうりをつくりますか。": "audio/2026-11-27/fe1f18595429.mp3", "タイりょうりです。": "audio/2026-11-27/20c22684d164.mp3", "タイりょうり、わたしもつくりたいです。こんどつくりかたをおしえてください。": "audio/2026-11-27/fe6bab94a9ad.mp3", "いいですよ。": "audio/2026-11-27/f018e787cab3.mp3", "とき": "audio/2026-11-27/cd266664ea06.mp3", "らいしゅう": "audio/2026-11-27/9d52e342379a.mp3", "ともだち": "audio/2026-11-27/fa04cb341f01.mp3", "はなび": "audio/2026-11-27/58de676008bb.mp3", "てがみ": "audio/2026-11-27/150b0dab8a45.mp3", "おりがみ": "audio/2026-11-27/963d80de2b12.mp3", "さんぽ": "audio/2026-11-27/b2a2c7fef240.mp3", "てんき": "audio/2026-11-27/8171cbe9a4f1.mp3", "にもつ": "audio/2026-11-27/ff4f9f849a81.mp3", "ひま": "audio/2026-11-27/2ba2b2b3a69e.mp3", "あたま": "audio/2026-11-27/ffcae03e6057.mp3", "くすり": "audio/2026-11-27/8ab591415a2f.mp3", "ちず": "audio/2026-11-27/a12b39180817.mp3", "ねむい": "audio/2026-11-27/9f959d624f8f.mp3", "つかれます": "audio/2026-11-27/ecaea6d690f5.mp3", "やすみます": "audio/2026-11-27/98997eb314dc.mp3", "てがみにきってをはります。": "audio/2026-11-27/2e05f8b6f111.mp3", "えきできっぷをかいます。": "audio/2026-11-27/7088b0c933b7.mp3", "きょう、はじめてはなびをみました。": "audio/2026-11-27/55fe24bab47d.mp3", "時": "audio/2026-11-27/cd266664ea06.mp3", "花火": "audio/2026-11-27/58de676008bb.mp3", "手紙": "audio/2026-11-27/150b0dab8a45.mp3", "折り紙": "audio/2026-11-27/963d80de2b12.mp3", "山本": "audio/2026-11-27/f7af2fd85d29.mp3", "誕生日": "audio/2026-11-27/099732e9eb0c.mp3", "自転車": "audio/2026-11-27/211dddf921a2.mp3", "散歩": "audio/2026-11-27/b2a2c7fef240.mp3", "天気": "audio/2026-11-27/8171cbe9a4f1.mp3", "荷物": "audio/2026-11-27/ff4f9f849a81.mp3", "暇": "audio/2026-11-27/2ba2b2b3a69e.mp3", "頭": "audio/2026-11-27/ffcae03e6057.mp3", "薬": "audio/2026-11-27/8ab591415a2f.mp3", "地図": "audio/2026-11-27/a12b39180817.mp3"};</script>
+<script src="../assets/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var TIME = 20;
+  var SHAPES = [{ cls: 'red', shape: '▲' }, { cls: 'blue', shape: '◆' }, { cls: 'yellow', shape: '●' }, { cls: 'green', shape: '■' }];
+  var LS = 'nr_kahoot_20261127_learn';
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function sayJa(t) { if (window.sayJa) window.sayJa(t); else if (window.say) window.say(t, 0.9); }
+  function loadBoard() { try { return JSON.parse(localStorage.getItem(LS) || '[]'); } catch (e) { return []; } }
+  function saveBoard(rows) { try { localStorage.setItem(LS, JSON.stringify(rows.slice(0, 8))); } catch (e) {} }
+  function ex(ja, ro, zh, en) { return '<p lang="ja"><b>' + ja + '</b></p><p class="ro">' + ro + '</p><p>' + zh + '</p>' + (en ? '<p class="en">' + en + '</p>' : ''); }
+
+  var Q = [
+ {
+  "tag": "句型",
+  "q": "「時」前面接動詞辭書形（食べる時），表示什麼？",
+  "o": [
+   "動作還沒做或正在做的時候（之前／當下）",
+   "動作已經做完之後",
+   "一定是過去",
+   "一定是將來"
+  ],
+  "a": "動作還沒做或正在做的時候（之前／當下）",
+  "sa": "たべるとき",
+  "ex": "<p lang=\"ja\"><b>食べる時</b></p><p class=\"ro\">taberu toki</p><p>辭書形＋時＝之前／當下；た形＋時＝之後。</p><p class=\"en\">EN: when I eat (before / while)　TH: ตอนที่จะกิน</p>"
+ },
+ {
+  "tag": "句型",
+  "q": "「家へ帰った時、手を洗います」是什麼意思？",
+  "o": [
+   "回到家之後洗手",
+   "回家之前洗手",
+   "一邊回家一邊洗手",
+   "在家洗手的時候回家"
+  ],
+  "a": "回到家之後洗手",
+  "sa": "いえへかえったとき、てをあらいます。",
+  "ex": "<p lang=\"ja\"><b>家へ帰った時、手を洗います。</b></p><p class=\"ro\">ie e kaetta toki, te o araimasu.</p><p>帰った是た形→到家之後才洗手。句尾 洗います 仍是現在（習慣）。</p><p class=\"en\">EN: When I get home, I wash my hands.</p>"
+ },
+ {
+  "tag": "易錯",
+  "q": "「日本へ来る時」和「日本へ来た時」差在哪？",
+  "o": [
+   "来る時＝來日本之前；来た時＝到了日本之後",
+   "来る時＝到了之後；来た時＝來之前",
+   "兩個完全一樣",
+   "来る時是過去，来た時是將來"
+  ],
+  "a": "来る時＝來日本之前；来た時＝到了日本之後",
+  "sa": "にほんへくるとき、にほんへきたとき",
+  "ex": "<p lang=\"ja\"><b>日本へ来る時／日本へ来た時</b></p><p class=\"ro\">nihon e kuru toki / nihon e kita toki</p><p>来る時：還在路上或出發前；来た時：已經到了。</p><p class=\"en\">EN: when I was coming (before arriving) / when I came (after arriving)</p>"
+ },
+ {
+  "tag": "接續",
+  "q": "「暇」後面接「時」，正確的是？",
+  "o": [
+   "暇な時",
+   "暇の時",
+   "暇い時",
+   "暇だ時"
+  ],
+  "a": "暇な時",
+  "sa": "ひまなとき",
+  "ex": "<p lang=\"ja\"><b>暇な時</b></p><p class=\"ro\">hima na toki</p><p>暇是な形容詞→加な。</p><p class=\"en\">TH: ตอนว่าง</p>"
+ },
+ {
+  "tag": "接續",
+  "q": "「テスト」後面接「時」，正確的是？",
+  "o": [
+   "テストの時",
+   "テスト時",
+   "テストな時",
+   "テストい時"
+  ],
+  "a": "テストの時",
+  "sa": "テストのとき",
+  "ex": "<p lang=\"ja\"><b>テストの時</b></p><p class=\"ro\">tesuto no toki</p><p>名詞＋の＋時。</p><p class=\"en\">EN: during the test</p>"
+ },
+ {
+  "tag": "接續",
+  "q": "「眠い」後面接「時」，正確的是？",
+  "o": [
+   "眠い時",
+   "眠いの時",
+   "眠いな時",
+   "眠かった時だけ"
+  ],
+  "a": "眠い時",
+  "sa": "ねむいとき",
+  "ex": "<p lang=\"ja\"><b>眠い時</b></p><p class=\"ro\">nemui toki</p><p>い形容詞直接接時。</p><p class=\"en\">EN: when I'm sleepy</p>"
+ },
+ {
+  "tag": "易錯",
+  "q": "課上出現「時間がいない」，正確說法是？",
+  "o": [
+   "時間がない",
+   "時間がいる",
+   "時間がいます",
+   "時間をない"
+  ],
+  "a": "時間がない",
+  "sa": "じかんがない",
+  "ex": "<p lang=\"ja\"><b>時間がない時</b></p><p class=\"ro\">jikan ga nai toki</p><p>時間是無生命的→ない（ありません的辭書形）。いない只用在人和動物。</p><p class=\"en\">EN: when I don't have time</p>"
+ },
+ {
+  "tag": "易錯",
+  "q": "「休みのお時」應該改成？",
+  "o": [
+   "休む時／休みの時",
+   "休みな時",
+   "休むの時",
+   "休い時"
+  ],
+  "a": "休む時／休みの時",
+  "sa": "やすむとき、やすみのとき",
+  "ex": "<p lang=\"ja\"><b>休む時／休みの時</b></p><p class=\"ro\">yasumu toki / yasumi no toki</p><p>動詞休む直接接時；名詞休み才加の。不加「お」。</p>"
+ },
+ {
+  "tag": "易錯",
+  "q": "「頭がいたとき」正確寫法是？",
+  "o": [
+   "頭が痛い時",
+   "頭が痛の時",
+   "頭が痛な時",
+   "頭がいた時"
+  ],
+  "a": "頭が痛い時",
+  "sa": "あたまがいたいとき",
+  "ex": "<p lang=\"ja\"><b>頭が痛い時</b></p><p class=\"ro\">atama ga itai toki</p><p>痛い是い形容詞，い不能掉。</p><p class=\"en\">EN: when I have a headache</p>"
+ },
+ {
+  "tag": "易錯",
+  "q": "「映画を飲みます」錯在哪？",
+  "o": [
+   "看電影用見ます：映画を見ます",
+   "應該用読みます",
+   "應該用食べます",
+   "沒有錯"
+  ],
+  "a": "看電影用見ます：映画を見ます",
+  "sa": "えいがをみます",
+  "ex": "<p lang=\"ja\"><b>映画を見ます</b></p><p class=\"ro\">eiga o mimasu</p><p>飲みます只用在喝（藥也用飲みます）。</p>"
+ },
+ {
+  "tag": "句型",
+  "q": "「部屋を掃除したり洗濯したりしています」表示什麼？",
+  "o": [
+   "平常打掃、洗衣服之類（舉例＋習慣）",
+   "現在正在打掃一次",
+   "打掃之後才洗衣服",
+   "只打掃不洗衣服"
+  ],
+  "a": "平常打掃、洗衣服之類（舉例＋習慣）",
+  "sa": "へやをそうじしたりせんたくしたりしています。",
+  "ex": "<p lang=\"ja\"><b>掃除したり洗濯したりしています</b></p><p class=\"ro\">souji shitari sentaku shitari shite imasu</p><p>たり〜たり＝舉幾個例子；しています＝習慣。</p><p class=\"en\">EN: I do things like cleaning and laundry.　TH: ทำความสะอาดบ้าง ซักผ้าบ้าง</p>"
+ },
+ {
+  "tag": "句型",
+  "q": "「いただきます」是什麼時候說？",
+  "o": [
+   "要吃之前（食べる時）",
+   "吃完之後（食べた時）",
+   "吃到一半",
+   "第二天"
+  ],
+  "a": "要吃之前（食べる時）",
+  "sa": "いただきます",
+  "ex": "<p lang=\"ja\"><b>ご飯を食べる時、いただきますと言います。</b></p><p class=\"ro\">gohan o taberu toki, itadakimasu to iimasu.</p><p>吃完才說ごちそうさま（食べた時）。</p>"
+ },
+ {
+  "tag": "時態",
+  "q": "「子供の時、スポーツがあまり好きじゃありませんでした」整句的時態由哪裡決定？",
+  "o": [
+   "句尾（ありませんでした）",
+   "「時」前面",
+   "「の」",
+   "スポーツ"
+  ],
+  "a": "句尾（ありませんでした）",
+  "sa": "こどものとき、スポーツがあまりすきじゃありませんでした。",
+  "ex": "<p lang=\"ja\"><b>子供の時、〜ませんでした</b></p><p class=\"ro\">kodomo no toki, ~masen deshita</p><p>時只標時間點，句尾才決定現在／過去。</p><p class=\"en\">EN: tense lives at the end of the sentence</p>"
+ },
+ {
+  "tag": "單字",
+  "q": "「切手」是什麼？",
+  "o": [
+   "郵票",
+   "車票",
+   "支票",
+   "手套"
+  ],
+  "a": "郵票",
+  "sa": "きって",
+  "ex": "<p lang=\"ja\"><b>切手／切符／小切手</b></p><p class=\"ro\">kitte / kippu / kogitte</p><p>郵票／車票／支票。</p>"
+ },
+ {
+  "tag": "助詞",
+  "q": "「この本は先生＿＿もらいました」空格填？",
+  "o": [
+   "に",
+   "を",
+   "で",
+   "へ"
+  ],
+  "a": "に",
+  "sa": "このほんはせんせいにもらいました。",
+  "ex": "<p lang=\"ja\"><b>この本は先生にもらいました。</b></p><p class=\"ro\">kono hon wa sensei ni moraimashita.</p><p>もらいます：給我的人用に（也可用から）。</p><p class=\"en\">EN: I got this book from my teacher.</p>"
+ },
+ {
+  "tag": "聽力",
+  "listen": 1,
+  "q": "聽一聽，選正確的意思。",
+  "say": "わたしはてんきがいいとき、さんぽします。",
+  "o": [
+   "我天氣好的時候去散步",
+   "我散步的時候天氣好",
+   "天氣不好的時候去散步",
+   "天氣好的時候在家上網"
+  ],
+  "a": "我天氣好的時候去散步",
+  "ex": "<p lang=\"ja\"><b>私は天気がいい時、散歩します。</b></p><p class=\"ro\">watashi wa tenki ga ii toki, sanpo shimasu.</p><p>天気がいい時＝天氣好的時候。</p>"
+ },
+ {
+  "tag": "聽力",
+  "listen": 1,
+  "q": "聽一聽，選正確的意思。",
+  "say": "あめのとき、わたしはいえでインターネットをみます。",
+  "o": [
+   "下雨的時候，我在家上網",
+   "下雨的時候，我去散步",
+   "天氣好的時候，我在家上網",
+   "下雨的時候，我在家看電視"
+  ],
+  "a": "下雨的時候，我在家上網",
+  "ex": "<p lang=\"ja\"><b>雨の時、私は家でインターネットを見ます。</b></p><p class=\"ro\">ame no toki, watashi wa ie de intaanetto o mimasu.</p><p>雨の時＝下雨的時候。</p>"
+ },
+ {
+  "tag": "聽力",
+  "listen": 1,
+  "q": "聽一聽，選正確的意思。",
+  "say": "テストのとき、スマホはカバンにいれます。",
+  "o": [
+   "考試的時候，手機放進包包裡",
+   "考試的時候，手機放在桌上",
+   "考試之前買手機",
+   "考試的時候用手機"
+  ],
+  "a": "考試的時候，手機放進包包裡",
+  "ex": "<p lang=\"ja\"><b>テストの時、スマホはカバンに入れます。</b></p><p class=\"ro\">tesuto no toki, sumaho wa kaban ni iremasu.</p><p>テストの時＝考試的時候。</p>"
+ },
+ {
+  "tag": "聽力",
+  "listen": 1,
+  "q": "聽一聽，選正確的意思。",
+  "say": "けしゴムをわすれたとき、ともだちにかります。",
+  "o": [
+   "忘了帶橡皮擦的時候，跟朋友借",
+   "忘了帶橡皮擦的時候，跟老師借",
+   "借朋友橡皮擦的時候忘了",
+   "買橡皮擦的時候遇到朋友"
+  ],
+  "a": "忘了帶橡皮擦的時候，跟朋友借",
+  "ex": "<p lang=\"ja\"><b>消しゴムを忘れた時、友達に借ります。</b></p><p class=\"ro\">keshigomu o wasureta toki, tomodachi ni karimasu.</p><p>忘れた是た形；借ります的對象用に。</p>"
+ },
+ {
+  "tag": "聽力",
+  "listen": 1,
+  "q": "聽一聽，選正確的意思。",
+  "say": "アルバイトをやすむとき、てんちょうにでんわをします。",
+  "o": [
+   "打工請假的時候（之前）打電話給店長",
+   "打工結束的時候打電話給店長",
+   "打工時店長打電話來",
+   "請假的時候打給朋友"
+  ],
+  "a": "打工請假的時候（之前）打電話給店長",
+  "ex": "<p lang=\"ja\"><b>アルバイトを休む時、店長に電話をします。</b></p><p class=\"ro\">arubaito o yasumu toki, tenchou ni denwa o shimasu.</p><p>休む是辭書形→請假之前先打電話。</p>"
+ }
+];
+
+  var app = document.getElementById('khApp');
+  var state;
+  function pointsFor(left, limit) { var e = Math.max(0, limit - left); return Math.round((1 - (e / limit) / 2) * 1000); }
+  function streakBonus(s) { return s < 2 ? 0 : Math.min(500, (s - 1) * 100); }
+  function rankOf(score, total) { var r = score / (total * 1000); return r >= 0.88 ? '🏆 天才！' : r >= 0.72 ? '🎉 很厲害' : r >= 0.55 ? '👍 不錯喔' : '💪 再練一次會更好'; }
+  function top() { var s = document.getElementById('kahoot'); if (s) s.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+
+  function renderBoard(mine) {
+    var rows = loadBoard().slice().sort(function (a, b) { return b.score - a.score; });
+    if (mine) { var shown = false; rows = rows.map(function (r) { if (!shown && r.t === mine.t) { shown = true; return Object.assign({ me: true }, r); } return r; }); }
+    if (!rows.length) return '<p class="lead">還沒有本機紀錄，來拿第一名吧！</p>';
+    var h = '<h3>本機排行榜</h3><div class="tblwrap"><table class="kh-board"><thead><tr><th>#</th><th>分數</th><th>答對</th><th>連對</th><th>時間（東京）</th></tr></thead><tbody>';
+    rows.forEach(function (r, i) { h += '<tr' + (r.me ? ' class="me"' : '') + '><td>' + (i + 1) + '</td><td>' + r.score + '</td><td>' + r.correct + '/' + r.total + '</td><td>' + r.maxStreak + '</td><td>' + esc(r.when) + (r.me ? '　← 本次' : '') + '</td></tr>'; });
+    return h + '</tbody></table></div><p class="lead" style="font-size:.85rem">只存在這個瀏覽器，不會上傳，也不會出現名字。</p>';
+  }
+  function startScreen() {
+    app.innerHTML = '<div class="kh-hero"><h3>🎯 〜時・〜た時・〜たり Kahoot</h3><p>照 11/27 課堂出題：辭書形＋時／た形＋時、の・な・直接接、時態、たり、易錯和聽力。<b>' + Q.length + ' 題</b>，其中 5 題聽力。</p><p>每題 20 秒，答得越快分越高，連對有加分。請打開聲音 🔊</p></div>' +
+      '<div class="kh-actions"><button class="kh-btn hot" id="khGo">▶ 開始</button></div>' + renderBoard(null);
+    document.getElementById('khGo').onclick = begin;
+  }
+  function begin() { state = { items: shuffle(Q), i: 0, score: 0, correct: 0, streak: 0, maxStreak: 0, log: [], left: TIME, timer: null, answered: false }; showQ(); top(); }
+  function showQ() {
+    var it = state.items[state.i];
+    var opts = shuffle(it.o).map(function (t, i) { return { text: t, color: SHAPES[i] }; });
+    state.answered = false; state.left = TIME;
+    app.innerHTML = '<div class="kh-stats"><span class="kh-chip">第 <span class="n">' + (state.i + 1) + '</span> / ' + state.items.length + '</span><span class="kh-chip">🔥 連對 <span class="n">' + state.streak + '</span></span><span class="kh-chip">分數 <span class="n">' + state.score + '</span></span><span class="kh-chip" id="khClock">⏱ ' + TIME + ' 秒</span></div>' +
+      '<div class="kh-timer" id="khBar"><i id="khBarI"></i></div>' +
+      '<div class="kh-q"><div class="tag">' + esc(it.tag) + (it.listen ? '　🎧 聽力題' : '') + '</div><div class="qt" lang="ja">' + it.q + '</div>' +
+      (it.say ? '<button class="kh-play" type="button" id="khListen">🔊 播放題目</button>' : '') + '</div>' +
+      '<div class="kh-grid" id="khOpts"></div><div id="khFb"></div>';
+    var box = document.getElementById('khOpts');
+    opts.forEach(function (op) {
+      var b = document.createElement('button');
+      b.className = 'kh-opt ' + op.color.cls; b.setAttribute('data-answer', op.text); b.lang = 'ja';
+      b.innerHTML = '<span class="shape">' + op.color.shape + '</span>' + esc(op.text);
+      b.onclick = function () { lock(op.text, box); };
+      box.appendChild(b);
+    });
+    var pl = document.getElementById('khListen');
+    if (pl) { pl.onclick = function () { sayJa(it.say); }; setTimeout(function () { sayJa(it.say); }, 280); }
+    tick();
+  }
+  function tick() {
+    clearInterval(state.timer);
+    var bar = document.getElementById('khBar'), barI = document.getElementById('khBarI'), clock = document.getElementById('khClock');
+    function paint() { barI.style.width = (state.left / TIME * 100) + '%'; bar.className = 'kh-timer' + (state.left <= 5 ? ' hot' : state.left <= 10 ? ' warn' : ''); clock.textContent = '⏱ ' + Math.ceil(state.left) + ' 秒'; }
+    paint();
+    var last = Date.now();
+    state.timer = setInterval(function () {
+      if (state.answered) { clearInterval(state.timer); return; }
+      var now = Date.now(); state.left -= (now - last) / 1000; last = now;
+      if (state.left <= 0) { state.left = 0; paint(); clearInterval(state.timer); lock(null, document.getElementById('khOpts')); return; }
+      paint();
+    }, 80);
+  }
+  function lock(choice, box) {
+    if (state.answered) return;
+    state.answered = true; clearInterval(state.timer);
+    var it = state.items[state.i], ok = choice === it.a, pts = 0, bonus = 0;
+    if (ok) { pts = pointsFor(state.left, TIME); state.streak++; if (state.streak > state.maxStreak) state.maxStreak = state.streak; bonus = streakBonus(state.streak); state.score += pts + bonus; state.correct++; }
+    else state.streak = 0;
+    state.log.push({ it: it, mine: choice, ok: ok });
+    Array.prototype.forEach.call(box.querySelectorAll('.kh-opt'), function (b) {
+      b.disabled = true; var l = b.getAttribute('data-answer');
+      if (l === it.a) b.classList.add('pick-ok'); else if (choice && l === choice) b.classList.add('pick-bad'); else b.classList.add('dim');
+    });
+    document.getElementById('khFb').innerHTML = '<div class="kh-fb ' + (ok ? 'ok' : 'bad') + '"><div class="result">' + (ok ? '✅ 答對了！' : choice == null ? '⏰ 時間到了' : '❌ 再記一下') + '</div>' +
+      (ok ? '<div class="pts">＋' + pts + ' 分' + (bonus ? '　連對加分 ＋' + bonus : '') + '　目前 ' + state.score + ' 分</div>' : '<div class="pts">正確答案：<b>' + esc(it.a) + '</b>　連對中斷，分數 ' + state.score + '</div>') +
+      '<div class="kh-ex">' + it.ex + '</div><div class="kh-actions"><button class="kh-btn hot" id="khNext">' + (state.i + 1 >= state.items.length ? '看結果' : '下一題 →') + '</button><button class="kh-btn alt" id="khRe">🔊 再聽一次</button></div></div>';
+    document.getElementById('khNext').onclick = function () { state.i++; if (state.i >= state.items.length) endScreen(); else showQ(); };
+    document.getElementById('khRe').onclick = function () { sayJa(it.sa || it.say); };
+    if (ok) setTimeout(function () { sayJa(it.sa || it.say); }, 250);
+  }
+  function tokyoWhen() { return new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Tokyo', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date()) + '（東京時間）'; }
+  function endScreen() {
+    var rec = { score: state.score, correct: state.correct, total: state.items.length, maxStreak: state.maxStreak, when: tokyoWhen(), t: Date.now() };
+    var board = loadBoard(); board.push(rec); board.sort(function (a, b) { return b.score - a.score; }); saveBoard(board);
+    var wrong = state.log.filter(function (x) { return !x.ok; });
+    app.innerHTML = '<div class="kh-end"><div class="rank">' + rankOf(state.score, state.items.length) + '</div><div class="score">' + state.score + '</div><p>分</p>' +
+      '<div class="kh-podium"><div class="p p2"><b>' + (board[1] ? board[1].score : '—') + '</b><span>第 2</span></div><div class="p p1"><b>' + board[0].score + '</b><span>第 1</span></div><div class="p p3"><b>' + (board[2] ? board[2].score : '—') + '</b><span>第 3</span></div></div>' +
+      '<p>答對 <b>' + state.correct + ' / ' + state.items.length + '</b>　·　最高連對 <b>' + state.maxStreak + '</b></p></div>' + renderBoard(rec) +
+      (wrong.length ? '<h3>錯題回顧</h3>' + wrong.map(function (w, i) { return '<div class="box"><b>' + (i + 1) + '. ' + w.it.q + '</b><p>你的答案：<span style="color:var(--bad)">' + esc(w.mine || '（沒作答）') + '</span><br>正確：<b style="color:var(--ok)">' + esc(w.it.a) + '</b></p><div class="kh-ex">' + w.it.ex + '</div></div>'; }).join('') : '<p class="tip">全部答對，太厲害了！</p>') +
+      '<div class="kh-actions" style="justify-content:center"><button class="kh-btn hot" id="khAgain">再玩一次</button><a class="kh-btn alt" href="2026-11-27-video.html">去看爆笑影片</a><a class="kh-btn alt" href="#compress">回去看「壓縮」</a></div>';
+    document.getElementById('khAgain').onclick = begin;
+    top();
+  }
+  startScreen();
+})();
+</script>
+</body>
+</html>
