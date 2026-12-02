@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12/2 概念解剖：〜た方がいい・〜ない方がいい・給建議｜ljg-learn 複習頁＋Kahoot</title>
+<meta name="description" content="用 ljg-learn 概念解剖法整理 2026/12/2 課堂：第12課 体にいいこと→た形／ない形＋方がいいです（薬を飲んだ方がいい・お酒を飲まない方がいい）、先說理由再給建議、できるだけ、飲む・食べる・浴びる・塗る、睡眠時間・歯医者。真人感語音、假名格子、跟讀、小遊戲、NotebookLM 語音與簡報、頁內 Kahoot 20 題。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%94%AA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+TC:wght@400;700;800&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+/* ljg-learn：紙本筆記風（淺色背景） */
+.fm{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f6f4ee;border:1px dashed #cfc8b6;border-radius:10px;padding:10px 14px;font-size:.88rem;color:#5b6370;margin:14px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.hero{border-left:6px solid #1f2328;padding:6px 0 6px 14px;margin:14px 0}
+.hero h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.75rem;line-height:1.3;margin:0 0 6px}
+.hero p{margin:0;color:#5b6370}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.steps a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-decoration:none;color:var(--ink);font-weight:700;font-size:.92rem}
+.steps a.kh{background:#46178f;color:#fff;border-color:#46178f}
+h2.part{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.5rem;border-bottom:3px solid #1f2328;padding-bottom:4px;margin-top:34px}
+h2.part small{font-family:"Noto Sans TC",sans-serif;font-weight:400;font-size:.85rem;color:var(--mute);margin-left:8px}
+.knife{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px 8px;margin:14px 0;position:relative}
+.knife h3{margin:0 0 6px;font-size:1.12rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.knife h3 .no{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#1f2328;color:#fff;font-size:.9rem;font-weight:800;flex:none}
+.knife h3 .en{font-weight:400;color:var(--mute);font-size:.85rem}
+.knife p{margin:.35em 0}
+.arrow{color:#c0392b;font-weight:800}
+.mis{background:#fdecea;border-left:4px solid #c0392b;border-radius:8px;padding:8px 12px;margin:8px 0}
+.good{background:#e6f6ea;border-left:4px solid #1a7f37;border-radius:8px;padding:8px 12px;margin:8px 0}
+.gl{background:#eef6ff;border-radius:8px;padding:6px 10px;margin:6px 0;font-size:.92rem;color:#334155}
+.morph{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0}
+.morph div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.morph b.k{font-size:1.4rem;font-family:"Noto Sans JP",sans-serif}
+.morph .ro{color:var(--ro)}
+.inner{background:#fffaf0;border:2px solid #e0a100;border-radius:14px;padding:12px 16px;margin:12px 0}
+.inner p{margin:.4em 0}
+.formula{font-family:ui-monospace,Menlo,Consolas,monospace;background:#1f2328;color:#fff;border-radius:12px;padding:14px 16px;font-size:1rem;line-height:1.6;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.one{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.35rem;line-height:1.5;text-align:center;background:#fff;border:2px solid #1f2328;border-radius:14px;padding:16px 14px;margin:12px 0}
+.ascii{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f6f4ee;border:1px solid #cfc8b6;border-radius:12px;padding:12px;font-size:.82rem;line-height:1.35;overflow-x:auto;white-space:pre;margin:10px 0}
+.compare{width:100%;border-collapse:collapse;margin:8px 0;font-size:.93rem}
+.compare th,.compare td{border:1px solid #d8dee8;padding:6px 8px;text-align:left;vertical-align:top}
+.compare th{background:#f4f7fb}
+.tblwrap{overflow-x:auto}
+.notice{background:#fff4f4;border:2px solid #e74c3c;border-radius:14px;padding:12px 16px;margin:10px 0}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0}
+.links a{display:block;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.links a b{display:block;font-size:1.08rem}
+.links a span{display:block;color:var(--mute);font-size:.9rem}
+.links a.m{border-color:#c0392b}.links a.h{border-color:#1368ce}.links a.d{border-color:#5b6370}
+/* Kahoot（頁內） */
+#kahoot-sec{background:#f3effa;border-radius:18px;padding:6px 12px 14px;margin-top:30px}
+.kh-hero{background:linear-gradient(135deg,#46178f,#7b3fe4);color:#fff;border-radius:16px;padding:16px;margin:12px 0}
+.kh-hero h3{margin:0 0 6px;font-size:1.4rem}
+.kh-hero p{margin:0 0 4px}
+.kh-stats{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin:8px 0 12px}
+.kh-chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.92rem;font-weight:700}
+.kh-chip .n{color:#46178f}
+.kh-timer{height:10px;background:#e2dcef;border-radius:999px;overflow:hidden;margin:0 0 14px}
+.kh-timer i{display:block;height:100%;width:100%;background:#1a7f37;transition:width .1s linear,background .2s}
+.kh-timer.warn i{background:#e0a100}.kh-timer.hot i{background:#c0392b}
+.kh-q{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 14px;margin:0 0 14px;min-height:88px}
+.kh-q .tag{font-size:.78rem;color:var(--mute);margin:0 0 6px}
+.kh-q .qt{font-size:1.25rem;line-height:1.45;font-weight:700}
+.kh-play{display:inline-flex;align-items:center;gap:6px;margin-top:10px;border:none;background:#1f6feb;color:#fff;border-radius:999px;padding:8px 14px;font-size:1rem;font-weight:700;cursor:pointer;font-family:inherit}
+.kh-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kh-opt{position:relative;border:none;color:#fff;border-radius:14px;padding:18px 12px 18px 46px;min-height:84px;font-size:1.08rem;font-weight:700;line-height:1.35;text-align:left;cursor:pointer;font-family:"Noto Sans JP","Noto Sans TC",sans-serif;overflow-wrap:anywhere}
+.kh-opt .shape{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:1.35rem;line-height:1}
+.kh-opt.red{background:#e21b3c}.kh-opt.blue{background:#1368ce}.kh-opt.yellow{background:#c88800}.kh-opt.green{background:#26890c}
+.kh-opt:disabled{cursor:default}
+.kh-opt.pick-bad{box-shadow:inset 0 0 0 4px #fff,0 0 0 3px #7a1010;filter:brightness(.85)}
+.kh-opt.pick-ok{box-shadow:inset 0 0 0 4px #fff,0 0 0 3px #0b4a04}
+.kh-opt.dim{opacity:.45}
+.kh-fb{margin:14px 0 0;padding:12px 14px;border-radius:14px;background:#fff;border:2px solid var(--line)}
+.kh-fb.ok{border-color:var(--ok);background:#e6f6ea}.kh-fb.bad{border-color:var(--bad);background:#fdecea}
+.kh-fb .result{font-size:1.15rem;font-weight:800;margin:0 0 6px}
+.kh-fb .pts{font-weight:700;color:#8a5a00;margin:0 0 8px}
+.kh-ex{font-size:.97rem}.kh-ex p{margin:.3em 0}.kh-ex .en{color:#334155;font-size:.92rem}.kh-ex .ro{color:var(--ro)}
+.kh-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.kh-btn{border:none;background:var(--ink);color:#fff;border-radius:10px;padding:10px 16px;font-size:1rem;font-weight:700;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block}
+.kh-btn.alt{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.kh-btn.hot{background:#46178f}
+.kh-end{text-align:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 14px;margin:12px 0}
+.kh-end .score{font-size:3rem;font-weight:800;line-height:1.1;color:#46178f}
+.kh-end .rank{display:inline-block;margin:8px 0 12px;background:#fff6e5;border-radius:999px;padding:4px 14px;font-weight:800}
+.kh-podium{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin:16px auto;max-width:420px}
+.kh-podium .p{flex:1;border-radius:12px 12px 0 0;padding:10px 6px;color:#fff;font-weight:800}
+.kh-podium .p b{display:block;font-size:1.4rem}.kh-podium .p span{display:block;font-size:.78rem;opacity:.9}
+.kh-podium .p1{background:#c88800;min-height:110px;order:2}.kh-podium .p2{background:#5b6370;min-height:86px;order:1}.kh-podium .p3{background:#8a5a2b;min-height:70px;order:3}
+.kh-board{width:100%;border-collapse:collapse;margin:12px 0;text-align:left}
+.kh-board th,.kh-board td{border-bottom:1px solid var(--line);padding:8px 6px;font-size:.92rem}
+.kh-board tr.me{background:#fff6e5;font-weight:700}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;text-align:left}
+@media (max-width:420px){.hero h1{font-size:1.45rem}.kh-q .qt{font-size:1.08rem}.kh-opt{min-height:74px;padding:14px 10px 14px 40px;font-size:1rem}.kh-end .score{font-size:2.4rem}.one{font-size:1.15rem}}
+.gcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:14px 0}
+.gcard h3{margin:0 0 6px;font-size:1.12rem}
+.gcard .pt{font-family:"Noto Sans JP",sans-serif;background:#1f2328;color:#fff;border-radius:8px;padding:2px 10px;margin-right:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips span{background:#f6f4ee;border:1px solid #cfc8b6;border-radius:10px;padding:4px 10px;font-size:.9rem}
+.chips span b{font-family:"Noto Sans JP",sans-serif;display:block;font-size:1.05rem}
+</style>
+</head>
+<body>
+<main>
+<p class="lead" style="margin-top:14px"><a href="../index.html">← 首頁</a>　·　<a href="2026-12-02-video.html">🎬 12/2 爆笑影片</a>　·　<a href="#notebooklm">🎧 NotebookLM</a>　·　<a href="#kahoot">🎯 Kahoot</a></p>
+
+<div class="fm">---
+title: 概念解剖：〜た方がいいです／〜ない方がいいです——給建議
+tags: concept
+date: 2026-12-02
+method: ljg-learn（定錨 → 八刀 → 內觀 → 壓縮）＋ ljg-word／ljg-is／ljg-teach
+lesson: 第12課 体にいいこと・た形／ない形＋方がいい
+---</div>
+
+<div class="hero">
+<h1>🔪 概念解剖：〜方がいいです<br><span lang="ja">薬を飲んだ方がいいですよ</span></h1>
+<p>今天第 12 課「体にいいこと」：朋友身體不舒服時，用 <b>た形＋方がいいです</b> 說「最好做……」，用 <b>ない形＋方がいいです</b> 說「最好別做……」。先說理由、句尾加「よ」，建議就變得溫柔：<b>体にいいですから、できるだけ果物を食べた方がいいですよ。</b>順便複習 飲みます／食べます、飲み物、食事、シャワーを浴びます、睡眠時間、歯医者、薬・風邪等健康詞，以及 <b>薬を飲む</b>・<b>薬を塗る</b>。</p>
+</div>
+
+<div class="notice">
+<b>📢 提醒</b>
+<ul style="margin:6px 0 8px;padding-left:20px">
+<li>🗣️ <b>下週有口說考試（スピーキングテスト）</b>，也有<b>寫作考試</b>。</li>
+<li>📘 作業：課本練習（た形／ない形＋方がいい）要做完；答案在書後，自己對照檢查。</li>
+<li>✏️ 考試帶鉛筆；口說考試只能用日語。</li>
+</ul>
+<div class="rows">
+薬を飲んだ方がいいですよ。 | kusuri o nonda hou ga ii desu yo. | 最好吃藥哦。（た形＋方がいい） | say=くすりをのんだほうがいいですよ。
+タバコを吸わない方がいいですよ。 | tabako o suwanai hou ga ii desu yo. | 最好別抽菸哦。（ない形＋方がいい） | say=たばこをすわないほうがいいですよ。
+</div>
+</div>
+
+<div class="steps">
+<a href="#anchor">① 定錨</a><a href="#knives">② 八刀</a><a href="#inner">③ 內觀</a><a href="#compress">④ 壓縮</a><a href="#grammar">⑤ 句型</a><a href="#forms">⑥ 變形表</a><a href="#minna">⑦ 對照課本</a><a href="#dialogue">⑧ 會話</a><a href="#vocab">⑨ 單字</a><a href="#shadow">⑩ 跟讀</a><a href="#games">🎮 遊戲</a><a href="#kanji">⑪ 會讀會寫</a><a class="nl" href="#notebooklm">🎧 NotebookLM</a><a class="kh" href="#kahoot">🎯 Kahoot</a>
+</div>
+<div class="toc"></div>
+
+<section>
+<h2 class="part" id="anchor" data-short="① 定錨">一、定錨<small>最通行的定義・常見誤解・核心詞素</small></h2>
+<p><b>最通行的定義：</b>「〜方がいいです」＝<b>「我覺得這樣比較好」的建議</b>。和「〜てください」（直接請求）不同，它把判斷交給對方，語氣較軟，常加「よ」。</p>
+<p><b>常見誤解：</b></p>
+<ul>
+<li>✗ 以為「飲んだ」一定是過去。這裡的た形是<b>建議的內容</b>：薬を<b>飲んだ</b>方がいい＝最好<b>去吃</b>藥。</li>
+<li>✗ 「最好別做」寫成 た形＋ない：✗ 飲んだない。要用<b>ない形</b>：飲<b>まない</b>方がいい。</li>
+<li>✗ 1組動詞的ない形亂拼：✗ 吸いない／吸うない／出しない。正確：<b>吸わない・出さない</b>。</li>
+<li>✗ 吃藥說「薬を食べます」、淋浴說「シャワーを泳ぎます」。正確：<b>薬を飲みます</b>、<b>シャワーを浴びます</b>。</li>
+</ul>
+<p><b>核心詞素：</b></p>
+<ul>
+<li><b>方（ほう）</b>：「這一邊」。把兩個選項擺在一起，指向其中一邊。</li>
+<li><b>がいい</b>：「是好的」。合起來＝「這一邊比較好」。</li>
+</ul>
+<div class="rows">
+薬を飲んだ方がいいですよ。 | kusuri o nonda hou ga ii desu yo. | 最好吃藥哦。（た形＋方がいい） | say=くすりをのんだほうがいいですよ。
+タバコを吸わない方がいいですよ。 | tabako o suwanai hou ga ii desu yo. | 最好別抽菸哦。（ない形＋方がいい） | say=たばこをすわないほうがいいですよ。
+</div>
+</section>
+
+<section>
+<h2 class="part" id="knives" data-short="② 八刀">二、八刀<small>八個方向各切一刀，每刀只留筋骨</small></h2>
+
+<div class="knife"><h3><span class="no">1</span>歷史 <span class="en">History</span></h3>
+<p>這幾週的順序：て形（請求）→ ない形（ないでください）→ 普通形・んです（說明原因）→ <b>今天：用 た形／ない形 給建議</b>。前面學的變形，今天全部派上用場；所以「變形不熟」是今天最大的風險。</p>
+<div class="rows">
+どうしたんですか。 | doushita n desu ka. | 怎麼了？ | say=どうしたんですか。
+風邪を引いたんです。 | kaze o hiita n desu. | 我感冒了。 | say=かぜをひいたんです。
+最近体の調子が良くないんです。 | saikin karada no choushi ga yokunai n desu. | 最近身體狀況不太好。 | say=さいきんからだのちょうしがよくないんです。
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">2</span>辯證 <span class="en">Dialectics</span></h3>
+<p><b>正：</b>薬を飲んでください＝直接請求。<b>反：</b>對朋友說「飲んでください」像在命令。<b>合：</b>薬を<b>飲んだ方がいいですよ</b>＝「依我看，吃藥比較好哦」，把選擇權留給對方。</p>
+<div class="rows">
+薬を飲んだ方がいいですよ。 | kusuri o nonda hou ga ii desu yo. | 最好吃藥哦。（た形＋方がいい） | say=くすりをのんだほうがいいですよ。
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">3</span>現象 <span class="en">Phenomenology</span></h3>
+<p>回到教室：先學 飲みます・食べます 的漢字（筆順一律從上到下）；擴充 飲み物・お酒・丼・食べ放題・好き嫌い；食事は「で」；進入第12課看圖學 シャワーを浴びます・睡眠時間・歯医者・クリームを塗ります・出かけます；複習た形；學ない形＋方がいい；最後兩人一組用健康チェック表互相問答、給建議。</p>
+<div class="rows">
+水を飲みます。 | mizu o nomimasu. | 喝水。 | say=みずをのみます。
+飲み物は何がいいですか。 | nomimono wa nani ga ii desu ka. | 飲料要什麼好呢？ | say=のみものはなにがいいですか。
+好きな食べ物は何ですか。 | suki na tabemono wa nan desu ka. | 喜歡的食物是什麼？ | say=すきなたべものはなんですか。
+嫌いな食べ物はありません。 | kirai na tabemono wa arimasen. | 沒有討厭的食物。 | say=きらいなたべものはありません。
+レストランで食事します。 | resutoran de shokuji shimasu. | 在餐廳吃飯。（地點用「で」） | say=レストランでしょくじします。
+シャワーを浴びます。 | shawaa o abimasu. | 淋浴。 | say=シャワーを浴びます。
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">4</span>語言 <span class="en">Linguistics</span></h3>
+<p>句型只有一個骨架，前面換形狀就換意思：</p>
+<div class="morph">
+<div><b class="k">飲んだ 方がいい</b><div class="ro">nonda hou ga ii</div>た形：最好做</div>
+<div><b class="k">飲まない 方がいい</b><div class="ro">nomanai hou ga ii</div>ない形：最好別做</div>
+<div><b class="k">できるだけ ＋ V</b><div class="ro">dekiru dake</div>副詞：盡量</div>
+<div><b class="k">〜ですから、〜</b><div class="ro">~desu kara</div>先理由、後建議</div>
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">5</span>形式 <span class="en">Formalization</span></h3>
+<div class="formula">肯定建議：Vた ＋ 方がいいです（＋よ）　→　薬を飲んだ方がいいですよ
+否定建議：Vない ＋ 方がいいです（＋よ）　→　お酒を飲まない方がいいですよ
+加理由：〜ですから、〜方がいいですよ　　→　体にいいですから、果物を食べた方がいいですよ</div>
+</div>
+
+<div class="knife"><h3><span class="no">6</span>存在 <span class="en">Existential</span></h3>
+<p>身體不舒服的人，最不需要的是被命令。好的建議要同時做到兩件事：<b>讓對方知道你在關心</b>，又<b>不替對方做決定</b>。「方がいいですよ」做的就是這件事：我給意見，你自己決定。</p>
+<div class="rows">
+早く帰った方がいいですよ。 | hayaku kaetta hou ga ii desu yo. | 最好早點回去哦。 | say=はやくかえったほうがいいですよ。
+ゆっくり休んだ方がいいです。 | yukkuri yasunda hou ga ii desu. | 最好好好休息。 | say=ゆっくりやすんだほうがいいです。
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">7</span>美感 <span class="en">Aesthetics</span></h3>
+<p>日語建議的節奏：<b>理由 → 建議 → よ</b>。「体にいいですから」先擺依據，「果物を食べた方がいい」再給方向，「よ」輕輕收尾，像把東西遞過去而不是塞過去。理由放後面（✗ 食べた方がいいですよ、体にいいですから）就像事後找藉口。</p>
+<div class="rows">
+体にいいですから、できるだけ果物を食べた方がいいですよ。 | karada ni ii desu kara, dekiru dake kudamono o tabeta hou ga ii desu yo. | 因為對身體好，最好盡量吃水果哦。（先理由、後建議） | say=からだにいいですから、できるだけくだものをたべたほうがいいですよ。
+</div>
+</div>
+
+<div class="knife"><h3><span class="no">8</span>元反思 <span class="en">Meta</span></h3>
+<p>造句前先問三件事：① 我要說「最好做」還是「最好別做」？（た形／ない形）② 這個動詞是幾組？（1組要換詞尾；2組去る加た／ない；不規則背起來）③ 要不要先說理由、加「よ」讓語氣變軟？</p>
+<div class="mis">✗ 薬を食べた方がいい／シャワーを泳ぎます／タバコを吸いない方がいい／出しない方がいい／飲んだない方がいい</div>
+<div class="good">✓ 薬を飲んだ方がいい／シャワーを浴びます／タバコを吸わない方がいい／出さない方がいい／飲まない方がいい</div>
+</div>
+</section>
+
+<section>
+<h2 class="part" id="inner" data-short="③ 內觀">三、內觀<small>變成這個概念本身</small></h2>
+<div class="inner">
+<p>想像你就是「方がいい」這個小天平。桌上有兩件事：<b>做</b>和<b>不做</b>。你不是裁判，不能宣布結果；你只是輕輕往其中一邊壓一下，說：「這邊，比較好哦。」</p>
+<p>要壓向「做」，你就穿上た形的外套：飲んだ、帰った、休んだ。要壓向「不做」，你換上ない形的外套：飲まない、吸わない、出かけない。外套穿錯，天平就歪了：吸いない、出しない。</p>
+<p>壓下去之前，你先低聲說一句理由：「体にいいですから」。最後加一個「よ」，把決定權還給對方。朋友聽了笑一笑，說：「そうですね、わかりました。」</p>
+</div>
+</section>
+
+<section>
+<h2 class="part" id="compress" data-short="④ 壓縮">四、壓縮<small>公式・一句話・結構圖</small></h2>
+<div class="formula">最好做　　Vた ＋ 方がいいです
+最好別做　Vない ＋ 方がいいです
+更自然　　〜ですから、〜方がいいですよ（先理由・後建議・加よ）</div>
+<div class="one">給建議：想要對方「做」就用た形，想要對方「別做」就用ない形，後面都接「方がいいです」。</div>
+<pre class="ascii">朋友說：どうしたんですか？／風邪を引いたんです。
+   │
+   ▼  你要建議……
+ 做某事 ──→ V た形  ──┐
+                       ├──＋ 方がいいですよ
+ 別做某事 ─→ V ない形 ─┘
+   │
+   ▼  更溫柔：先說理由
+ 体にいいですから、できるだけ果物を食べた方がいいですよ。</pre>
+</section>
+
+<section>
+<h2 class="part" id="grammar" data-short="⑤ 句型">五、今天的句型<small>ljg-is：是什麼・怎麼運作・要改什麼想法</small></h2>
+
+<div class="gcard"><h3><span class="pt">〜た形＋方がいいです</span>最好做……</h3>
+<p><b>它是什麼：</b>用「做過」的形狀，表示「（你）最好去做」。不是真的過去。</p>
+<p><b>怎麼運作：</b>動詞變た形（1組：飲む→飲んだ、帰る→帰った、出す→出した；2組：食べる→食べた、寝る→寝た；不規則：する→した、来る→来た、行く→行った），後面接「方がいいです」，句尾可加「よ」。</p>
+<p><b>EN:</b> “You had better …” / “It’s better to …” — <i>kusuri o nonda hou ga ii desu yo</i> = “You’d better take medicine.”</p>
+<p><b>TH:</b> ～ほうがいい ＝ ควร… （เช่น くすりをのんだほうがいい ＝ ควรกินยา）</p>
+<p><b>要改的想法：</b>「飲んだ」在這裡不是「已經喝了」，是建議的內容。</p>
+<div class="tblwrap"><table class="compare">
+<tr><th>塊</th><th>作用</th></tr>
+<tr><td lang="ja">薬を</td><td>賓語（對象）</td></tr>
+<tr><td lang="ja">飲んだ</td><td>動詞た形：建議的內容</td></tr>
+<tr><td lang="ja">方が いいです</td><td>建議句型本體</td></tr>
+<tr><td lang="ja">よ</td><td>緩和語氣的終助詞</td></tr>
+</table></div>
+<div class="rows">
+薬を飲んだ方がいいですよ。 | kusuri o nonda hou ga ii desu yo. | 最好吃藥哦。（た形＋方がいい） | say=くすりをのんだほうがいいですよ。
+早く帰った方がいいですよ。 | hayaku kaetta hou ga ii desu yo. | 最好早點回去哦。 | say=はやくかえったほうがいいですよ。
+ゆっくり休んだ方がいいです。 | yukkuri yasunda hou ga ii desu. | 最好好好休息。 | say=ゆっくりやすんだほうがいいです。
+薬を塗った方がいいですよ。 | kusuri o nutta hou ga ii desu yo. | 最好塗點藥哦。 | say=くすりをぬったほうがいいですよ。
+病院へ行った方がいいですよ。 | byouin e itta hou ga ii desu yo. | 最好去醫院哦。 | say=びょういんへいったほうがいいですよ。
+歯が痛いんです。歯医者に行った方がいいですよ。 | ha ga itai n desu. haisha ni itta hou ga ii desu yo. | 牙痛。最好去看牙醫哦。 | say=はがいたいんです。はいしゃにいったほうがいいですよ。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">〜ない形＋方がいいです</span>最好別做……</h3>
+<p><b>它是什麼：</b>「最好別」。肯定建議用た形，否定建議用ない形，不是「た形＋ない」。</p>
+<p><b>怎麼運作：</b>1組：詞尾う段→あ段再加ない（飲む→飲まない、出す→出さない、吸う→吸わない；詞尾是「う」時變「わ」）；2組：去る加ない（食べる→食べない、出かける→出かけない）；不規則：する→しない、来る→来ない。</p>
+<p><b>EN:</b> “You had better not …” — <i>tabako o suwanai hou ga ii desu yo</i> = “You’d better not smoke.”</p>
+<p><b>TH:</b> ～ないほうがいい ＝ ไม่ควร…</p>
+<p><b>要改的想法：</b>吸う→吸わない，不是 吸いない／吸うない；出す→出さない，不是 出しない。</p>
+<div class="rows">
+タバコを吸わない方がいいですよ。 | tabako o suwanai hou ga ii desu yo. | 最好別抽菸哦。（ない形＋方がいい） | say=たばこをすわないほうがいいですよ。
+あまりお酒を飲まない方がいいですよ。 | amari osake o nomanai hou ga ii desu yo. | 最好別喝太多酒哦。 | say=あまりおさけをのまないほうがいいですよ。
+今日は出かけない方がいいです。 | kyou wa dekakenai hou ga ii desu. | 今天最好別出門。 | say=きょうはでかけないほうがいいです。
+出さない方がいいです。 | dasanai hou ga ii desu. | 最好別拿出來／別交。（出す→出さない） | say=ださないほうがいいです。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">〜ですから、〜方がいいですよ</span>先說理由，再給建議</h3>
+<p><b>它是什麼：</b>用「〜ですから」把理由放前面，建議放後面。</p>
+<p><b>EN:</b> “Since it’s good for your health, you’d better eat fruit.”　<b>TH:</b> เพราะดีต่อสุขภาพ จึงควรกินผลไม้</p>
+<p><b>要改的想法：</b>不要把理由接在句尾像補丁；也不要說「体にいいからです、〜」，「から」要接在完整句子後面。</p>
+<div class="rows">
+体にいいですから、できるだけ果物を食べた方がいいですよ。 | karada ni ii desu kara, dekiru dake kudamono o tabeta hou ga ii desu yo. | 因為對身體好，最好盡量吃水果哦。（先理由、後建議） | say=からだにいいですから、できるだけくだものをたべたほうがいいですよ。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">できるだけ</span>盡量（不是一定）</h3>
+<p><b>它是什麼：</b>副詞，放在動詞前。「能做到多少就做多少」，和「必ず（一定）」不同。</p>
+<p><b>EN:</b> “as much as possible”　<b>TH:</b> เท่าที่ทำได้</p>
+<div class="rows">
+できるだけ勉強してください。 | dekiru dake benkyou shite kudasai. | 請盡量學習。 | say=できるだけべんきょうしてください。
+体にいいですから、できるだけ果物を食べた方がいいですよ。 | karada ni ii desu kara, dekiru dake kudamono o tabeta hou ga ii desu yo. | 因為對身體好，最好盡量吃水果哦。（先理由、後建議） | say=からだにいいですから、できるだけくだものをたべたほうがいいですよ。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">薬を飲む・薬を塗る・シャワーを浴びる</span>動詞要配對</h3>
+<p>吃藥不用「食べる」，液體或不用嚼的東西都用「飲む」；淋浴是「浴びる」（被水澆），不是「泳ぐ」；抹在皮膚上的藥或乳霜用「塗る」。EN: take medicine / take a shower / apply cream.</p>
+<div class="rows">
+水を飲みます。 | mizu o nomimasu. | 喝水。 | say=みずをのみます。
+コーヒーを飲みます。 | ko-hi- o nomimasu. | 喝咖啡。 | say=コーヒーをのみます。
+シャワーを浴びます。 | shawaa o abimasu. | 淋浴。 | say=シャワーを浴びます。
+薬を塗った方がいいですよ。 | kusuri o nutta hou ga ii desu yo. | 最好塗點藥哦。 | say=くすりをぬったほうがいいですよ。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">〜んです（複習）</span>說明情況</h3>
+<p>想先交代「為什麼要給建議」，用昨天學的〜んです：どうしたんですか→風邪を引いたんです／体の調子が良くないんです→那麼……（建議）。</p>
+<div class="rows">
+どうしたんですか。 | doushita n desu ka. | 怎麼了？ | say=どうしたんですか。
+風邪を引いたんです。 | kaze o hiita n desu. | 我感冒了。 | say=かぜをひいたんです。
+最近体の調子が良くないんです。 | saikin karada no choushi ga yokunai n desu. | 最近身體狀況不太好。 | say=さいきんからだのちょうしがよくないんです。
+病院へ行った方がいいですよ。 | byouin e itta hou ga ii desu yo. | 最好去醫院哦。 | say=びょういんへいったほうがいいですよ。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">小語法・名詞</span>で（地點）・の（國名）・お水／お湯</h3>
+<ul>
+<li><b>地點用「で」：</b>レストランで食事します（食事 是名詞；動作發生的地方用で）。</li>
+<li><b>國名修飾名詞用「の」：</b>イタリアのワイン，不是 ✗イタリア酒ワイン。</li>
+<li><b>お水＝冷水，お湯＝熱水</b>，別混。</li>
+</ul>
+<div class="rows">
+レストランで食事します。 | resutoran de shokuji shimasu. | 在餐廳吃飯。（地點用「で」） | say=レストランでしょくじします。
+イタリアのワインです。 | itaria no wain desu. | 是義大利的葡萄酒。（國名＋の＋名詞） | say=イタリアのワインです。
+お水は冷たい水、お湯は熱い水です。 | omizu wa tsumetai mizu, oyu wa atsui mizu desu. | 「お水」是冷水，「お湯」是熱水。 | say=おみずはつめたいみず、おゆはあついみずです。
+</div>
+</div>
+
+<div class="gcard"><h3><span class="pt">文化：先說理由，再給建議</span>不替別人做決定</h3>
+<p>老師示範時，給身體不好的朋友建議常說「体にいいですから、〜た方がいいですよ」。<b>表層：</b>先擺理由，再提做法。<b>語氣：</b>句尾加「よ」，把判斷交給對方。<b>關係：</b>同學、朋友之間用「我覺得這樣比較好」，不用「〜てください」的命令感。</p>
+<p class="gl">判斷（中）：課堂上確實有加理由和「よ」；「日語習慣不給對方壓力」是推論，還需要更多場景觀察。</p>
+</div>
+</section>
+
+<section>
+<h2 class="part" id="forms" data-short="⑥ 變形表">六、た形・ない形 速查表<small>先辨動詞幾組，再變形</small></h2>
+<div class="tblwrap"><table class="compare">
+<tr><th>組</th><th>辭書形</th><th>た形（最好做）</th><th>ない形（最好別做）</th><th>規則</th></tr>
+<tr><td>1組</td><td lang="ja">飲む</td><td lang="ja">飲んだ</td><td lang="ja">飲まない</td><td>み・び・に → んだ；う段→あ段</td></tr>
+<tr><td>1組</td><td lang="ja">帰る</td><td lang="ja">帰った</td><td lang="ja">帰らない</td><td>い・ち・り → った</td></tr>
+<tr><td>1組</td><td lang="ja">吸う</td><td lang="ja">吸った</td><td lang="ja">吸わない</td><td>詞尾「う」→ わ</td></tr>
+<tr><td>1組</td><td lang="ja">出す</td><td lang="ja">出した</td><td lang="ja">出さない</td><td>し → した；す→さ</td></tr>
+<tr><td>1組</td><td lang="ja">行く</td><td lang="ja">行った</td><td lang="ja">行かない</td><td>行く 是特例（行った）</td></tr>
+<tr><td>2組</td><td lang="ja">食べる</td><td lang="ja">食べた</td><td lang="ja">食べない</td><td>去る＋た／ない</td></tr>
+<tr><td>2組</td><td lang="ja">出かける</td><td lang="ja">出かけた</td><td lang="ja">出かけない</td><td>去る＋た／ない</td></tr>
+<tr><td>3組</td><td lang="ja">する</td><td lang="ja">した</td><td lang="ja">しない</td><td>不規則</td></tr>
+<tr><td>3組</td><td lang="ja">来る</td><td lang="ja">来た</td><td lang="ja">来ない</td><td>不規則（き／こ）</td></tr>
+</table></div>
+<div class="rows">
+飲む・飲んだ・飲まない | nomu / nonda / nomanai | 喝／喝了／不喝 | say=のむ、のんだ、のまない
+帰る・帰った・帰らない | kaeru / kaetta / kaeranai | 回去／回去了／不回去 | say=かえる、かえった、かえらない
+吸う・吸った・吸わない | suu / sutta / suwanai | 吸／吸了／不吸 | say=すう、すった、すわない
+出す・出した・出さない | dasu / dashita / dasanai | 拿出／拿出了／不拿出 | say=だす、だした、ださない
+</div>
+<div class="tip"><b>記法：</b>た形和て形同一套規則（て→た、で→だ）。ない形看「う段→あ段」，「い」前面特例是「わ」。每個動詞一口氣念五格：<b>飲みます・飲んで・飲む・飲まない・飲んだ</b>。</div>
+</section>
+
+<section>
+<h2 class="part" id="minna" data-short="⑦ 對照課本">七、對照《大家的日語》初級I<small>用自己的話整理（不放課本頁面）</small></h2>
+<p>《大家的日語 初級I》講的是今天句型所需要的<b>兩個零件</b>；「方がいい」建議句型本身，這本書沒有，要到後面的初級II 才系統地教。</p>
+<div class="gcard"><h3><span class="pt">零件① ない形</span>課本的中文解釋，我的重述</h3>
+<p>課本說：ない形是接在「ない」前面的動詞變化形。從ます形換過去，要看動詞種類：</p>
+<ul>
+<li><b>1類</b>（ます前面是い段）：把い段換成あ段，例：書きます→書かない、飲みます→飲まない。但ます前面是母音「い」（買います、会います）時，不變成「あ」，而變成<b>「わ」</b>：買わない。</li>
+<li><b>2類</b>：和ます形一樣，直接去掉ます＋ない：食べます→食べない。</li>
+<li><b>3類</b>：勉強します→勉強しない；します→しない；来ます→来ない（こ）。</li>
+</ul>
+<p>課本接著用它造「〜ないでください」（請不要……）。今天我們用同一個形，後面改接「方がいい」。</p>
+</div>
+<div class="gcard"><h3><span class="pt">零件② た形</span>課本的中文解釋，我的重述</h3>
+<p>課本說：た形就是把て形的「て」換成「た」、「で」換成「だ」。例：書いて→書いた、飲んで→飲んだ、食べて→食べた、来て→来た、して→した。</p>
+<p>課本的用法例是「Vたことがあります」（曾經……）和「Vたり、Vたりします」（又……又……）。今天出現第三種：<b>Vた＋方がいいです</b>。同一個形，所以「た」不一定表示過去。</p>
+</div>
+<div class="gcard"><h3><span class="pt">容易混淆</span>「方」在初級I 出現過</h3>
+<p>初級I 的「ほうが」是<b>比較</b>：A より B の方が〜です（B 比 A 更……）。今天的「方がいい」是<b>建議</b>。看前面：前面是動詞た形／ない形＝建議；前面是名詞＋の＝比較。</p>
+<div class="rows">
+東京より大阪の方が暑いです。 | toukyou yori oosaka no hou ga atsui desu. | 大阪比東京熱。（比較；虛構例句） | say=とうきょうよりおおさかのほうがあついです。
+薬を飲んだ方がいいですよ。 | kusuri o nonda hou ga ii desu yo. | 最好吃藥哦。（建議） | say=くすりをのんだほうがいいですよ。
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="part" id="dialogue" data-short="⑧ 會話">八、會話<small>分角色播放（A・B）</small></h2>
+<h3>① 課堂會話：感冒了</h3>
+<div class="rows dlg">
+どうしたんですか。 | doushita n desu ka. | 怎麼了？ | sp=A;say=どうしたんですか。
+風邪を引いたんです。 | kaze o hiita n desu. | 感冒了。 | sp=B;say=かぜをひいたんです。
+じゃあ、早く帰って薬を飲んだ方がいいですよ。 | jaa, hayaku kaette kusuri o nonda hou ga ii desu yo. | 那最好早點回去吃藥哦。 | sp=A;say=じゃあ、はやくかえってくすりをのんだほうがいいですよ。
+でも、今晩友達と飲みに行きます。 | demo, konban tomodachi to nomi ni ikimasu. | 可是，今晚要和朋友去喝酒。 | sp=B;say=でも、こんばんともだちとのみにいきます。
+あまりお酒を飲まない方がいいですよ。 | amari osake o nomanai hou ga ii desu yo. | 最好別喝太多酒哦。 | sp=A;say=あまりおさけをのまないほうがいいですよ。
+</div>
+<h3>② 練習：曖昧的探病（有點成人、有點撒嬌）</h3>
+<p>角色：A＝照顧人的前輩，B＝發燒的後輩。重點句：<b>早く帰って薬を飲んだ方がいいですよ</b>、<b>お酒を飲まない方がいいですよ</b>。</p>
+<div class="rows dlg">
+顔が赤いですね。熱があるんですか。 | kao ga akai desu ne. netsu ga aru n desu ka. | 你臉好紅喔。是不是發燒了？ | sp=A;say=かおがあかいですね。ねつがあるんですか。
+ええ……でも、あなたの顔を見たら、もっと熱が上がりそうです。 | ee... demo, anata no kao o mitara, motto netsu ga agarisou desu. | 嗯……不過看到你的臉，感覺燒得更高了。 | sp=B;say=ええ……でも、あなたのかおをみたら、もっとねつがあがりそうです。
+冗談はいいですから、早く帰って薬を飲んだ方がいいですよ。 | joudan wa ii desu kara, hayaku kaette kusuri o nonda hou ga ii desu yo. | 別開玩笑了，最好早點回去吃藥哦。 | sp=A;say=じょうだんはいいですから、はやくかえってくすりをのんだほうがいいですよ。
+じゃあ、帰る前に、おかゆを作ってくれませんか。 | jaa, kaeru mae ni, okayu o tsukutte kuremasen ka. | 那……回去之前，可以幫我煮粥嗎？ | sp=B;say=じゃあ、かえるまえに、おかゆをつくってくれませんか。
+……仕方がありませんね。今夜はお酒を飲まない方がいいですよ。 | ...shikata ga arimasen ne. kon'ya wa osake o nomanai hou ga ii desu yo. | ……真拿你沒辦法。今晚最好別喝酒哦。 | sp=A;say=……しかたがありませんね。こんやはおさけをのまないほうがいいですよ。
+</div>
+<h3>③ 練習：睡眠時間不夠</h3>
+<p>重點句：<b>体にいいですから、ゆっくり休んだ方がいいですよ</b>。B 想把話題帶歪，A 用「方がいい」把它拉回來。</p>
+<div class="rows dlg">
+最近、体の調子が良くないんです。 | saikin, karada no choushi ga yokunai n desu. | 最近身體狀況不太好。 | sp=B;say=さいきん、からだのちょうしがよくないんです。
+睡眠時間は何時間ですか。 | suimin jikan wa nan jikan desu ka. | 睡眠時間有幾小時？ | sp=A;say=すいみんじかんはなんじかんですか。
+三時間です。夜、あなたのことを考えてしまうんです。 | san jikan desu. yoru, anata no koto o kangaete shimau n desu. | 三小時。晚上總是不小心想到你。 | sp=B;say=さんじかんです。よる、あなたのことをかんがえてしまうんです。
+嬉しいですが、体にいいですから、ゆっくり休んだ方がいいですよ。 | ureshii desu ga, karada ni ii desu kara, yukkuri yasunda hou ga ii desu yo. | 我很開心，不過對身體好，你還是好好休息比較好哦。 | sp=A;say=うれしいですが、からだにいいですから、ゆっくりやすんだほうがいいですよ。
+じゃあ、明日の夜、一緒にゆっくり休みませんか。 | jaa, ashita no yoru, issho ni yukkuri yasumimasen ka. | 那，明天晚上要不要一起好好休息？ | sp=B;say=じゃあ、あしたのよる、いっしょにゆっくりやすみませんか。
+……それは、休む方がいいのかどうか、微妙ですね。 | ...sore wa, yasumu hou ga ii no ka dou ka, bimyou desu ne. | ……那樣到底算不算休息，有點微妙呢。 | sp=A;say=……それは、やすむほうがいいのかどうか、びみょうですね。
+</div>
+<div class="tip"><b>小遊戲：</b>兩個人輪流抽一個「壞習慣」（夜更かし・お酒・タバコ・運動しない），另一人用 〜た方がいい／〜ない方がいい 勸對方，加分條件：先說理由、句尾加よ。</div>
+</section>
+
+<section>
+<h2 class="part" id="vocab" data-short="⑨ 單字">九、今天的單字<small>假名格子一格一拍・點一下聽</small></h2>
+<div class="vocab">
+のみます | 飲みます | nomimasu | 喝 | 液體不用嚼：水、咖啡、酒、藥都用「飲みます」
+のみもの | 飲み物 | nomimono | 飲料 | 與「食べ物」成對
+たべほうだい | 食べ放題 | tabeho-dai | 自助餐、吃到飽 | 飲み放題＝喝到飽；放題＝放開不管
+どんぶり | 丼 | donburi | 蓋飯；大碗 | 牛丼・天丼・海鮮丼
+しょくじ | 食事 | shokuji | 吃飯；用餐 | 食事します；地點用「で」
+おちゃ | お茶 | ocha | 茶 | 紅茶・ウーロン茶・抹茶都算茶一家
+おさけ | お酒 | osake | 酒 | 日本酒＝清酒；問「飲みますか」多半在問酒
+あびます | 浴びます | abimasu | 淋（浴）；曬（太陽） | シャワーを浴びます，不是泳ぎます
+すいみんじかん | 睡眠時間 | suimin jikan | 睡眠時間 | す・い・み・ん・じ・か・ん 7 拍
+はいしゃ | 歯医者 | haisha | 牙醫 | はいしゃ 3 拍；歯が痛い→歯医者
+ぬります | 塗ります | nurimasu | 塗、抹 | クリームを塗ります；薬を塗ります
+でかけます | 出かけます | dekakemasu | 出門 | 出かけない方がいい＝最好別出門
+やわらかい | 柔らかい | yawarakai | 軟的 | 柔らかいものを食べます
+できるだけ | できるだけ | dekiru dake | 盡量 | 不是「一定」，比「必ず」軟
+かぜ | 風邪 | kaze | 感冒 | 風邪を引きます（用「引く」）
+ほうがいい | 方がいい | hou ga ii | 最好…… | た形／ない形＋方がいいです
+からだ | 体 | karada | 身體 | 体にいいです＝對身體好
+ちょうし | 調子 | choushi | 狀況 | 体の調子が良くないんです
+くすり | 薬 | kusuri | 藥 | 薬を飲みます／薬を塗ります
+びょういん | 病院 | byouin | 醫院 | びょ・う・い・ん 4 拍
+</div>
+</section>
+
+<section>
+<h2 class="part" id="shadow" data-short="⑩ 跟讀">十、今天最該會說的句子＋跟讀<small>▶ 播放・⧉ 複製・跟讀模式</small></h2>
+<p>先關掉拼音，把下面的句子念一遍；念不出來再打開。按「🎧 開始跟讀」：中文提示 → 日語 → 停 3 秒換你念 → 日語再一次。🔊 本頁句子是真人感語音（ElevenLabs）。</p>
+<p><button class="kh-btn hot" type="button" id="openShadow">🎧 開始跟讀</button></p>
+<div class="rows">
+薬を飲んだ方がいいですよ。 | kusuri o nonda hou ga ii desu yo. | 最好吃藥哦。（た形＋方がいい） | say=くすりをのんだほうがいいですよ。
+早く帰った方がいいですよ。 | hayaku kaetta hou ga ii desu yo. | 最好早點回去哦。 | say=はやくかえったほうがいいですよ。
+ゆっくり休んだ方がいいです。 | yukkuri yasunda hou ga ii desu. | 最好好好休息。 | say=ゆっくりやすんだほうがいいです。
+タバコを吸わない方がいいですよ。 | tabako o suwanai hou ga ii desu yo. | 最好別抽菸哦。（ない形＋方がいい） | say=たばこをすわないほうがいいですよ。
+あまりお酒を飲まない方がいいですよ。 | amari osake o nomanai hou ga ii desu yo. | 最好別喝太多酒哦。 | say=あまりおさけをのまないほうがいいですよ。
+今日は出かけない方がいいです。 | kyou wa dekakenai hou ga ii desu. | 今天最好別出門。 | say=きょうはでかけないほうがいいです。
+体にいいですから、できるだけ果物を食べた方がいいですよ。 | karada ni ii desu kara, dekiru dake kudamono o tabeta hou ga ii desu yo. | 因為對身體好，最好盡量吃水果哦。（先理由、後建議） | say=からだにいいですから、できるだけくだものをたべたほうがいいですよ。
+最近体の調子が良くないんです。 | saikin karada no choushi ga yokunai n desu. | 最近身體狀況不太好。 | say=さいきんからだのちょうしがよくないんです。
+病院へ行った方がいいですよ。 | byouin e itta hou ga ii desu yo. | 最好去醫院哦。 | say=びょういんへいったほうがいいですよ。
+歯が痛いんです。歯医者に行った方がいいですよ。 | ha ga itai n desu. haisha ni itta hou ga ii desu yo. | 牙痛。最好去看牙醫哦。 | say=はがいたいんです。はいしゃにいったほうがいいですよ。
+薬を塗った方がいいですよ。 | kusuri o nutta hou ga ii desu yo. | 最好塗點藥哦。 | say=くすりをぬったほうがいいですよ。
+シャワーを浴びます。 | shawaa o abimasu. | 淋浴。 | say=シャワーを浴びます。
+睡眠時間は何時間ですか。 | suimin jikan wa nan jikan desu ka. | 睡眠時間有幾小時？ | say=すいみんじかんはなんじかんですか。
+飲み物は何がいいですか。 | nomimono wa nani ga ii desu ka. | 飲料要什麼好呢？ | say=のみものはなにがいいですか。
+好きな食べ物は何ですか。 | suki na tabemono wa nan desu ka. | 喜歡的食物是什麼？ | say=すきなたべものはなんですか。
+レストランで食事します。 | resutoran de shokuji shimasu. | 在餐廳吃飯。（地點用「で」） | say=レストランでしょくじします。
+</div>
+</section>
+
+<section>
+<h2 class="part" id="games" data-short="🎮 遊戲">🎮 小遊戲<small>排句子・變形選擇・翻牌・建議判斷・數拍・情境題</small></h2>
+<div id="g1"></div>
+<div id="g2"></div>
+<div id="g3"></div>
+<div id="g4"></div>
+<div id="g5"></div>
+<div id="g6"></div>
+</section>
+
+<section>
+<h2 class="part" id="kanji" data-short="⑪ 會讀會寫">十一、今天的單字要會讀會寫<small>看漢字念讀音・看讀音寫漢字</small></h2>
+<p>方法：① 先點一下聽讀音 ② 遮住右邊，看漢字說讀音 ③ 再遮住左邊，看讀音在紙上寫漢字（每個寫 3 次；筆順一定從上到下）。</p>
+<div class="vocab">
+のむ | 飲む | nomu | 喝 | 食へん＋欠
+たべる | 食べる | taberu | 吃 | 食 上到下寫
+のみもの | 飲み物 | nomimono | 飲料 | 飲＋物
+しょくじ | 食事 | shokuji | 用餐 | 食＋事
+おちゃ | お茶 | ocha | 茶 | 草字頭
+おさけ | お酒 | osake | 酒 | 酉旁
+あびる | 浴びる | abiru | 淋、曬 | 氵＋谷
+すいみん | 睡眠 | suimin | 睡眠 | 目字旁
+じかん | 時間 | jikan | 時間 | 時＋間
+はいしゃ | 歯医者 | haisha | 牙醫 | 歯＋医＋者
+くすり | 薬 | kusuri | 藥 | 草字頭
+びょういん | 病院 | byouin | 醫院 | 病＋院
+かぜ | 風邪 | kaze | 感冒 | 風＋邪
+からだ | 体 | karada | 身體 | 亻＋本
+ちょうし | 調子 | choushi | 狀況 | 調＋子
+</div>
+</section>
+
+<section id="notebooklm">
+<h2 class="part" id="nlm" data-short="🎧 NotebookLM">🎧 NotebookLM 語音導讀＋簡報<small>由 NotebookLM 生成（中文）</small></h2>
+<p>下面的語音導讀和簡報，是把今天的複習重點放進 NotebookLM 生成的（不是這頁的真人感句子語音）。先自己做完上面的遊戲，再聽一遍當複習。</p>
+<div class="gcard"><h3>🎧 語音導讀（約 18 分鐘）</h3>
+<p><audio controls preload="none" style="width:100%" src="notebooklm/2026-12-02/audio.mp3"></audio></p>
+<p><small>NotebookLM 生成的音訊概覽・mp3（單聲道 64kbps）。</small></p></div>
+<div class="gcard"><h3>📑 簡報（12 頁）</h3>
+<p><a class="kh-btn" href="notebooklm/2026-12-02/slides.pdf" target="_blank" rel="noopener">開啟 PDF</a>　<a href="notebooklm/2026-12-02/slides.pptx" download>下載 PPTX</a></p>
+<p><small>NotebookLM 生成的投影片。</small></p></div>
+</section>
+
+<section id="kahoot-sec">
+<h2 class="part" id="kahoot" data-short="🎯 Kahoot">🎯 Kahoot 20 題<small>四色選項・20 秒・速度計分・連對加分</small></h2>
+<div id="khApp"></div>
+</section>
+
+<section>
+<h2 class="part" id="more" data-short="更多">更多玩法</h2>
+<div class="links">
+<a class="m" href="2026-12-02-video.html"><b>🎬 爆笑影片版（約 93 秒）</b><span>ハルト × ミキ先生：薬を飲んだ方がいい、シャワーを浴びます、お酒を飲まない方がいい、今日は出かけない方がいい、できるだけ、睡眠時間、病院、ゆっくり休んだ方がいい</span></a>
+<a class="d" href="2026-12-01.html"><b>🔪 上一篇概念解剖</b><span>12/1 〜んです・普通形・看病會話</span></a>
+</div>
+</section>
+
+<section>
+<h2 class="part" id="today" data-short="今天的重點">今天的重點・提醒・15 分鐘</h2>
+<div class="wrap3">
+<div class="box"><h3>📌 今天的重點</h3>
+<ul>
+<li><b>Vた＋方がいいです</b>＝最好做（薬を飲んだ方がいいですよ）</li>
+<li><b>Vない＋方がいいです</b>＝最好別做（お酒を飲まない方がいいですよ）</li>
+<li>1組ない形：吸う→<b>吸わ</b>ない、出す→<b>出さ</b>ない</li>
+<li>先說理由：<b>体にいいですから</b>、〜方がいいですよ；できるだけ＝盡量</li>
+<li>薬を<b>飲みます</b>・シャワーを<b>浴びます</b>・クリームを<b>塗ります</b></li>
+<li>レストラン<b>で</b>食事します・イタリア<b>の</b>ワイン</li>
+</ul></div>
+<div class="box"><h3>⏰ 提醒</h3>
+<ul>
+<li>下週有<b>口說考試</b>和<b>寫作考試</b>。</li>
+<li>課本練習（た形／ない形＋方がいい）要做完，自己對答案。</li>
+<li>今天的變形：每個動詞念五格（ます形・て形・辭書形・ない形・た形）。</li>
+</ul></div>
+<div class="box method"><h3>⏱ 15 分鐘複習法</h3>
+<ol>
+<li>0–5 分：<b>先關掉拼音</b>，念「⑩ 跟讀」的句子；再把「⑥ 變形表」從左到右念兩次。</li>
+<li>5–10 分：玩「⑧ 會話②③」的角色扮演，自己加理由和「よ」。</li>
+<li>10–15 分：小遊戲＋Kahoot；錯的回到「④ 壓縮」和「⑤ 句型」再看一次。</li>
+</ol></div>
+</div>
+</section>
+</main>
+<script>
+window.pageInit = function () {
+  G.order('#g1', '① 排句子（詞塊）', '點詞塊排成正確順序，有干擾詞塊。答完會念出整句。', [{"zh": "最好吃藥哦。", "t": ["薬を", "飲んだ", "方が", "いいですよ。"], "x": ["飲みた"], "ro": "kusuri o nonda hou ga ii desu yo.", "say": "くすりをのんだほうがいいですよ。"}, {"zh": "最好早點回去哦。", "t": ["早く", "帰った", "方が", "いいですよ。"], "x": ["帰る"], "ro": "hayaku kaetta hou ga ii desu yo.", "say": "はやくかえったほうがいいですよ。"}, {"zh": "最好別抽菸哦。", "t": ["タバコを", "吸わない", "方が", "いいですよ。"], "x": ["吸いない"], "ro": "tabako o suwanai hou ga ii desu yo.", "say": "たばこをすわないほうがいいですよ。"}, {"zh": "今天最好別出門。", "t": ["今日は", "出かけない", "方が", "いいです。"], "x": ["出かけた"], "ro": "kyou wa dekakenai hou ga ii desu.", "say": "きょうはでかけないほうがいいです。"}, {"zh": "因為對身體好，最好盡量吃水果哦。", "t": ["体に", "いいですから、", "できるだけ", "果物を", "食べた", "方が", "いいですよ。"], "x": ["食べない"], "ro": "karada ni ii desu kara, dekiru dake kudamono o tabeta hou ga ii desu yo.", "say": "からだにいいですから、できるだけくだものをたべたほうがいいですよ。"}, {"zh": "最近身體狀況不太好。", "t": ["最近", "体の", "調子が", "良くない", "んです。"], "x": ["良くないです"], "ro": "saikin karada no choushi ga yokunai n desu.", "say": "さいきんからだのちょうしがよくないんです。"}]);
+  G.mcq('#g2', '② 變形選擇', '建議最好做用 た形，最好別做用 ない形；1組換詞尾。', [{"q": "薬を＿＿方がいいですよ。（飲む）", "o": ["飲んだ", "飲む", "飲みた"], "a": "飲んだ", "ex": "建議「最好做」→た形：飲む→飲んだ（1組，ん音便）。", "sa": "くすりをのんだほうがいいですよ。"}, {"q": "早く＿＿方がいいですよ。（帰る）", "o": ["帰った", "帰りた", "帰えた"], "a": "帰った", "ex": "帰る→帰った（促音便）。", "sa": "はやくかえったほうがいいですよ。"}, {"q": "野菜を＿＿方がいいです。（食べる）", "o": ["食べた", "食べった", "食べだ"], "a": "食べた", "ex": "2組：去る加た。食べる→食べた。", "sa": "やさいをたべたほうがいいです。"}, {"q": "タバコを＿＿方がいいですよ。（吸う・最好別）", "o": ["吸わない", "吸いない", "吸うない"], "a": "吸わない", "ex": "1組ない形：う段→あ段；詞尾是「い／う」時變「わ」：吸う→吸わない。", "sa": "たばこをすわないほうがいいですよ。"}, {"q": "今日は＿＿方がいいです。（出かける・最好別）", "o": ["出かけない", "出かけたない", "出かけらない"], "a": "出かけない", "ex": "2組：去る加ない。出かける→出かけない。", "sa": "きょうはでかけないほうがいいです。"}, {"q": "これは＿＿方がいいです。（出す・最好別）", "o": ["出さない", "出しない", "出ない"], "a": "出さない", "ex": "出す是1組，し→さ：出さない。不是「出しない」。", "sa": "ださないほうがいいです。"}, {"q": "明日は学校に＿＿方がいいです。（来る・最好來）", "o": ["来た", "来った", "来て"], "a": "来た", "ex": "不規則：来る→来た（き）、来ない（こ）。", "sa": "あしたはがっこうにきたほうがいいです。"}]);
+  G.flip('#g3', '③ 成對翻牌', '辭書形 ↔ た形／ない形。', [["飲む", "nomu", "飲んだ", "nonda", "喝（辭書形）", "喝了（た形）"], ["飲む", "nomu", "飲まない", "nomanai", "喝（辭書形）", "不喝（ない形）"], ["食べる", "taberu", "食べた", "tabeta", "吃（辭書形）", "吃了（た形）"], ["行く", "iku", "行った", "itta", "去（辭書形）", "去了（特例）"], ["吸う", "suu", "吸わない", "suwanai", "吸（辭書形）", "不吸（う→わ）"], ["出す", "dasu", "出さない", "dasanai", "拿出（辭書形）", "不拿出（す→さ）"]]);
+  G.mcq('#g4', '④ 建議判斷', '方がいい 的接續、理由順序、動詞搭配。', [{"q": "「方がいいです」前面接什麼形？", "o": ["た形或ない形", "ます形", "て形"], "a": "た形或ない形", "ex": "建議最好做→た形；最好別做→ない形。", "sa": "たほうがいいです"}, {"q": "「寝る」最好睡 → 說？", "o": ["寝た方がいいです", "寝る方がいいです", "寝て方がいいです"], "a": "寝た方がいいです", "ex": "建議用た形，但這裡的「た」不是過去，而是建議的內容。", "sa": "ねたほうがいいです"}, {"q": "「最好別喝太多酒」→？", "o": ["あまりお酒を飲まない方がいいです", "あまりお酒を飲んだ方がいいです", "あまりお酒を飲みません方がいいです"], "a": "あまりお酒を飲まない方がいいです", "ex": "否定建議：ない形＋方がいい；あまり＝不太。", "sa": "あまりおさけをのまないほうがいいです"}, {"q": "「因為對身體好，所以最好吃水果」順序？", "o": ["体にいいですから、果物を食べた方がいいです", "果物を食べた方がいいです、体にいいですから", "体にいいからです、果物を食べた方がいいです"], "a": "体にいいですから、果物を食べた方がいいです", "ex": "先理由（〜ですから）、後建議，語氣自然。", "sa": "からだにいいですから、くだものをたべたほうがいいです"}, {"q": "「尽量」是？", "o": ["できるだけ", "かならず", "ぜんぜん"], "a": "できるだけ", "ex": "できるだけ＝盡量；必ず＝一定。", "sa": "できるだけ"}, {"q": "「吃藥」要說？", "o": ["薬を飲みます", "薬を食べます", "薬を浴びます"], "a": "薬を飲みます", "ex": "藥不嚼著吃也用「飲む」。", "sa": "くすりをのみます"}]);
+  G.count('#g5', '⑤ 數拍子', '一個假名一拍：小ゃゅょ併入前一格；ん、っ、長音各佔一拍。', [{"k": "すいみんじかん", "ro": "suimin jikan", "zh": "睡眠時間", "ex": "す・い・み・ん・じ・か・ん，7 拍。"}, {"k": "はいしゃ", "ro": "haisha", "zh": "牙醫", "ex": "は・い・しゃ，3 拍；しゃ 合一拍。"}, {"k": "びょういん", "ro": "byouin", "zh": "醫院", "ex": "びょ・う・い・ん，4 拍。"}, {"k": "でかけます", "ro": "dekakemasu", "zh": "出門", "ex": "で・か・け・ま・す，5 拍。"}, {"k": "しょくじ", "ro": "shokuji", "zh": "用餐", "ex": "しょ・く・じ，3 拍。"}, {"k": "できるだけ", "ro": "dekiru dake", "zh": "盡量", "ex": "で・き・る・だ・け，5 拍。"}, {"k": "のんだほうがいいです", "ro": "nonda hou ga ii desu", "zh": "最好喝／吃（藥）", "ex": "の・ん・だ・ほ・う・が・い・い・で・す，10 拍。"}, {"k": "たべほうだい", "ro": "tabeho-dai", "zh": "吃到飽", "ex": "た・べ・ほ・う・だ・い，6 拍。"}]);
+  G.mcq('#g6', '⑥ 情境題（ljg-teach）', '先進入局面再選。選完會說明為什麼另外兩句走不通。', [{"q": "朋友感冒又發燒，你想勸他吃藥。", "o": ["薬を飲んだ方がいいですよ。", "薬を食べた方がいいですよ。", "薬を飲む方がいいですよ。"], "a": "薬を飲んだ方がいいですよ。", "ex": "吃藥用「飲む」；建議接た形。「飲む方がいい」不是這堂課的句型。", "sa": "くすりをのんだほうがいいですよ。"}, {"q": "同事牙痛，你想說：「最好去看牙醫」。", "o": ["歯医者に行った方がいいですよ。", "歯医者に行く方がいいですよ。", "歯医者に行かない方がいいですよ。"], "a": "歯医者に行った方がいいですよ。", "ex": "最好去→た形。最後一句是「最好別去」，意思相反。", "sa": "はいしゃにいったほうがいいですよ。"}, {"q": "朋友感冒還想抽菸，你想勸他別抽。動詞是「吸う」。", "o": ["タバコを吸わない方がいいですよ。", "タバコを吸いない方がいいですよ。", "タバコを吸うない方がいいですよ。"], "a": "タバコを吸わない方がいいですよ。", "ex": "吸う→吸わない（う→わ）。吸いない、吸うない 都是拼湊，對方會聽不懂。", "sa": "たばこをすわないほうがいいですよ。"}, {"q": "外面颱風，朋友說要出門。", "o": ["今日は出かけない方がいいですよ。", "今日は出かけた方がいいですよ。", "今日は出かける方がいいですよ。"], "a": "今日は出かけない方がいいですよ。", "ex": "勸別做→ない形。出かける是2組，直接去る加ない。", "sa": "きょうはでかけないほうがいいですよ。"}, {"q": "你想建議同學：「因為對身體好，盡量吃水果」，要自然一點。", "o": ["体にいいですから、できるだけ果物を食べた方がいいですよ。", "できるだけ果物を食べた方がいいですよ、体にいいですから。", "体にいいからです、果物を食べた方がいいですよ。"], "a": "体にいいですから、できるだけ果物を食べた方がいいですよ。", "ex": "先說理由再給建議；理由放後面像事後補丁。", "sa": "からだにいいですから、できるだけくだものをたべたほうがいいですよ。"}]);
+  var b = document.getElementById('openShadow');
+  if (b) b.onclick = function () { var t = document.querySelector('.toolbar .tb.hot'); if (t) t.click(); setTimeout(function () { var s = document.querySelector('#shadowP select'); if (!s) return; for (var i = 0; i < s.options.length; i++) if (s.options[i].text.indexOf('十、') === 0) { s.selectedIndex = i; break; } }, 60); };
+};
+</script>
+<script>window.AUDIO_MAP = {"くすりをのんだほうがいいですよ。": "audio/2026-12-02/9a0441b3f7c7.mp3", "はやくかえったほうがいいですよ。": "audio/2026-12-02/c16a394eb215.mp3", "たばこをすわないほうがいいですよ。": "audio/2026-12-02/926cccd35ca2.mp3", "きょうはでかけないほうがいいです。": "audio/2026-12-02/e5ed2cf44f04.mp3", "からだにいいですから、できるだけくだものをたべたほうがいいですよ。": "audio/2026-12-02/2db3c6cefe1a.mp3", "さいきんからだのちょうしがよくないんです。": "audio/2026-12-02/21b031c5f7b1.mp3", "やさいをたべたほうがいいです。": "audio/2026-12-02/b39706d59cf0.mp3", "ださないほうがいいです。": "audio/2026-12-02/a59c96172d6c.mp3", "あしたはがっこうにきたほうがいいです。": "audio/2026-12-02/12c38287c7fb.mp3", "たほうがいいです": "audio/2026-12-02/17476e088388.mp3", "ねたほうがいいです": "audio/2026-12-02/18e01c72e313.mp3", "あまりおさけをのまないほうがいいです": "audio/2026-12-02/24f9846d61c3.mp3", "からだにいいですから、くだものをたべたほうがいいです": "audio/2026-12-02/5e3ea085d8dd.mp3", "できるだけ": "audio/2026-12-02/955bf41a9b53.mp3", "くすりをのみます": "audio/2026-12-02/1acd2a701275.mp3", "はいしゃにいったほうがいいですよ。": "audio/2026-12-02/ab984a7a57e5.mp3", "きょうはでかけないほうがいいですよ。": "audio/2026-12-02/f696c6af101d.mp3", "飲む": "audio/2026-12-02/12bf65896f99.mp3", "飲んだ": "audio/2026-12-02/f25dc5a4b51f.mp3", "飲まない": "audio/2026-12-02/612e9c38df19.mp3", "食べる": "audio/2026-12-02/2e65baf82e33.mp3", "食べた": "audio/2026-12-02/4f7ed5ff38b4.mp3", "行く": "audio/2026-12-02/3bfd96ad5e62.mp3", "行った": "audio/2026-12-02/ba8cf3e49022.mp3", "吸う": "audio/2026-12-02/0160ec37fdcb.mp3", "吸わない": "audio/2026-12-02/bb18b5f4646c.mp3", "出す": "audio/2026-12-02/7df1995ec75d.mp3", "出さない": "audio/2026-12-02/903f51418725.mp3", "すいみんじかん": "audio/2026-12-02/b758582a2633.mp3", "はいしゃ": "audio/2026-12-02/e7617345fefa.mp3", "びょういん": "audio/2026-12-02/0cad0571d44b.mp3", "でかけます": "audio/2026-12-02/ba11a012dc44.mp3", "しょくじ": "audio/2026-12-02/63fd1574d638.mp3", "のんだほうがいいです": "audio/2026-12-02/5e6b9e543446.mp3", "たべほうだい": "audio/2026-12-02/a793f835e5f7.mp3", "のみもの": "audio/2026-12-02/ff998bd5e84b.mp3", "シャワーをあびます": "audio/2026-12-02/39f32d79c214.mp3", "ださない": "audio/2026-12-02/903f51418725.mp3", "のんだ": "audio/2026-12-02/f25dc5a4b51f.mp3", "たべた": "audio/2026-12-02/4f7ed5ff38b4.mp3", "こない": "audio/2026-12-02/947da1d489ac.mp3", "すわない": "audio/2026-12-02/bb18b5f4646c.mp3", "たばこをすわないほうがいいですよ": "audio/2026-12-02/a84456438e31.mp3", "レストランでしょくじします": "audio/2026-12-02/cebaf60935c2.mp3", "イタリアのワイン": "audio/2026-12-02/57e208356d22.mp3", "さいきんからだのちょうしがよくないんです": "audio/2026-12-02/9567c0ddd916.mp3", "どうしたんですか。": "audio/2026-12-02/e71846c40347.mp3", "かぜをひいたんです。": "audio/2026-12-02/9ecc8512868e.mp3", "みずをのみます。": "audio/2026-12-02/3be60d25f2a8.mp3", "のみものはなにがいいですか。": "audio/2026-12-02/cc37a69fa084.mp3", "すきなたべものはなんですか。": "audio/2026-12-02/ec2cb55950b4.mp3", "きらいなたべものはありません。": "audio/2026-12-02/ca5c0071d774.mp3", "レストランでしょくじします。": "audio/2026-12-02/deb53335f7c7.mp3", "シャワーを浴びます。": "audio/2026-12-02/a9e3c807743c.mp3", "ゆっくりやすんだほうがいいです。": "audio/2026-12-02/e0823b1daa5f.mp3", "くすりをぬったほうがいいですよ。": "audio/2026-12-02/fd8498decddb.mp3", "びょういんへいったほうがいいですよ。": "audio/2026-12-02/bbd7b6c76a2a.mp3", "はがいたいんです。はいしゃにいったほうがいいですよ。": "audio/2026-12-02/4875049a6e88.mp3", "あまりおさけをのまないほうがいいですよ。": "audio/2026-12-02/ee8e0e6ad899.mp3", "できるだけべんきょうしてください。": "audio/2026-12-02/c6b5fc1165a9.mp3", "コーヒーをのみます。": "audio/2026-12-02/266b9df3552c.mp3", "イタリアのワインです。": "audio/2026-12-02/49a87d62d6ce.mp3", "おみずはつめたいみず、おゆはあついみずです。": "audio/2026-12-02/97cca5642da5.mp3", "のむ、のんだ、のまない": "audio/2026-12-02/f31361a9409d.mp3", "かえる、かえった、かえらない": "audio/2026-12-02/3cbcc5b92a8a.mp3", "すう、すった、すわない": "audio/2026-12-02/f20de1d3ea37.mp3", "だす、だした、ださない": "audio/2026-12-02/f2b212c49a78.mp3", "とうきょうよりおおさかのほうがあついです。": "audio/2026-12-02/ea482a8c5743.mp3", "じゃあ、はやくかえってくすりをのんだほうがいいですよ。": "audio/2026-12-02/13ee63841ea1.mp3", "でも、こんばんともだちとのみにいきます。": "audio/2026-12-02/ecb1cc7174ed.mp3", "かおがあかいですね。ねつがあるんですか。": "audio/2026-12-02/045a0b21877f.mp3", "ええ……でも、あなたのかおをみたら、もっとねつがあがりそうです。": "audio/2026-12-02/8a812cc9f4a8.mp3", "じょうだんはいいですから、はやくかえってくすりをのんだほうがいいですよ。": "audio/2026-12-02/14ad32851ae7.mp3", "じゃあ、かえるまえに、おかゆをつくってくれませんか。": "audio/2026-12-02/0f6eafd61a55.mp3", "……しかたがありませんね。こんやはおさけをのまないほうがいいですよ。": "audio/2026-12-02/f6197edcdaae.mp3", "さいきん、からだのちょうしがよくないんです。": "audio/2026-12-02/8e9dc6e0741f.mp3", "すいみんじかんはなんじかんですか。": "audio/2026-12-02/b949bd117734.mp3", "さんじかんです。よる、あなたのことをかんがえてしまうんです。": "audio/2026-12-02/ae5f17d58ca5.mp3", "うれしいですが、からだにいいですから、ゆっくりやすんだほうがいいですよ。": "audio/2026-12-02/3b6f7ce4226d.mp3", "じゃあ、あしたのよる、いっしょにゆっくりやすみませんか。": "audio/2026-12-02/7eba9a18c076.mp3", "……それは、やすむほうがいいのかどうか、びみょうですね。": "audio/2026-12-02/cedb932ba403.mp3", "のみます": "audio/2026-12-02/f79ead8bf68d.mp3", "どんぶり": "audio/2026-12-02/a5f6bcc19d7b.mp3", "おちゃ": "audio/2026-12-02/23d07bd2dd9e.mp3", "おさけ": "audio/2026-12-02/defeea498e36.mp3", "あびます": "audio/2026-12-02/a34a9521c66e.mp3", "ぬります": "audio/2026-12-02/bb00acf32209.mp3", "やわらかい": "audio/2026-12-02/5e0de008364f.mp3", "かぜ": "audio/2026-12-02/eeae999e9ad7.mp3", "ほうがいい": "audio/2026-12-02/6cd624547ab2.mp3", "からだ": "audio/2026-12-02/f81ed7a6a985.mp3", "ちょうし": "audio/2026-12-02/8c2c8aa297eb.mp3", "くすり": "audio/2026-12-02/8ab591415a2f.mp3", "飲み物": "audio/2026-12-02/ff998bd5e84b.mp3", "食事": "audio/2026-12-02/63fd1574d638.mp3", "お茶": "audio/2026-12-02/23d07bd2dd9e.mp3", "お酒": "audio/2026-12-02/defeea498e36.mp3", "浴びる": "audio/2026-12-02/fd7cbc1d60d5.mp3", "睡眠": "audio/2026-12-02/8771c539c3f7.mp3", "時間": "audio/2026-12-02/43528285458d.mp3", "歯医者": "audio/2026-12-02/e7617345fefa.mp3", "薬": "audio/2026-12-02/8ab591415a2f.mp3", "病院": "audio/2026-12-02/0cad0571d44b.mp3", "風邪": "audio/2026-12-02/eeae999e9ad7.mp3", "体": "audio/2026-12-02/f81ed7a6a985.mp3", "調子": "audio/2026-12-02/8c2c8aa297eb.mp3"};</script>
+<script src="../assets/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var TIME = 20;
+  var SHAPES = [{ cls: 'red', shape: '▲' }, { cls: 'blue', shape: '◆' }, { cls: 'yellow', shape: '●' }, { cls: 'green', shape: '■' }];
+  var LS = 'nr_kahoot_20261202_learn';
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function sayJa(t) { if (window.sayJa) window.sayJa(t); else if (window.say) window.say(t, 0.9); }
+  function loadBoard() { try { return JSON.parse(localStorage.getItem(LS) || '[]'); } catch (e) { return []; } }
+  function saveBoard(rows) { try { localStorage.setItem(LS, JSON.stringify(rows.slice(0, 8))); } catch (e) {} }
+  function ex(ja, ro, zh, en) { return '<p lang="ja"><b>' + ja + '</b></p><p class="ro">' + ro + '</p><p>' + zh + '</p>' + (en ? '<p class="en">' + en + '</p>' : ''); }
+
+  var Q = [
+ {
+  "tag": "讀音",
+  "q": "「飲み物」的讀法？",
+  "o": [
+   "のみもの",
+   "のみぶつ",
+   "いんみもの",
+   "のむもの"
+  ],
+  "a": "のみもの",
+  "sa": "のみもの",
+  "ex": "<p lang=\"ja\"><b>飲み物</b></p><p class=\"ro\">nomimono</p><p>飲料。</p>"
+ },
+ {
+  "tag": "讀音",
+  "q": "「歯医者」的讀法？",
+  "o": [
+   "はいしゃ",
+   "はしゃ",
+   "しはいしゃ",
+   "はいいしゃ"
+  ],
+  "a": "はいしゃ",
+  "sa": "はいしゃ",
+  "ex": "<p lang=\"ja\"><b>歯医者</b></p><p class=\"ro\">haisha</p><p>牙醫。</p>"
+ },
+ {
+  "tag": "讀音",
+  "q": "「睡眠時間」的讀法？",
+  "o": [
+   "すいみんじかん",
+   "すいみんしかん",
+   "すいみんじげん",
+   "すいみんかん"
+  ],
+  "a": "すいみんじかん",
+  "sa": "すいみんじかん",
+  "ex": "<p lang=\"ja\"><b>睡眠時間</b></p><p class=\"ro\">suimin jikan</p><p>睡眠時間。</p>"
+ },
+ {
+  "tag": "易錯",
+  "q": "「シャワーを＿＿」——淋浴的固定搭配？",
+  "o": [
+   "浴びます",
+   "泳ぎます",
+   "飲みます",
+   "塗ります"
+  ],
+  "a": "浴びます",
+  "sa": "シャワーをあびます",
+  "ex": "<p lang=\"ja\"><b>シャワーを浴びます。</b></p><p class=\"ro\">shawaa o abimasu.</p><p>淋浴。不是泳ぎます。</p><p class=\"en\">EN: take a shower　TH: อาบน้ำ（ฝักบัว）</p>"
+ },
+ {
+  "tag": "易錯",
+  "q": "「吃藥」日語怎麼說？",
+  "o": [
+   "薬を飲みます",
+   "薬を食べます",
+   "薬を浴びます",
+   "薬を出かけます"
+  ],
+  "a": "薬を飲みます",
+  "sa": "くすりをのみます",
+  "ex": "<p lang=\"ja\"><b>薬を飲みます。</b></p><p class=\"ro\">kusuri o nomimasu.</p><p>藥也用「飲む」。</p><p class=\"en\">EN: take medicine</p>"
+ },
+ {
+  "tag": "變形",
+  "q": "「出す」的ない形？",
+  "o": [
+   "出さない",
+   "出しない",
+   "出ない",
+   "出さなかった"
+  ],
+  "a": "出さない",
+  "sa": "ださない",
+  "ex": "<p lang=\"ja\"><b>出さない</b></p><p class=\"ro\">dasanai</p><p>1組：す→さ。出しない 是錯的。</p>"
+ },
+ {
+  "tag": "變形",
+  "q": "「飲む」的た形？",
+  "o": [
+   "飲んだ",
+   "飲みた",
+   "飲いた",
+   "飲った"
+  ],
+  "a": "飲んだ",
+  "sa": "のんだ",
+  "ex": "<p lang=\"ja\"><b>飲んだ</b></p><p class=\"ro\">nonda</p><p>1組：む→んだ。</p>"
+ },
+ {
+  "tag": "變形",
+  "q": "「食べる」的た形？",
+  "o": [
+   "食べた",
+   "食べった",
+   "食べだ",
+   "食べました"
+  ],
+  "a": "食べた",
+  "sa": "たべた",
+  "ex": "<p lang=\"ja\"><b>食べた</b></p><p class=\"ro\">tabeta</p><p>2組：去る加た。</p>"
+ },
+ {
+  "tag": "變形",
+  "q": "「来る」的ない形？",
+  "o": [
+   "来ない",
+   "来らない",
+   "来さない",
+   "来なかった"
+  ],
+  "a": "来ない",
+  "sa": "こない",
+  "ex": "<p lang=\"ja\"><b>来ない</b></p><p class=\"ro\">konai</p><p>不規則：来る→こない。</p>"
+ },
+ {
+  "tag": "變形",
+  "q": "「吸う」的ない形？",
+  "o": [
+   "吸わない",
+   "吸いない",
+   "吸うない",
+   "吸らない"
+  ],
+  "a": "吸わない",
+  "sa": "すわない",
+  "ex": "<p lang=\"ja\"><b>吸わない</b></p><p class=\"ro\">suwanai</p><p>う→わ（詞尾是い／う時變わ）。</p>"
+ },
+ {
+  "tag": "句型",
+  "q": "「方がいいです」前面接什麼形？",
+  "o": [
+   "た形或ない形",
+   "ます形",
+   "假定形",
+   "て形"
+  ],
+  "a": "た形或ない形",
+  "sa": "たほうがいいです",
+  "ex": "<p lang=\"ja\"><b>〜た方がいいです／〜ない方がいいです</b></p><p class=\"ro\">~ta hou ga ii desu / ~nai hou ga ii desu</p><p>給建議：最好做／最好別做。</p><p class=\"en\">EN: You should / had better (not) ...　TH: ควร／ไม่ควร ...</p>"
+ },
+ {
+  "tag": "句型",
+  "q": "「最好別抽菸哦」怎麼說？",
+  "o": [
+   "タバコを吸わない方がいいですよ",
+   "タバコを吸った方がいいですよ",
+   "タバコを吸いません方がいいですよ",
+   "タバコを吸うない方がいいですよ"
+  ],
+  "a": "タバコを吸わない方がいいですよ",
+  "sa": "たばこをすわないほうがいいですよ",
+  "ex": "<p lang=\"ja\"><b>タバコを吸わない方がいいですよ。</b></p><p class=\"ro\">tabako o suwanai hou ga ii desu yo.</p><p>最好別做→ない形。</p>"
+ },
+ {
+  "tag": "單字",
+  "q": "「因為對身體好，所以最好盡量吃水果」的「盡量」？",
+  "o": [
+   "できるだけ",
+   "ぜんぜん",
+   "なかなか",
+   "あまり"
+  ],
+  "a": "できるだけ",
+  "sa": "できるだけ",
+  "ex": "<p lang=\"ja\"><b>できるだけ</b></p><p class=\"ro\">dekiru dake</p><p>盡量，不是百分之百。</p>"
+ },
+ {
+  "tag": "單字",
+  "q": "「できるだけ」最接近哪個意思？",
+  "o": [
+   "盡量",
+   "一定",
+   "完全",
+   "絕對不"
+  ],
+  "a": "盡量",
+  "sa": "できるだけ",
+  "ex": "<p lang=\"ja\"><b>できるだけ勉強してください。</b></p><p class=\"ro\">dekiru dake benkyou shite kudasai.</p><p>請盡量學習。</p>"
+ },
+ {
+  "tag": "助詞",
+  "q": "「在餐廳吃飯」——助詞用哪個？",
+  "o": [
+   "レストランで食事します",
+   "レストランを食事します",
+   "レストランに食事します",
+   "レストランが食事します"
+  ],
+  "a": "レストランで食事します",
+  "sa": "レストランでしょくじします",
+  "ex": "<p lang=\"ja\"><b>レストランで食事します。</b></p><p class=\"ro\">resutoran de shokuji shimasu.</p><p>動作發生的地點用「で」。</p>"
+ },
+ {
+  "tag": "助詞",
+  "q": "「イタリア＿＿ワイン」——國名修飾名詞？",
+  "o": [
+   "の",
+   "で",
+   "に",
+   "を"
+  ],
+  "a": "の",
+  "sa": "イタリアのワイン",
+  "ex": "<p lang=\"ja\"><b>イタリアのワイン</b></p><p class=\"ro\">itaria no wain</p><p>國名＋の＋名詞。</p>"
+ },
+ {
+  "tag": "句型",
+  "q": "「最近体の調子が良くない＿＿。」說明情況時用？",
+  "o": [
+   "んです",
+   "でした",
+   "ますか",
+   "でしょう"
+  ],
+  "a": "んです",
+  "sa": "さいきんからだのちょうしがよくないんです",
+  "ex": "<p lang=\"ja\"><b>良くないんです。</b></p><p class=\"ro\">yokunai n desu.</p><p>い形容詞普通形直接加んです（昨天學的）。</p>"
+ },
+ {
+  "tag": "聽力",
+  "listen": 1,
+  "q": "聽一聽，這句話說的是？",
+  "say": "くすりをのんだほうがいいですよ。",
+  "o": [
+   "最好吃藥哦",
+   "最好別吃藥哦",
+   "已經吃藥了哦",
+   "請給我藥"
+  ],
+  "a": "最好吃藥哦",
+  "ex": "<p lang=\"ja\"><b>薬を飲んだ方がいいですよ。</b></p><p class=\"ro\">kusuri o nonda hou ga ii desu yo.</p><p>た形＋方がいいです＝最好做……。</p>"
+ },
+ {
+  "tag": "聽力",
+  "listen": 1,
+  "q": "聽一聽，這句話說的是？",
+  "say": "きょうはでかけないほうがいいです。",
+  "o": [
+   "今天最好別出門",
+   "今天最好出門",
+   "今天出門了",
+   "今天不能出門"
+  ],
+  "a": "今天最好別出門",
+  "ex": "<p lang=\"ja\"><b>今日は出かけない方がいいです。</b></p><p class=\"ro\">kyou wa dekakenai hou ga ii desu.</p><p>ない形＋方がいい＝最好別……。</p>"
+ },
+ {
+  "tag": "聽力",
+  "listen": 1,
+  "q": "聽一聽，這句話說的是？",
+  "say": "からだにいいですから、できるだけくだものをたべたほうがいいですよ。",
+  "o": [
+   "因為對身體好，所以最好盡量吃水果",
+   "因為對身體不好，所以最好別吃水果",
+   "因為水果很貴，所以盡量別買",
+   "因為身體很好，所以吃了很多水果"
+  ],
+  "a": "因為對身體好，所以最好盡量吃水果",
+  "ex": "<p lang=\"ja\"><b>体にいいですから、できるだけ果物を食べた方がいいですよ。</b></p><p class=\"ro\">karada ni ii desu kara, dekiru dake kudamono o tabeta hou ga ii desu yo.</p><p>先理由、後建議；できるだけ＝盡量。</p>"
+ }
+];
+
+  var app = document.getElementById('khApp');
+  var state;
+  function pointsFor(left, limit) { var e = Math.max(0, limit - left); return Math.round((1 - (e / limit) / 2) * 1000); }
+  function streakBonus(s) { return s < 2 ? 0 : Math.min(500, (s - 1) * 100); }
+  function rankOf(score, total) { var r = score / (total * 1000); return r >= 0.88 ? '🏆 天才！' : r >= 0.72 ? '🎉 很厲害' : r >= 0.55 ? '👍 不錯喔' : '💪 再練一次會更好'; }
+  function top() { var s = document.getElementById('kahoot'); if (s) s.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+
+  function renderBoard(mine) {
+    var rows = loadBoard().slice().sort(function (a, b) { return b.score - a.score; });
+    if (mine) { var shown = false; rows = rows.map(function (r) { if (!shown && r.t === mine.t) { shown = true; return Object.assign({ me: true }, r); } return r; }); }
+    if (!rows.length) return '<p class="lead">還沒有本機紀錄，來拿第一名吧！</p>';
+    var h = '<h3>本機排行榜</h3><div class="tblwrap"><table class="kh-board"><thead><tr><th>#</th><th>分數</th><th>答對</th><th>連對</th><th>時間（東京）</th></tr></thead><tbody>';
+    rows.forEach(function (r, i) { h += '<tr' + (r.me ? ' class="me"' : '') + '><td>' + (i + 1) + '</td><td>' + r.score + '</td><td>' + r.correct + '/' + r.total + '</td><td>' + r.maxStreak + '</td><td>' + esc(r.when) + (r.me ? '　← 本次' : '') + '</td></tr>'; });
+    return h + '</tbody></table></div><p class="lead" style="font-size:.85rem">只存在這個瀏覽器，不會上傳，也不會出現名字。</p>';
+  }
+  function startScreen() {
+    app.innerHTML = '<div class="kh-hero"><h3>🎯 〜た方がいい・〜ない方がいい Kahoot</h3><p>照 12/2 課堂出題：讀音、た形／ない形、方がいいです、できるだけ、易錯和聽力。<b>' + Q.length + ' 題</b>，其中 5 題聽力。</p><p>每題 20 秒，答得越快分越高，連對有加分。請打開聲音 🔊</p></div>' +
+      '<div class="kh-actions"><button class="kh-btn hot" id="khGo">▶ 開始</button></div>' + renderBoard(null);
+    document.getElementById('khGo').onclick = begin;
+  }
+  function begin() { state = { items: shuffle(Q), i: 0, score: 0, correct: 0, streak: 0, maxStreak: 0, log: [], left: TIME, timer: null, answered: false }; showQ(); top(); }
+  function showQ() {
+    var it = state.items[state.i];
+    var opts = shuffle(it.o).map(function (t, i) { return { text: t, color: SHAPES[i] }; });
+    state.answered = false; state.left = TIME;
+    app.innerHTML = '<div class="kh-stats"><span class="kh-chip">第 <span class="n">' + (state.i + 1) + '</span> / ' + state.items.length + '</span><span class="kh-chip">🔥 連對 <span class="n">' + state.streak + '</span></span><span class="kh-chip">分數 <span class="n">' + state.score + '</span></span><span class="kh-chip" id="khClock">⏱ ' + TIME + ' 秒</span></div>' +
+      '<div class="kh-timer" id="khBar"><i id="khBarI"></i></div>' +
+      '<div class="kh-q"><div class="tag">' + esc(it.tag) + (it.listen ? '　🎧 聽力題' : '') + '</div><div class="qt" lang="ja">' + it.q + '</div>' +
+      (it.say ? '<button class="kh-play" type="button" id="khListen">🔊 播放題目</button>' : '') + '</div>' +
+      '<div class="kh-grid" id="khOpts"></div><div id="khFb"></div>';
+    var box = document.getElementById('khOpts');
+    opts.forEach(function (op) {
+      var b = document.createElement('button');
+      b.className = 'kh-opt ' + op.color.cls; b.setAttribute('data-answer', op.text); b.lang = 'ja';
+      b.innerHTML = '<span class="shape">' + op.color.shape + '</span>' + esc(op.text);
+      b.onclick = function () { lock(op.text, box); };
+      box.appendChild(b);
+    });
+    var pl = document.getElementById('khListen');
+    if (pl) { pl.onclick = function () { sayJa(it.say); }; setTimeout(function () { sayJa(it.say); }, 280); }
+    tick();
+  }
+  function tick() {
+    clearInterval(state.timer);
+    var bar = document.getElementById('khBar'), barI = document.getElementById('khBarI'), clock = document.getElementById('khClock');
+    function paint() { barI.style.width = (state.left / TIME * 100) + '%'; bar.className = 'kh-timer' + (state.left <= 5 ? ' hot' : state.left <= 10 ? ' warn' : ''); clock.textContent = '⏱ ' + Math.ceil(state.left) + ' 秒'; }
+    paint();
+    var last = Date.now();
+    state.timer = setInterval(function () {
+      if (state.answered) { clearInterval(state.timer); return; }
+      var now = Date.now(); state.left -= (now - last) / 1000; last = now;
+      if (state.left <= 0) { state.left = 0; paint(); clearInterval(state.timer); lock(null, document.getElementById('khOpts')); return; }
+      paint();
+    }, 80);
+  }
+  function lock(choice, box) {
+    if (state.answered) return;
+    state.answered = true; clearInterval(state.timer);
+    var it = state.items[state.i], ok = choice === it.a, pts = 0, bonus = 0;
+    if (ok) { pts = pointsFor(state.left, TIME); state.streak++; if (state.streak > state.maxStreak) state.maxStreak = state.streak; bonus = streakBonus(state.streak); state.score += pts + bonus; state.correct++; }
+    else state.streak = 0;
+    state.log.push({ it: it, mine: choice, ok: ok });
+    Array.prototype.forEach.call(box.querySelectorAll('.kh-opt'), function (b) {
+      b.disabled = true; var l = b.getAttribute('data-answer');
+      if (l === it.a) b.classList.add('pick-ok'); else if (choice && l === choice) b.classList.add('pick-bad'); else b.classList.add('dim');
+    });
+    document.getElementById('khFb').innerHTML = '<div class="kh-fb ' + (ok ? 'ok' : 'bad') + '"><div class="result">' + (ok ? '✅ 答對了！' : choice == null ? '⏰ 時間到了' : '❌ 再記一下') + '</div>' +
+      (ok ? '<div class="pts">＋' + pts + ' 分' + (bonus ? '　連對加分 ＋' + bonus : '') + '　目前 ' + state.score + ' 分</div>' : '<div class="pts">正確答案：<b>' + esc(it.a) + '</b>　連對中斷，分數 ' + state.score + '</div>') +
+      '<div class="kh-ex">' + it.ex + '</div><div class="kh-actions"><button class="kh-btn hot" id="khNext">' + (state.i + 1 >= state.items.length ? '看結果' : '下一題 →') + '</button><button class="kh-btn alt" id="khRe">🔊 再聽一次</button></div></div>';
+    document.getElementById('khNext').onclick = function () { state.i++; if (state.i >= state.items.length) endScreen(); else showQ(); };
+    document.getElementById('khRe').onclick = function () { sayJa(it.sa || it.say); };
+    if (ok) setTimeout(function () { sayJa(it.sa || it.say); }, 250);
+  }
+  function tokyoWhen() { return new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Tokyo', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date()) + '（東京時間）'; }
+  function endScreen() {
+    var rec = { score: state.score, correct: state.correct, total: state.items.length, maxStreak: state.maxStreak, when: tokyoWhen(), t: Date.now() };
+    var board = loadBoard(); board.push(rec); board.sort(function (a, b) { return b.score - a.score; }); saveBoard(board);
+    var wrong = state.log.filter(function (x) { return !x.ok; });
+    app.innerHTML = '<div class="kh-end"><div class="rank">' + rankOf(state.score, state.items.length) + '</div><div class="score">' + state.score + '</div><p>分</p>' +
+      '<div class="kh-podium"><div class="p p2"><b>' + (board[1] ? board[1].score : '—') + '</b><span>第 2</span></div><div class="p p1"><b>' + board[0].score + '</b><span>第 1</span></div><div class="p p3"><b>' + (board[2] ? board[2].score : '—') + '</b><span>第 3</span></div></div>' +
+      '<p>答對 <b>' + state.correct + ' / ' + state.items.length + '</b>　·　最高連對 <b>' + state.maxStreak + '</b></p></div>' + renderBoard(rec) +
+      (wrong.length ? '<h3>錯題回顧</h3>' + wrong.map(function (w, i) { return '<div class="box"><b>' + (i + 1) + '. ' + w.it.q + '</b><p>你的答案：<span style="color:var(--bad)">' + esc(w.mine || '（沒作答）') + '</span><br>正確：<b style="color:var(--ok)">' + esc(w.it.a) + '</b></p><div class="kh-ex">' + w.it.ex + '</div></div>'; }).join('') : '<p class="tip">全部答對，太厲害了！</p>') +
+      '<div class="kh-actions" style="justify-content:center"><button class="kh-btn hot" id="khAgain">再玩一次</button><a class="kh-btn alt" href="2026-12-02-video.html">去看爆笑影片</a><a class="kh-btn alt" href="#compress">回去看「壓縮」</a></div>';
+    document.getElementById('khAgain').onclick = begin;
+    top();
+  }
+  startScreen();
+})();
+</script>
+</body>
+</html>
