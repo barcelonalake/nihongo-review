@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12/8 口試角色扮演：向老師問推薦的公園</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+TC:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+video{width:100%;border-radius:12px;background:#000;margin:.5rem 0}
+.toc a{display:inline-block;margin:.2rem .4rem .2rem 0;padding:.35rem .8rem;border:1px solid var(--line,#ddd);border-radius:999px;text-decoration:none}
+.sc{border:1px solid var(--line,#e5e5e5);border-radius:14px;padding:1rem 1.1rem;margin:1rem 0;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.sc.playing,.turn.playing .bubble{outline:3px solid var(--acc,#c0392b)}
+.top{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.step{background:var(--acc,#c0392b);color:#fff;border-radius:999px;padding:.2rem .7rem;font-weight:700;font-size:.9rem}
+.tag{font-size:.8rem;padding:.2rem .6rem;border-radius:999px;background:#e8f4ea;color:#256b35}
+.tag.miss{background:#fff0e0;color:#b35a00}
+.ja{font-family:"Noto Sans JP",sans-serif;font-size:1.5rem;line-height:2.4;margin:.4rem 0 0}
+.ja rt{font-size:.55em;color:#888}
+.ro{color:var(--ro,#2c6fbb);margin:.1rem 0;font-style:italic}
+.zh{margin:.1rem 0 .6rem;font-weight:700}
+.btns,.all{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+button{font:inherit;font-size:1rem;padding:.55rem 1rem;border-radius:10px;border:1px solid var(--acc,#c0392b);background:#fff;color:var(--acc,#c0392b);cursor:pointer;min-height:44px}
+button.on,button:active{background:var(--acc,#c0392b);color:#fff}
+.pa{background:var(--acc,#c0392b);color:#fff}
+h4{margin:1rem 0 .4rem;font-size:1rem}
+.words{display:flex;flex-wrap:wrap;gap:.4rem}
+.w{display:flex;flex-direction:column;border:1px solid var(--line,#e5e5e5);background:var(--chip,#faf6f0);border-radius:10px;padding:.35rem .6rem;min-width:4.5rem}
+.w b{font-family:"Noto Sans JP",sans-serif;font-size:1.1rem}.w i{font-style:normal;font-size:.82rem;color:#555}
+ul{padding-left:1.2rem;margin:.2rem 0}li{margin:.3rem 0;line-height:1.7}
+.hook{background:#fffbe6;border-left:4px solid #f2c94c;padding:.6rem .8rem;border-radius:6px;line-height:1.7;margin:.2rem 0}
+.exam{background:#fffdf6;border:2px solid #1f2328;border-radius:16px;padding:1.1rem 1.2rem;margin:1rem 0;box-shadow:4px 4px 0 #1f2328}
+.exam .label{font-size:.8rem;letter-spacing:.08em;color:#666;margin:0 0 .4rem}
+.exam .prompt{font-family:"Noto Sans JP",sans-serif;font-size:1.2rem;line-height:2;margin:0}
+.exam .tr{margin:.6rem 0 0;color:#333}
+.want{background:#fff4f4;border:2px solid #e74c3c;border-radius:14px;padding:12px 16px;margin:12px 0}
+.want b.must{background:#e74c3c;color:#fff;border-radius:4px;padding:0 6px;margin:0 2px}
+.tpl{font-family:"Noto Sans JP",sans-serif;font-size:1.25rem;line-height:2;background:#f4f7fb;border-radius:12px;padding:.8rem 1rem;margin:.6rem 0}
+.tpl .slot{background:#fff;border:2px dashed var(--acc,#c0392b);border-radius:8px;padding:0 .3rem}
+.tips,.three{background:#fff;border:1px solid var(--line,#e5e5e5);border-radius:14px;padding:1rem 1.1rem;margin:1rem 0}
+.three .ja{font-size:1.35rem}
+.turn{display:flex;gap:.7rem;margin:.8rem 0;align-items:flex-start}
+.turn.tea{flex-direction:row}
+.turn.stu{flex-direction:row}
+.who{flex:0 0 auto;font-size:.8rem;font-weight:700;border-radius:999px;padding:.25rem .6rem;margin-top:.4rem}
+.stu .who{background:#c0392b;color:#fff}
+.tea .who{background:#1f4e79;color:#fff}
+.bubble{flex:1;border:1px solid var(--line,#e5e5e5);border-radius:14px;padding:.7rem .9rem;background:#fff}
+.tea .bubble{background:#f3f7fb}
+.tvoice{font-size:.82rem;color:#1f4e79}
+ol.tips-list li{margin:.45rem 0;line-height:1.7}
+@media(max-width:600px){.ja{font-size:1.25rem}.sc{padding:.8rem}.exam .prompt{font-size:1.05rem}}
+</style>
+</head>
+<body>
+<main>
+<p><a href="../index.html">← 回首頁</a>　·　<a href="2026-12-08-exam.html">12/8 考前複習頁</a>　·　<a href="compositions.html">作文逐句教學</a></p>
+<h1>🎤 12/8 口試角色扮演：向老師問推薦的公園</h1>
+<p>明天口頭表現會抽角色卡、先看約 30 秒，再和老師用日語對話。這頁用實際這張卡，一步一步教你怎麼開口；每句都可以按 ▶ 聽（正常／慢速）。學生台詞是女聲 Nanami，模擬對話裡的老師是男聲 Keita。標「⚠ 課堂未出現」的句型課堂裡還沒教，先整句背。</p>
+<p class="toc">
+<a href="#card">① 這張卡要做什麼</a>
+<a href="#script">② 五步台詞</a>
+<a href="#repair">③ 聽不懂／接話</a>
+<a href="#dialogue">④ 模擬對話</a>
+<a href="#template">⑤ 換卡片也能用</a>
+<a href="#tips">⑥ 30 秒讀卡＋今天三句</a>
+</p>
+
+<section id="card">
+<h2>① 這張卡要做什麼</h2>
+<div class="exam">
+<p class="label">口試卡片（畫面上的原文）</p>
+<p class="prompt" lang="ja">あなたは日曜日に友だちとテニスをします。先生におすすめの公園を聞いてください。場所、いくら？…先生に質問してください。質問は自分で考えてください。</p>
+<p class="tr"><b>中文：</b>你星期天要和朋友打網球。請向老師打聽推薦的公園。地點、多少錢？……請向老師提問。問題請自己想。</p>
+</div>
+<div class="want">
+<p><b>考官要看的是這些：</b></p>
+<ul>
+<li>你要<b>自己發問</b>（「質問は自分で考えてください」），不是等老師問你。</li>
+<li>一定要問到<b class="must">場所</b>和<b class="must">いくら</b>。這兩項寫在卡上，沒問到就不算完成任務。</li>
+<li>其餘問題自己想。這頁幫你準備了：遠不遠、怎麼去、幾點到幾點、老師去過沒有。</li>
+<li>這是第13課 <b>ST3「教えてください」</b>的題型（為了得到資訊而發問）。若再問「行ったことがありますか」，就順便用到 <b>ST1「経験から」</b>。</li>
+<li>考試只能用日語。聽不懂就用下面的救命句，不要換成中文或比手畫腳。</li>
+</ul>
+</div>
+</section>
+
+<section id="script">
+<h2>② 五步台詞（一句一張卡片）</h2>
+<p>建議順序：先開門 → 說情況並拜托推薦 → 逐項提問（場所、いくら必問）→ 問經驗 → 道謝收尾。聽完老師的回答，先用「そうですか／いいですね」接住，再問下一題。</p>
+<div class="all">
+<button class="pa" data-play="script">▶ 五步全部播放（正常）</button>
+<button class="pa" data-play="script-slow">🐢 五步全部播放（慢速）</button>
+<button class="stop">■ 停止</button>
+</div>
+<article class="sc" id="s01">
+<div class="top"><span class="step">① 開口</span><span class="tag">🎙 11/24・11/25 課堂 · 〜てもいいですか</span></div>
+<p class="ja" lang="ja">すみません、<ruby>先生<rt>せんせい</rt></ruby>。<ruby>今<rt>いま</rt></ruby>、いいですか。</p>
+<p class="ro">Sumimasen, sensei. Ima, ii desu ka.</p>
+<p class="zh">不好意思，老師。現在方便嗎？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s01_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s01_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">すみません、</b><i>不好意思（叫人）</i></span><span class="w"><b lang="ja">先生。</b><i>老師</i></span><span class="w"><b lang="ja">今、</b><i>現在</i></span><span class="w"><b lang="ja">いいですか。</b><i>方便嗎／可以嗎</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>考試是和老師一對一。先叫人、先問方不方便，再開口說明情況。</li><li>「すみません」是叫住對方。「今、いいですか」＝現在方便嗎？和 11/24、11/25 課堂的「〜てもいいですか」（問可不可以）很像，這裡問的是「現在有沒有空」。</li><li>11/9 課堂也常把「すみませんが」放在「てください」前面，先客氣再拜托。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">先<b>敲門再進門</b>：すみません是敲門，今、いいですか是問「可以進來嗎」。</p>
+</article><article class="sc" id="s02a">
+<div class="top"><span class="step">② 說情況</span><span class="tag">🎙 10/27 課堂 · 〔人〕と</span></div>
+<p class="ja" lang="ja"><ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>友達<rt>ともだち</rt></ruby>とテニスをします。</p>
+<p class="ro">Nichiyōbi ni tomodachi to tenisu o shimasu.</p>
+<p class="zh">星期天我要和朋友打網球。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s02a_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s02a_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">日曜日に</b><i>在星期天（に＝時間點）</i></span><span class="w"><b lang="ja">友達と</b><i>和朋友（と＝一起）</i></span><span class="w"><b lang="ja">テニスを</b><i>網球（を＝對象）</i></span><span class="w"><b lang="ja">します。</b><i>做</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>先說自己的情況，老師才知道為什麼要問公園。不要一上來只說「教えてください」。</li><li>「日曜日に」：星期幾做某事，時間後面加に（第3課）。</li><li>「友達と」：和誰一起用と（10/27 課堂）。卡片上寫的「友だち」就是「友達」，讀「ともだち」。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">先把三張牌亮出來：<b>星期天・朋友・網球</b>。老師一看就知道要推薦哪一種公園。</p>
+</article><article class="sc" id="s02b">
+<div class="top"><span class="step">② 拜托推薦</span><span class="tag">🎙 11/25 課堂 · ことができる　／　12/7 課堂 · 普通形＋名詞　／　第13課 ST3</span></div>
+<p class="ja" lang="ja">テニスをすることができる<ruby>公園<rt>こうえん</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。</p>
+<p class="ro">Tenisu o suru koto ga dekiru kōen o oshiete kudasai.</p>
+<p class="zh">請告訴我可以打網球的公園。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s02b_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s02b_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">テニスを</b><i>網球</i></span><span class="w"><b lang="ja">することができる</b><i>能夠做（辭書形＋ことができる）</i></span><span class="w"><b lang="ja">公園を</b><i>公園（被修飾的名詞）</i></span><span class="w"><b lang="ja">教えて</b><i>告訴（て形）</i></span><span class="w"><b lang="ja">ください。</b><i>請</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>這是明天最有用的一句：<b>能做某事的地方，請告訴我</b>。</li><li>11/25 課堂：辭書形＋ことができます＝能做某事。する的辭書形是「する」，所以是「することができる」，不能說 ✗しますことができます。する的賓語用を：テニス<b>を</b>する（11/25 課堂也強調不要把ことができる前面當成名詞亂接）。</li><li>12/7 課堂：這整塊再用<b>普通形</b>放到名詞前面，成為「テニスをすることができる公園」。修飾名詞時要用「できる」，不能說 ✗することができます公園；動詞修飾名詞<b>不加の</b>。</li><li>「教えてください」：て形＋ください。11/9 課堂老師說「てください＝お願いします」。這正是第13課 ST3 的任務：為了得到資訊而發問。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">「することができる」是一枚<b>能力印章</b>，整塊貼在「公園」門上，再雙手合十：教えてください。</p>
+</article><article class="sc" id="s03a">
+<div class="top"><span class="step">③ 問地點</span><span class="tag">🎙 第13課 ST3 · 卡片必問（場所）</span></div>
+<p class="ja" lang="ja"><ruby>場所<rt>ばしょ</rt></ruby>はどこですか。</p>
+<p class="ro">Basho wa doko desu ka.</p>
+<p class="zh">地點在哪裡？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03a_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03a_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">場所は</b><i>地點（は＝話題）</i></span><span class="w"><b lang="ja">どこですか。</b><i>在哪裡？</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>卡片上寫了「場所」，這是<b>必問項</b>，一定要問出口。</li><li>「場所はどこですか」是最直接的問法：話題＋在哪裡。不要改得太花，先把任務完成。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">卡片上寫了「場所」，就<b>原句問出來</b>——問出口就算完成這一項。</p>
+</article><article class="sc" id="s03b">
+<div class="top"><span class="step">③ 問遠近</span><span class="tag">🎙 自己想的問題（第13課 ST3）</span></div>
+<p class="ja" lang="ja"><ruby>駅<rt>えき</rt></ruby>から<ruby>近<rt>ちか</rt></ruby>いですか。</p>
+<p class="ro">Eki kara chikai desu ka.</p>
+<p class="zh">離車站近嗎？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03b_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03b_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">駅から</b><i>從車站（から＝起點）</i></span><span class="w"><b lang="ja">近いですか。</b><i>近嗎（い形容詞）</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>這句是<b>自己想的問題</b>（卡片說「質問は自分で考えてください」）。</li><li>「から」＝從車站算起。「近い」是い形容詞，直接加ですか。</li><li>不是必問，但很實用：老師說了地點之後，再確認好不好到。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">從車站（から）伸出一把尺，問：「近嗎？」</p>
+</article><article class="sc" id="s03c">
+<div class="top"><span class="step">③ 問路</span><span class="tag">🎙 11/19 課堂 · どうやって</span></div>
+<p class="ja" lang="ja">どうやって<ruby>行<rt>い</rt></ruby>きますか。</p>
+<p class="ro">Dō yatte ikimasu ka.</p>
+<p class="zh">要怎麼去？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03c_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03c_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">どうやって</b><i>用什麼方法</i></span><span class="w"><b lang="ja">行きますか。</b><i>去呢？</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>11/19 課堂教「どうやって〜ますか」＝怎麼做／怎麼去。</li><li>這也是自己想的加分問。老師可能會說「電車で…」「歩いて…」。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">どうやって像問「用哪一招去」——電車、走路，還是公車。</p>
+</article><article class="sc" id="s03d">
+<div class="top"><span class="step">③ 問價錢</span><span class="tag">🎙 第2課 · 卡片必問（いくら）</span></div>
+<p class="ja" lang="ja">いくらですか。</p>
+<p class="ro">Ikura desu ka.</p>
+<p class="zh">多少錢？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03d_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03d_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">いくらですか。</b><i>多少錢？</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>卡片上寫了「いくら」，這是另一個<b>必問項</b>，一定要問出口。</li><li>第2課就學過用「いくらですか」問價錢。問場地費、入場費都可以用這一句。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">卡片上的「いくら？」<b>直接唸出來就完成任務</b>。</p>
+</article><article class="sc" id="s03e">
+<div class="top"><span class="step">③ 問時間</span><span class="tag">🎙 第3課 · から〜まで</span></div>
+<p class="ja" lang="ja"><ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>から<ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>までですか。</p>
+<p class="ro">Nanji kara nanji made desu ka.</p>
+<p class="zh">從幾點開到幾點？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03e_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03e_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">何時から</b><i>從幾點（なんじ；から＝起點）</i></span><span class="w"><b lang="ja">何時までですか。</b><i>到幾點（まで＝終點）</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>第3課：から〜まで＝從……到……。「何時」讀「なんじ」，不是いつ。</li><li>這句是自己想的加分問，用來問公園或球場幾點到幾點可以使用。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">から是起跑線，まで是終點線：兩個「何時」夾住可以用的時段。</p>
+</article><article class="sc" id="s04">
+<div class="top"><span class="step">④ 問經驗</span><span class="tag miss">⚠ 課堂未出現（〜たことがあります）／第13課 ST1</span></div>
+<p class="ja" lang="ja"><ruby>先生<rt>せんせい</rt></ruby>はそこに<ruby>行<rt>い</rt></ruby>ったことがありますか。</p>
+<p class="ro">Sensei wa soko ni itta koto ga arimasu ka.</p>
+<p class="zh">老師去過那裡嗎？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s04_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s04_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">先生は</b><i>老師（は＝話題）</i></span><span class="w"><b lang="ja">そこに</b><i>去那裡（に＝目的地）</i></span><span class="w"><b lang="ja">行った</b><i>去了（行く的た形，特殊）</i></span><span class="w"><b lang="ja">ことが</b><i>這件事</i></span><span class="w"><b lang="ja">ありますか。</b><i>有過嗎？</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>這是第13課 ST1「経験から」的句型：Vたことがありますか＝有沒有過這個經驗。</li><li><b>課堂裡還沒正式教這個句型</b>（12/2 講た形時只提過名稱），所以標「課堂未出現」。但它是 13課 ST1 會用到的問法，考前先會這一句。</li><li>「行く」的た形是「行った」，不是 ✗行いた。「そこ」＝剛才說的那座公園。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">把「行ったこと」想成<b>護照上的章</b>：問老師「你的護照有這個章嗎？」</p>
+</article><article class="sc" id="s05">
+<div class="top"><span class="step">⑤ 道謝收尾</span><span class="tag miss">⚠ 課堂未出現（〜てみます）</span></div>
+<p class="ja" lang="ja">ありがとうございます。<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってみます。</p>
+<p class="ro">Arigatō gozaimasu. Nichiyōbi ni itte mimasu.</p>
+<p class="zh">謝謝。星期天我會去試試看。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s05_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s05_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">ありがとうございます。</b><i>謝謝</i></span><span class="w"><b lang="ja">日曜日に</b><i>星期天（に＝時間）</i></span><span class="w"><b lang="ja">行ってみます。</b><i>去試試看（て形＋みます）</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>先道謝再收尾，對話才完整。也可以說「ありがとうございました」。</li><li>「行ってみます」＝て形＋みます＝去做看看、試試看。<b>這個「〜てみます」課堂還沒教</b>（課堂未出現），先整句背：意思是「我會去試一次」。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">てみます像<b>先夾一口尝尝</b>：「星期天我去試試」。道謝是把椅子推好再離開。</p>
+</article>
+</section>
+
+<section id="repair">
+<h2>③ 聽不懂時、以及怎麼接話</h2>
+<p>聽不懂不要停下來。先用救命句，聽懂了就用接話把答案接住，再問下一題。</p>
+<article class="sc" id="r01">
+<div class="top"><span class="step">聽不懂</span><span class="tag">🎙 11/9 課堂 · お願いします</span></div>
+<p class="ja" lang="ja">すみません、もう<ruby>一度<rt>いちど</rt></ruby><ruby>お願<rt>ねが</rt></ruby>いします。</p>
+<p class="ro">Sumimasen, mō ichido onegai shimasu.</p>
+<p class="zh">不好意思，請再說一次。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/r01_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/r01_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">すみません、</b><i>不好意思</i></span><span class="w"><b lang="ja">もう一度</b><i>再一次</i></span><span class="w"><b lang="ja">お願いします。</b><i>拜托你</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>考試只能用日語。聽不懂不要沉默、不要換中文或比手畫腳。</li><li>「お願いします」和 11/9 課堂的「てください＝お願いします」是同一種拜托。もう一度＝再一次。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">這是第一條<b>救命繩</b>：聽不清就立刻拋出來。</p>
+</article><article class="sc" id="r02">
+<div class="top"><span class="step">聽不懂</span><span class="tag">🎙 11/9 課堂 · お願いします</span></div>
+<p class="ja" lang="ja">ゆっくり<ruby>お願<rt>ねが</rt></ruby>いします。</p>
+<p class="ro">Yukkuri onegai shimasu.</p>
+<p class="zh">請說慢一點。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/r02_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/r02_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">ゆっくり</b><i>慢一點、慢慢地</i></span><span class="w"><b lang="ja">お願いします。</b><i>拜托你</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>老師說太快時用這句。12/2 課堂也出現過「ゆっくり休んだ方がいい」的ゆっくり，意思都是「慢慢地」。</li><li>可以和上一句連用：すみません、もう一度、ゆっくりお願いします。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">第二條救命繩。慢慢地說「ゆっくり」——<b>念的速度就是意思</b>。</p>
+</article><article class="sc" id="b01">
+<div class="top"><span class="step">接話</span><span class="tag">🎙 接話（あいづち）</span></div>
+<p class="ja" lang="ja">へえ。</p>
+<p class="ro">Hē.</p>
+<p class="zh">咦／哦～（感到新奇）</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/b01_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/b01_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">へえ。</b><i>咦／哦～（新奇、輕微驚訝）</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>聽到想不到的資訊（例如「一小時才三百円」）時用。不是問句，是把驚喜接住。</li><li>語氣往上輕輕揚一下，不要拉太長。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">へえ是<b>眉毛往上跳一下</b>的聲音。</p>
+</article><article class="sc" id="b02">
+<div class="top"><span class="step">接話</span><span class="tag">🎙 接話（あいづち）</span></div>
+<p class="ja" lang="ja">そうですか。</p>
+<p class="ro">Sō desu ka.</p>
+<p class="zh">這樣啊。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/b02_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/b02_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">そうですか。</b><i>這樣啊（我聽懂了）</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>最安全的接話。老師答完地點、價錢、時間，先說這句，再問下一題。</li><li>不要問完一個立刻丟下一個，對話會像在唸清單。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">そうですか是<b>平穩的點頭</b>：我接到了，下一問再來。</p>
+</article><article class="sc" id="b03">
+<div class="top"><span class="step">接話</span><span class="tag">🎙 接話（あいづち）</span></div>
+<p class="ja" lang="ja">いいですね。</p>
+<p class="ro">Ii desu ne.</p>
+<p class="zh">真不錯呢。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/b03_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/b03_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">いいですね。</b><i>真不錯呢</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>聽到推薦或「我去過」時，用來稱讚一下。ね是尋求共鳴的語氣。</li><li>老師說「新宿中央公園がいいですよ」之後，回「いいですね」很自然。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">いいですね是<b>稱讚的點頭</b>：這個推薦我喜歡。</p>
+</article>
+</section>
+
+<section id="dialogue">
+<h2>④ 完整模擬對話</h2>
+<p>下面是一套說得通的對答。老師的回答採用：新宿中央公園、從新宿站走大約十分鐘、一小時三百円、早上九點到晚上九點、有去過。學生會在中間插入「へえ／いいですね／そうですか」。可按全部播放，從開頭聽到結尾。</p>
+<div class="all">
+<button class="pa" data-play="dlg">▶ 全部播放對話</button>
+<button class="stop">■ 停止</button>
+</div>
+<div class="turn stu" id="d-s01">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja">すみません、<ruby>先生<rt>せんせい</rt></ruby>。<ruby>今<rt>いま</rt></ruby>、いいですか。</p>
+<p class="ro">Sumimasen, sensei. Ima, ii desu ka.</p>
+<p class="zh">不好意思，老師。現在方便嗎？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s01_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s01_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn tea" id="d-t01">
+<span class="who">老師</span>
+<div class="bubble">
+<p class="ja" lang="ja">はい、どうぞ。</p>
+<p class="ro">Hai, dōzo.</p>
+<p class="zh">好的，請說。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/t01_normal.mp3">▶ 正常速度</button><span class="tvoice">老師（男聲 Keita）</span></div>
+</div></div>
+<div class="turn stu" id="d-s02a">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja"><ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>友達<rt>ともだち</rt></ruby>とテニスをします。</p>
+<p class="ro">Nichiyōbi ni tomodachi to tenisu o shimasu.</p>
+<p class="zh">星期天我要和朋友打網球。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s02a_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s02a_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn stu" id="d-s02b">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja">テニスをすることができる<ruby>公園<rt>こうえん</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。</p>
+<p class="ro">Tenisu o suru koto ga dekiru kōen o oshiete kudasai.</p>
+<p class="zh">請告訴我可以打網球的公園。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s02b_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s02b_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn tea" id="d-t02">
+<span class="who">老師</span>
+<div class="bubble">
+<p class="ja" lang="ja"><ruby>新宿<rt>しんじゅく</rt></ruby><ruby>中央<rt>ちゅうおう</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>がいいですよ。</p>
+<p class="ro">Shinjuku Chūō Kōen ga ii desu yo.</p>
+<p class="zh">新宿中央公園不錯喔。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/t02_normal.mp3">▶ 正常速度</button><span class="tvoice">老師（男聲 Keita）</span></div>
+</div></div>
+<div class="turn stu" id="d-b01">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja">へえ。</p>
+<p class="ro">Hē.</p>
+<p class="zh">咦／哦～（感到新奇）</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/b01_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/b01_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn stu" id="d-b03">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja">いいですね。</p>
+<p class="ro">Ii desu ne.</p>
+<p class="zh">真不錯呢。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/b03_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/b03_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn stu" id="d-s03a">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja"><ruby>場所<rt>ばしょ</rt></ruby>はどこですか。</p>
+<p class="ro">Basho wa doko desu ka.</p>
+<p class="zh">地點在哪裡？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03a_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03a_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn tea" id="d-t03">
+<span class="who">老師</span>
+<div class="bubble">
+<p class="ja" lang="ja"><ruby>新宿<rt>しんじゅく</rt></ruby><ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くです。</p>
+<p class="ro">Shinjuku-eki no chikaku desu.</p>
+<p class="zh">在新宿車站附近。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/t03_normal.mp3">▶ 正常速度</button><span class="tvoice">老師（男聲 Keita）</span></div>
+</div></div>
+<div class="turn stu" id="d-s03b">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja"><ruby>駅<rt>えき</rt></ruby>から<ruby>近<rt>ちか</rt></ruby>いですか。</p>
+<p class="ro">Eki kara chikai desu ka.</p>
+<p class="zh">離車站近嗎？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03b_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03b_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn tea" id="d-t04">
+<span class="who">老師</span>
+<div class="bubble">
+<p class="ja" lang="ja">ええ、<ruby>新宿<rt>しんじゅく</rt></ruby><ruby>駅<rt>えき</rt></ruby>から<ruby>歩<rt>ある</rt></ruby>いて<ruby>十<rt>じゅっ</rt></ruby><ruby>分<rt>ぷん</rt></ruby>ぐらいです。</p>
+<p class="ro">Ē, Shinjuku-eki kara aruite juppun gurai desu.</p>
+<p class="zh">嗯，從新宿站走大約十分鐘。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/t04_normal.mp3">▶ 正常速度</button><span class="tvoice">老師（男聲 Keita）</span></div>
+</div></div>
+<div class="turn stu" id="d-s03c">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja">どうやって<ruby>行<rt>い</rt></ruby>きますか。</p>
+<p class="ro">Dō yatte ikimasu ka.</p>
+<p class="zh">要怎麼去？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03c_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03c_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn tea" id="d-t05">
+<span class="who">老師</span>
+<div class="bubble">
+<p class="ja" lang="ja"><ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>新宿<rt>しんじゅく</rt></ruby><ruby>駅<rt>えき</rt></ruby>まで<ruby>行<rt>い</rt></ruby>って、<ruby>歩<rt>ある</rt></ruby>いてください。</p>
+<p class="ro">Densha de Shinjuku-eki made itte, aruite kudasai.</p>
+<p class="zh">請搭電車到新宿站，然後走過去。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/t05_normal.mp3">▶ 正常速度</button><span class="tvoice">老師（男聲 Keita）</span></div>
+</div></div>
+<div class="turn stu" id="d-s03d">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja">いくらですか。</p>
+<p class="ro">Ikura desu ka.</p>
+<p class="zh">多少錢？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03d_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03d_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn tea" id="d-t06">
+<span class="who">老師</span>
+<div class="bubble">
+<p class="ja" lang="ja"><ruby>一<rt>いち</rt></ruby><ruby>時間<rt>じかん</rt></ruby><ruby>三<rt>さん</rt></ruby><ruby>百<rt>びゃく</rt></ruby><ruby>円<rt>えん</rt></ruby>です。</p>
+<p class="ro">Ichijikan sanbyaku-en desu.</p>
+<p class="zh">一小時三百日圓。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/t06_normal.mp3">▶ 正常速度</button><span class="tvoice">老師（男聲 Keita）</span></div>
+</div></div>
+<div class="turn stu" id="d-s03e">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja"><ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>から<ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>までですか。</p>
+<p class="ro">Nanji kara nanji made desu ka.</p>
+<p class="zh">從幾點開到幾點？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03e_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03e_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn tea" id="d-t07">
+<span class="who">老師</span>
+<div class="bubble">
+<p class="ja" lang="ja"><ruby>朝<rt>あさ</rt></ruby><ruby>九<rt>く</rt></ruby><ruby>時<rt>じ</rt></ruby>から<ruby>夜<rt>よる</rt></ruby><ruby>九<rt>く</rt></ruby><ruby>時<rt>じ</rt></ruby>までです。</p>
+<p class="ro">Asa kuji kara yoru kuji made desu.</p>
+<p class="zh">從早上九點到晚上九點。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/t07_normal.mp3">▶ 正常速度</button><span class="tvoice">老師（男聲 Keita）</span></div>
+</div></div>
+<div class="turn stu" id="d-b02">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja">そうですか。</p>
+<p class="ro">Sō desu ka.</p>
+<p class="zh">這樣啊。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/b02_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/b02_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn stu" id="d-s04">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja"><ruby>先生<rt>せんせい</rt></ruby>はそこに<ruby>行<rt>い</rt></ruby>ったことがありますか。</p>
+<p class="ro">Sensei wa soko ni itta koto ga arimasu ka.</p>
+<p class="zh">老師去過那裡嗎？</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s04_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s04_slow.mp3">🐢 慢速</button></div>
+</div></div>
+<div class="turn tea" id="d-t08">
+<span class="who">老師</span>
+<div class="bubble">
+<p class="ja" lang="ja">はい、<ruby>行<rt>い</rt></ruby>ったことがあります。</p>
+<p class="ro">Hai, itta koto ga arimasu.</p>
+<p class="zh">有，我去過。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/t08_normal.mp3">▶ 正常速度</button><span class="tvoice">老師（男聲 Keita）</span></div>
+</div></div>
+<div class="turn stu" id="d-s05">
+<span class="who">學生</span>
+<div class="bubble">
+<p class="ja" lang="ja">ありがとうございます。<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってみます。</p>
+<p class="ro">Arigatō gozaimasu. Nichiyōbi ni itte mimasu.</p>
+<p class="zh">謝謝。星期天我會去試試看。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s05_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s05_slow.mp3">🐢 慢速</button></div>
+</div></div>
+</section>
+
+<section id="template">
+<h2>⑤ 換卡片也能用</h2>
+<p>把中間那句換成這個骨架，題目換成別的活動也能用：</p>
+<p class="tpl" lang="ja"><span class="slot">〇〇をすること</span>ができる<span class="slot">△△</span>を教えてください。</p>
+<p>〇〇是「想做的事」（辭書形），△△是「地方／店」。11/25 課堂的「ことができる」加上 12/7 課堂的「普通形直接修飾名詞」。下面三句只是換了活動和地點，骨架完全一樣。</p>
+<article class="sc" id="x01">
+<div class="top"><span class="step">換卡片</span><span class="tag">🎙 11/25 · ことができる　／　12/7 · 普通形＋名詞</span></div>
+<p class="ja" lang="ja">おいしいラーメンを<ruby>食<rt>た</rt></ruby>べることができる<ruby>店<rt>みせ</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。</p>
+<p class="ro">Oishii rāmen o taberu koto ga dekiru mise o oshiete kudasai.</p>
+<p class="zh">請告訴我可以吃到好吃拉麵的店。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/x01_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/x01_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">おいしいラーメンを</b><i>好吃的拉麵</i></span><span class="w"><b lang="ja">食べることができる</b><i>能夠吃</i></span><span class="w"><b lang="ja">店を</b><i>店</i></span><span class="w"><b lang="ja">教えてください。</b><i>請告訴我</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>同一句型，只換動詞和名詞：食べる＋店。11/25「ことができる」＋ 12/7「普通形修飾名詞」。</li><li>い形容詞「おいしい」直接修飾「ラーメン」，不用な或の。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">把「テニス／公園」抽掉，換上「拉麵／店」，骨架不動。</p>
+</article><article class="sc" id="x02">
+<div class="top"><span class="step">換卡片</span><span class="tag">🎙 11/25 · ことができる　／　12/7 · 普通形＋名詞</span></div>
+<p class="ja" lang="ja"><ruby>安<rt>やす</rt></ruby>く<ruby>服<rt>ふく</rt></ruby>を<ruby>買<rt>か</rt></ruby>うことができる<ruby>店<rt>みせ</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。</p>
+<p class="ro">Yasuku fuku o kau koto ga dekiru mise o oshiete kudasai.</p>
+<p class="zh">請告訴我可以買到便宜衣服的店。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/x02_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/x02_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">安く</b><i>便宜地（い形容詞→く）</i></span><span class="w"><b lang="ja">服を</b><i>衣服</i></span><span class="w"><b lang="ja">買うことができる</b><i>能夠買</i></span><span class="w"><b lang="ja">店を</b><i>店</i></span><span class="w"><b lang="ja">教えてください。</b><i>請告訴我</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>「安い」去い加く，變成副詞「安く」修飾「買う」＝便宜地買。</li><li>骨架仍是：［想做的事］ことができる［地方］を教えてください。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">安く像在價錢上<b>往下按一按</b>，再去「買う」。</p>
+</article><article class="sc" id="x03">
+<div class="top"><span class="step">換卡片</span><span class="tag">🎙 11/25 · ことができる　／　12/7 · 普通形＋名詞</span></div>
+<p class="ja" lang="ja"><ruby>静<rt>しず</rt></ruby>かに<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>むことができるカフェを<ruby>教<rt>おし</rt></ruby>えてください。</p>
+<p class="ro">Shizuka ni hon o yomu koto ga dekiru kafe o oshiete kudasai.</p>
+<p class="zh">請告訴我可以安靜看書的咖啡店。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/x03_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/x03_slow.mp3">🐢 慢速</button></div>
+<h4>🧩 逐字拆解</h4><div class="words"><span class="w"><b lang="ja">静かに</b><i>安靜地（な形容詞＋に）</i></span><span class="w"><b lang="ja">本を</b><i>書</i></span><span class="w"><b lang="ja">読むことができる</b><i>能夠讀</i></span><span class="w"><b lang="ja">カフェを</b><i>咖啡店</i></span><span class="w"><b lang="ja">教えてください。</b><i>請告訴我</i></span></div>
+<h4>🤔 為什麼這樣說</h4><ul><li>な形容詞「静か」加「に」變成副詞（11/25 課堂：な形容詞＋に＋なります是變化；這裡的「に」是「安靜地」做修飾）。</li><li>同一骨架，換成功的關鍵是：前面用辭書形，修飾名詞時用できる的普通形。</li></ul>
+<h4>💡 怎麼記</h4><p class="hook">静かに是把音量旋鈕轉到最小，再「読む」。</p>
+</article>
+</section>
+
+<section id="tips">
+<h2>⑥ 30 秒讀卡要做什麼，以及今天記住這三句</h2>
+<div class="tips">
+<h3>30 秒讀卡</h3>
+<ol class="tips-list">
+<li>在卡上<b>圈出任務</b>：我是誰（星期天、朋友、網球）→ 向誰問（先生）→ 問什麼（おすすめの公園）→ 必問項（<b>場所、いくら</b>）→ 「問題自己想」。</li>
+<li>記住：這張卡是要<b>你問老師</b>，不是老師問你。</li>
+<li>腦子裡排好五步：打招呼 → 說情況＋教えてください → 場所 → いくら → 再加 1〜2 個自己的問題 → 道謝。</li>
+<li>準備好兩條救命句：もう一度／ゆっくり。</li>
+<li>時間一到就開口，不要把 30 秒用在寫完整稿。開口比完美更重要。</li>
+</ol>
+</div>
+<div class="three" id="three">
+<h3>今天記住這三句就好</h3>
+<p>如果只能帶走三句，就帶走這三句——一句完成「請推薦」，兩句完成卡上的必問項。</p>
+<article class="sc" id="m1">
+<p class="ja" lang="ja">テニスをすることができる<ruby>公園<rt>こうえん</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。</p>
+<p class="ro">Tenisu o suru koto ga dekiru kōen o oshiete kudasai.</p>
+<p class="zh">請告訴我可以打網球的公園。</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s02b_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s02b_slow.mp3">🐢 慢速</button></div>
+</article>
+<article class="sc" id="m2">
+<p class="ja" lang="ja"><ruby>場所<rt>ばしょ</rt></ruby>はどこですか。</p>
+<p class="ro">Basho wa doko desu ka.</p>
+<p class="zh">地點在哪裡？（必問）</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03a_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03a_slow.mp3">🐢 慢速</button></div>
+</article>
+<article class="sc" id="m3">
+<p class="ja" lang="ja">いくらですか。</p>
+<p class="ro">Ikura desu ka.</p>
+<p class="zh">多少錢？（必問）</p>
+<div class="btns"><button class="pb" data-src="oral-exam-roleplay/audio/s03d_normal.mp3">▶ 正常速度</button><button class="pb slow" data-src="oral-exam-roleplay/audio/s03d_slow.mp3">🐢 慢速</button></div>
+</article>
+</div>
+</section>
+<p style="color:#888;font-size:.85rem">語音：學生 Microsoft Nanami、老師 Microsoft Keita；每句都經語音辨識檢查讀音。教學依據課堂內容；「〜たことがあります」「〜てみます」課堂未正式出現，已標註。</p>
+</main>
+<script>
+const au=new Audio();
+let q=[];
+const SCRIPT=["oral-exam-roleplay/audio/s01_normal.mp3", "oral-exam-roleplay/audio/s02a_normal.mp3", "oral-exam-roleplay/audio/s02b_normal.mp3", "oral-exam-roleplay/audio/s03a_normal.mp3", "oral-exam-roleplay/audio/s03b_normal.mp3", "oral-exam-roleplay/audio/s03c_normal.mp3", "oral-exam-roleplay/audio/s03d_normal.mp3", "oral-exam-roleplay/audio/s03e_normal.mp3", "oral-exam-roleplay/audio/s04_normal.mp3", "oral-exam-roleplay/audio/s05_normal.mp3"];
+const SCRIPT_SLOW=["oral-exam-roleplay/audio/s01_slow.mp3", "oral-exam-roleplay/audio/s02a_slow.mp3", "oral-exam-roleplay/audio/s02b_slow.mp3", "oral-exam-roleplay/audio/s03a_slow.mp3", "oral-exam-roleplay/audio/s03b_slow.mp3", "oral-exam-roleplay/audio/s03c_slow.mp3", "oral-exam-roleplay/audio/s03d_slow.mp3", "oral-exam-roleplay/audio/s03e_slow.mp3", "oral-exam-roleplay/audio/s04_slow.mp3", "oral-exam-roleplay/audio/s05_slow.mp3"];
+const DLG=["oral-exam-roleplay/audio/s01_normal.mp3", "oral-exam-roleplay/audio/t01_normal.mp3", "oral-exam-roleplay/audio/s02a_normal.mp3", "oral-exam-roleplay/audio/s02b_normal.mp3", "oral-exam-roleplay/audio/t02_normal.mp3", "oral-exam-roleplay/audio/b01_normal.mp3", "oral-exam-roleplay/audio/b03_normal.mp3", "oral-exam-roleplay/audio/s03a_normal.mp3", "oral-exam-roleplay/audio/t03_normal.mp3", "oral-exam-roleplay/audio/s03b_normal.mp3", "oral-exam-roleplay/audio/t04_normal.mp3", "oral-exam-roleplay/audio/s03c_normal.mp3", "oral-exam-roleplay/audio/t05_normal.mp3", "oral-exam-roleplay/audio/s03d_normal.mp3", "oral-exam-roleplay/audio/t06_normal.mp3", "oral-exam-roleplay/audio/s03e_normal.mp3", "oral-exam-roleplay/audio/t07_normal.mp3", "oral-exam-roleplay/audio/b02_normal.mp3", "oral-exam-roleplay/audio/s04_normal.mp3", "oral-exam-roleplay/audio/t08_normal.mp3", "oral-exam-roleplay/audio/s05_normal.mp3"];
+const SETS={script:SCRIPT,'script-slow':SCRIPT_SLOW,dlg:DLG};
+function findBtn(src){
+  return document.querySelector('.pb[data-src="'+src+'"]');
+}
+function mark(btn){
+  document.querySelectorAll('.sc.playing,.turn.playing').forEach(e=>e.classList.remove('playing'));
+  document.querySelectorAll('button.on').forEach(b=>b.classList.remove('on'));
+  if(!btn) return;
+  btn.classList.add('on');
+  const sc=btn.closest('.sc'); if(sc) sc.classList.add('playing');
+  const turn=btn.closest('.turn'); if(turn) turn.classList.add('playing');
+}
+function play(src,btn){
+  au.src=src; au.play(); mark(btn||findBtn(src));
+}
+au.onended=()=>{
+  if(q.length){
+    const src=q.shift();
+    setTimeout(()=>{
+      const b=findBtn(src);
+      play(src,b);
+      const box=b? (b.closest('.turn')||b.closest('.sc')):null;
+      if(box) box.scrollIntoView({behavior:'smooth',block:'center'});
+    },500);
+  } else mark(null);
+};
+document.querySelectorAll('.pb').forEach(b=>b.onclick=()=>{q=[];play(b.dataset.src,b)});
+document.querySelectorAll('.pa').forEach(b=>b.onclick=()=>{
+  const set=SETS[b.dataset.play]||[];
+  q=set.slice(1);
+  const src=set[0];
+  const bt=findBtn(src);
+  play(src,bt);
+  const box=bt? (bt.closest('.turn')||bt.closest('.sc')):null;
+  if(box) box.scrollIntoView({behavior:'smooth',block:'center'});
+});
+document.querySelectorAll('.stop').forEach(b=>b.onclick=()=>{q=[];au.pause();mark(null)});
+</script>
+</body>
+</html>
